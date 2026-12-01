@@ -4,6 +4,11 @@ All notable changes to the DevSecOps-Kit repository will be documented in this f
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 2026-12-01
+
+### Added
+- defectdojo-018: `learn/07-observe-respond/05-incident-case-study.md` — Respond to a vulnerable-dependency incident: reworked L4 lesson fixing CVE-2023-45803 CVSS (4.2 Moderate, not 7.5 High), urllib3 affected `<=2.0.6` / `<=1.26.17` fixed in `1.26.18` / `2.0.7` (not `>=2.0.0`), DefectDojo `3.5.300`, and import command now uses `PRODUCT_NAME=sample-app` / `ENGAGEMENT_NAME=ci-scan` (all claims trace to research.md sources)
+
 ## 2026-11-21
 
 ### Added
