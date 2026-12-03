@@ -4,6 +4,11 @@ All notable changes to the DevSecOps-Kit repository will be documented in this f
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 2026-12-03
+
+### Added
+- sonarqube-016: `learn/08-optional/02-sonarqube-optional.md` — Code quality and security with SonarQube: run a SonarQube analysis and use its quality gate in CI (L3 optional lesson)
+
 ## 2026-12-01
 
 ### Added
