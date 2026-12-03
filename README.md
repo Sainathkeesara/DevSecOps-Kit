@@ -18,6 +18,10 @@ Scope runs from Linux and Git fundamentals up through infrastructure as code and
 - [Signed Images Only](learn/06-policy-secrets-runtime/05-signed-images-only.md) — Gatekeeper + Ratify admit only digest-pinned, Cosign-signed images
 - [Falco Detect Shell](learn/06-policy-secrets-runtime/07-falco-detect-shell.md) — Falco runtime shell detection, tuned by priority and filters
 - [Capstone: a secure delivery pipeline](learn/07-observe-respond/06-capstone.md) — Pull together secrets, SAST, SCA, SBOM, signing, IaC, GitOps, Vault, Falco and DefectDojo
+- [A security and SLO dashboard in Grafana](learn/07-observe-respond/04-grafana-security-dashboard.md) — Provision a security and SLO dashboard from a file kept in Git
+- [Alert on the app and on security events](learn/07-observe-respond/03-prometheus-security-alerts.md) — Alert on the app and on security events with Prometheus
+- [Admit only signed images](learn/06-policy-secrets-runtime/05-signed-images-only.md) — Gatekeeper + Ratify admit only digest-pinned, Cosign-signed images
+- [Detect a shell in a container with Falco](learn/06-policy-secrets-runtime/07-falco-detect-shell.md) — Falco runtime shell detection, tuned by priority and filters
 
 ## Layout
 - **`00_index/`** — Navigation: topic map, quick links, glossary, learning path
@@ -34,43 +38,43 @@ Scope runs from Linux and Git fundamentals up through infrastructure as code and
 ## Coverage
 <details><summary>Coverage table</summary>
 
-| Tool | Notes | Docs | Scripts | Configs | Snippets | Templates | Manifests | Notebooks | Dockerfiles | Charts | Policies | Eventbridge-Lambda | Total | Last verified |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Ansible | 3 | 1 | 5 | 3 | 1 | 21 |  |  |  |  |  |  | 34 | 2026-10-27 |
-| Argo CD | 6 | 3 | 1 | 2 |  | 11 | 5 |  |  |  |  |  | 28 | 2026-10-27 |
-| Checkov | 4 | 6 | 4 | 4 | 4 | 16 | 3 | 4 |  |  | 2 |  | 47 | 2026-09-17 |
-| CodeQL | 5 | 4 | 2 | 2 | 6 | 7 | 3 | 2 | 1 |  |  |  | 32 | 2026-10-27 |
-| Cosign | 5 | 4 | 3 | 2 | 1 |  | 2 | 1 | 2 |  |  |  | 20 | 2026-10-30 |
-| DefectDojo | 4 | 2 | 3 | 2 | 2 | 6 |  |  |  |  |  |  | 19 | 2026-10-23 |
-| Dependabot | 7 | 4 | 2 | 5 |  |  |  | 1 |  |  |  |  | 19 | 2026-10-14 |
-| Docker | 2 | 2 | 3 | 1 |  | 7 | 1 |  | 3 |  |  |  | 19 | 2026-09-23 |
-| Falco | 6 | 4 | 3 | 4 | 1 | 4 | 1 | 2 |  |  |  |  | 25 | 2026-10-27 |
-| Git | 3 | 1 | 4 | 1 | 1 |  |  |  |  |  |  |  | 10 | 2026-09-22 |
-| GitGuardian | 6 | 4 | 4 | 3 | 2 | 8 |  | 1 |  |  |  |  | 28 | 2026-10-27 |
-| GitHub Actions | 7 | 1 | 1 | 8 | 3 |  | 2 |  |  |  |  |  | 22 | 2026-10-20 |
-| Gitleaks | 3 | 1 | 3 | 2 |  |  |  |  |  |  |  |  | 9 | 2026-10-25 |
-| Grafana | 4 | 1 | 1 | 3 | 1 |  | 1 |  |  |  |  |  | 11 | 2026-10-26 |
-| Grype | 5 | 3 | 9 | 2 | 3 |  | 2 | 2 | 1 |  |  |  | 27 | 2026-10-14 |
-| Helm | 4 | 1 | 1 | 1 |  |  | 2 |  |  | 4 |  |  | 13 | 2026-10-20 |
-| Kubernetes | 4 | 2 | 2 | 3 |  | 5 | 4 |  |  |  |  |  | 20 | 2026-10-29 |
-| Kustomize | 3 | 1 | 2 | 10 |  |  | 1 |  |  |  |  |  | 17 | 2026-10-24 |
-| Linux | 3 | 1 | 2 | 1 |  |  |  |  |  |  |  |  | 7 | 2026-10-02 |
-| Nuclei | 3 |  | 1 | 1 |  |  |  |  |  |  |  |  | 5 | 2026-10-15 |
-| OPA / Gatekeeper | 5 | 4 | 2 | 2 | 8 | 8 | 5 | 1 |  |  |  |  | 35 | 2026-10-27 |
-| OpenTofu | 4 | 2 | 1 | 3 |  |  |  |  |  |  |  |  | 10 | 2026-10-28 |
-| Prometheus | 5 |  | 1 |  | 1 |  |  |  |  |  |  |  | 7 |  |
-| Semgrep | 3 | 8 | 3 | 1 | 2 |  | 3 | 3 | 2 |  |  |  | 25 | 2026-10-18 |
-| SonarQube | 3 |  | 1 | 2 | 1 |  |  |  |  |  |  |  | 7 |  |
-| Snyk | 6 | 4 | 2 | 3 | 1 | 10 | 1 | 1 | 1 |  |  |  | 29 | 2026-10-27 |
-| Syft | 5 | 8 | 5 | 1 | 3 | 13 | 4 | 4 | 1 |  |  |  | 44 | 2026-10-27 |
-| Terrascan | 5 | 3 | 2 | 2 | 2 | 6 | 1 | 1 |  |  |  |  | 22 | 2026-10-10 |
-| Tetragon | 3 | 1 | 3 | 4 |  |  |  |  |  |  |  |  | 11 | 2026-09-26 |
-| tfsec | 3 |  | 1 | 1 | 1 |  |  |  |  |  |  |  | 6 | 2026-10-19 |
-| Terraform | 3 | 2 | 4 | 12 | 1 | 5 | 1 |  |  |  |  | 7 | 35 | 2026-10-30 |
-| Trivy | 8 | 6 | 6 | 4 | 1 | 10 | 2 | 2 | 1 |  |  |  | 40 | 2026-10-19 |
-| TruffleHog | 4 | 4 | 3 | 2 | 3 | 26 | 2 | 3 | 2 |  |  |  | 51 | 2026-10-13 |
-| Vault | 4 | 3 | 4 | 3 | 2 |  | 2 | 2 | 1 |  |  |  | 21 | 2026-08-30 |
-| OWASP ZAP | 6 | 5 | 3 | 3 | 4 | 7 | 1 | 1 | 1 |  |  |  | 31 | 2026-10-14 |
+| Tool | Notes | Docs | Scripts | Configs | Snippets | Templates | Manifests | Notebooks | Dockerfiles | Policies | Charts | Total | Last verified |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| TruffleHog | 4 | 4 | 3 | 2 | 3 | 28 | 2 | 3 | 2 |  |  | 51 | 2026-10-13 |
+| Checkov | 4 | 6 | 4 | 4 | 4 | 16 | 3 | 4 |  | 2 |  | 47 | 2026-09-17 |
+| Syft | 5 | 8 | 5 | 1 | 3 | 13 | 4 | 4 | 1 |  |  | 44 | 2026-10-10 |
+| Trivy | 8 | 6 | 6 | 4 | 1 | 10 | 2 | 2 | 1 |  |  | 40 | 2026-10-11 |
+| OPA / Gatekeeper | 5 | 4 | 2 | 2 | 8 | 8 | 5 | 1 |  |  |  | 35 | 2026-10-06 |
+| Ansible | 3 | 1 | 5 | 3 | 1 | 21 |  |  |  |  |  | 34 | 2026-09-22 |
+| CodeQL | 5 | 4 | 2 | 2 | 6 | 7 | 3 | 2 | 1 |  |  | 32 | 2026-10-08 |
+| OWASP ZAP | 6 | 5 | 3 | 3 | 4 | 7 | 1 | 1 | 1 |  |  | 31 | 2026-10-14 |
+| Snyk | 6 | 4 | 2 | 3 | 1 | 10 | 1 | 1 | 1 |  |  | 29 | 2026-10-08 |
+| GitGuardian | 6 | 4 | 4 | 3 | 2 | 8 |  | 1 |  |  |  | 28 | 2026-10-03 |
+| Argo CD | 6 | 3 | 1 | 2 |  | 11 | 5 |  |  |  |  | 28 | 2026-10-27 |
+| Terraform | 3 | 2 | 4 | 12 | 1 | 5 | 1 |  |  |  |  | 28 | 2026-10-30 |
+| Grype | 5 | 3 | 9 | 2 | 3 |  | 2 | 2 | 1 |  |  | 27 | 2026-10-05 |
+| Semgrep | 3 | 8 | 3 | 1 | 2 |  | 3 | 3 | 2 |  |  | 25 | 2026-10-18 |
+| Falco | 6 | 4 | 3 | 4 | 1 | 4 | 1 | 2 |  |  |  | 25 | 2026-09-30 |
+| GitHub Actions | 7 | 1 | 1 | 8 | 3 |  | 2 |  |  |  |  | 22 | 2026-10-20 |
+| Terrascan | 5 | 3 | 2 | 2 | 2 | 6 | 1 | 1 |  |  |  | 22 | 2026-10-10 |
+| Vault | 4 | 3 | 4 | 3 | 2 |  | 2 | 2 | 1 |  |  | 21 | 2026-08-30 |
+| Kubernetes | 4 | 2 | 2 | 3 |  | 5 | 4 |  |  |  |  | 20 | 2026-10-29 |
+| Cosign | 5 | 4 | 3 | 2 | 1 |  | 2 | 1 | 2 |  |  | 20 | 2026-10-30 |
+| DefectDojo | 4 | 2 | 3 | 2 | 2 | 6 |  |  |  |  |  | 19 | 2026-10-22 |
+| Dependabot | 7 | 4 | 2 | 5 |  |  |  | 1 |  |  |  | 19 | 2026-10-14 |
+| Docker | 2 | 2 | 3 | 1 |  | 7 | 1 |  | 3 |  |  | 19 | 2026-09-23 |
+| Kustomize | 3 | 1 | 2 | 10 |  |  | 1 |  |  |  |  | 17 | 2026-10-24 |
+| Helm | 4 | 1 | 1 | 1 |  |  | 2 |  |  |  | 4 | 13 | 2026-10-20 |
+| Grafana | 4 | 1 | 1 | 3 | 1 |  | 1 |  |  |  |  | 11 | 2026-10-26 |
+| Tetragon | 3 | 1 | 3 | 4 |  |  |  |  |  |  |  | 11 | 2026-09-26 |
+| Git | 3 | 1 | 4 | 1 | 1 |  |  |  |  |  |  | 10 | 2026-09-22 |
+| OpenTofu | 4 | 2 | 1 | 3 |  |  |  |  |  |  |  | 10 | 2026-10-28 |
+| Gitleaks | 3 | 1 | 3 | 2 |  |  |  |  |  |  |  | 9 | 2026-10-25 |
+| Linux | 3 | 1 | 2 | 1 |  |  |  |  |  |  |  | 7 | 2026-10-02 |
+| Prometheus | 5 |  | 1 |  | 1 |  |  |  |  |  |  | 7 |  |
+| SonarQube | 3 |  | 1 | 2 | 1 |  |  |  |  |  |  | 7 |  |
+| tfsec | 3 |  | 1 | 1 | 1 |  |  |  |  |  |  | 6 |  |
+| Nuclei | 3 |  | 1 | 1 |  |  |  |  |  |  |  | 5 |  |
 
 Counts reflect files inside each category subfolder. `Last verified` is the most recent `last_verified` marker found in that tool's docs' front-matter.
 </details>
