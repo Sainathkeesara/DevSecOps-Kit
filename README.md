@@ -17,6 +17,7 @@ Scope runs from Linux and Git fundamentals up through infrastructure as code and
 - [Prometheus Security Alerts](learn/07-observe-respond/03-prometheus-security-alerts.md) — Alert on the app and on security events with Prometheus
 - [Signed Images Only](learn/06-policy-secrets-runtime/05-signed-images-only.md) — Gatekeeper + Ratify admit only digest-pinned, Cosign-signed images
 - [Falco Detect Shell](learn/06-policy-secrets-runtime/07-falco-detect-shell.md) — Falco runtime shell detection, tuned by priority and filters
+- [Capstone: a secure delivery pipeline](learn/07-observe-respond/06-capstone.md) — Pull together secrets, SAST, SCA, SBOM, signing, IaC, GitOps, Vault, Falco and DefectDojo
 
 ## Layout
 - **`00_index/`** — Navigation: topic map, quick links, glossary, learning path

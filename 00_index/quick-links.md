@@ -123,6 +123,8 @@
 - [Grafana dashboard provisioning](../grafana/configs/2026-10-14-dashboard-provisioning.yaml)
 - [Grafana first datasource query](../grafana/snippets/2026-10-14-first-grafana-datasource-query.py)
 - [Grafana security dashboard lesson](../learn/07-observe-respond/04-grafana-security-dashboard.md) — Build a security and SLO dashboard in Grafana
+- [Respond to a vulnerable-dependency incident](../learn/07-observe-respond/05-incident-case-study.md) — Trace a CVE into DefectDojo, patch, rescan, close the finding
+- [Capstone: a secure delivery pipeline](../learn/07-observe-respond/06-capstone.md) — Pull together secrets, SAST, SCA, SBOM, signing, IaC, GitOps, Vault, Falco and DefectDojo
 - [Grafana security SLO dashboard config](../grafana/configs/security-slo-dashboard.json) — Grafana security and SLO dashboard definition
 - [Falco runtime security primer](../falco/notes/0000-primer-falco.md)
 - [Falco detect shell lesson](../learn/06-policy-secrets-runtime/07-falco-detect-shell.md) — Falco runtime shell detection, tuned by priority and filters
