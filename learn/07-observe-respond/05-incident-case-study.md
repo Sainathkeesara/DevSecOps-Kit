@@ -154,4 +154,4 @@ In the DefectDojo UI, confirm the CVE-2023-45803 finding under `sample-app` / `c
 
 ## Next
 
-[Capstone: a secure delivery pipeline](../../00_index/learning-path.md)
+[Capstone: a secure delivery pipeline](06-capstone.md)

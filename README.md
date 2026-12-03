@@ -13,6 +13,11 @@ Scope runs from Linux and Git fundamentals up through infrastructure as code and
 
 ## Quick links
 - [Grafana Security SLO Dashboard](grafana/configs/security-slo-dashboard.json) — Grafana security and SLO dashboard definition
+- [Grafana Security Dashboard](learn/07-observe-respond/04-grafana-security-dashboard.md) — Build a security and SLO dashboard in Grafana
+- [Prometheus Security Alerts](learn/07-observe-respond/03-prometheus-security-alerts.md) — Alert on the app and on security events with Prometheus
+- [Signed Images Only](learn/06-policy-secrets-runtime/05-signed-images-only.md) — Gatekeeper + Ratify admit only digest-pinned, Cosign-signed images
+- [Falco Detect Shell](learn/06-policy-secrets-runtime/07-falco-detect-shell.md) — Falco runtime shell detection, tuned by priority and filters
+- [Capstone: a secure delivery pipeline](learn/07-observe-respond/06-capstone.md) — Pull together secrets, SAST, SCA, SBOM, signing, IaC, GitOps, Vault, Falco and DefectDojo
 - [A security and SLO dashboard in Grafana](learn/07-observe-respond/04-grafana-security-dashboard.md) — Provision a security and SLO dashboard from a file kept in Git
 - [Alert on the app and on security events](learn/07-observe-respond/03-prometheus-security-alerts.md) — Alert on the app and on security events with Prometheus
 - [Admit only signed images](learn/06-policy-secrets-runtime/05-signed-images-only.md) — Gatekeeper + Ratify admit only digest-pinned, Cosign-signed images
