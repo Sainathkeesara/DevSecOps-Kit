@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## 2026-12-04
 
 ### Added
+- opentofu-015: `learn/08-optional/06-opentofu-optional.md` — Run the Terraform code with OpenTofu: apply the same configuration with OpenTofu and note the differences (L3 optional lesson)
 - tetragon-012: `learn/08-optional/07-tetragon-optional.md` — Runtime enforcement with Tetragon: block a process execution with a TracingPolicy and compare with Falco detection (L4 optional lesson)
 
 ## 2026-12-03
