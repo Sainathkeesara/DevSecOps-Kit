@@ -123,4 +123,4 @@ Assemble the full pipeline end-to-end for the sample app: every scan stage runs,
 
 ## Next
 
-[Learning path](../../00_index/learning-path.md)
+[Secret detection with GitGuardian](../08-optional/01-gitguardian-optional.md)
