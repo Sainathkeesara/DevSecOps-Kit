@@ -3485,3 +3485,8 @@ feat: dependabot-022 — Keep dependencies patched with Dependabot lesson
 - Passed ([x]) argocd-049 — Argo CD: lesson — Deploy per environment from Git with Argo CD · Level: L3 · 2026-11-16
 - Passed ([x]) opa-024 — OPA / Gatekeeper: lesson — Rego basics and testing policies · Level: L2 · 2026-11-16
 - feat: gitguardian-022 Secret detection with GitGuardian lesson
+
+## 2026-12-04
+### Passed
+- Passed ([x]) gitguardian-022 — GitGuardian: lesson — Secret detection with GitGuardian · Level: L3 · 2026-12-04
+- Passed ([x]) snyk-020 — Snyk: lesson — Dependency and container scanning with Snyk · Level: L3 · 2026-12-04
