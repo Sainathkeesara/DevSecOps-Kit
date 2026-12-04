@@ -95,4 +95,4 @@ curl -s -u "$SONAR_TOKEN:" "${SONAR_HOST}/api/qualitygates/project_status?projec
 - Scanner can't reach the server — `SONAR_HOST_URL` must be accessible from the runner (use a public URL or tunnel for local SonarQube).
 
 ## Next
-[Learning path index](../../00_index/learning-path.md)
+[Dependency and container scanning with Snyk](03-snyk-optional.md)
