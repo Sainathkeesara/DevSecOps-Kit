@@ -4,6 +4,11 @@ All notable changes to the DevSecOps-Kit repository will be documented in this f
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 2026-12-04
+
+### Added
+- tetragon-012: `learn/08-optional/07-tetragon-optional.md` — Runtime enforcement with Tetragon: block a process execution with a TracingPolicy and compare with Falco detection (L4 optional lesson)
+
 ## 2026-12-03
 
 ### Added
