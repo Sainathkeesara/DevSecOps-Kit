@@ -87,7 +87,7 @@ Work through the stages in order. Each lesson says what it expects you to know a
 4. Template-based scanning with Nuclei — *not written yet* · needs: Scan the running app with ZAP
 5. IaC scanning with Terrascan — *not written yet* · needs: Block the public bucket with Checkov
 6. Run the Terraform code with OpenTofu — *not written yet* · needs: Plan, apply and destroy with remote state
-7. Runtime enforcement with Tetragon — *not written yet* · needs: Detect a shell in a container with Falco
+7. [Runtime enforcement with Tetragon](../learn/08-optional/07-tetragon-optional.md) · needs: Detect a shell in a container with Falco
 
 ## Reference shelf
 
