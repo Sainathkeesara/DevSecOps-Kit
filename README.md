@@ -12,16 +12,11 @@ A working DevOps and DevSecOps engineer's quick-reference: first-contact notes, 
 Scope runs from Linux and Git fundamentals up through infrastructure as code and Kubernetes delivery, then into the security tooling that rides on top of it — scanning (Trivy, Syft, Grype, Semgrep, CodeQL, Snyk, ZAP, Nuclei), secrets (TruffleHog, Gitleaks, GitGuardian, Vault, Cosign), policy (OPA, Falco, Tetragon, Checkov, Terrascan, tfsec), and delivery (Docker, Kubernetes, Helm, Kustomize, Argo CD, GitHub Actions, Terraform, OpenTofu, Ansible). Cross-cutting folders hold concept primers, cheatsheets, runbooks, starter templates, environment promotion configs, and a lab sandbox. Every entry is written to be adapted for real infrastructure work rather than read end to end.
 
 ## Quick links
-- [Grafana Security SLO Dashboard](grafana/configs/security-slo-dashboard.json) — Grafana security and SLO dashboard definition
-- [Grafana Security Dashboard](learn/07-observe-respond/04-grafana-security-dashboard.md) — Build a security and SLO dashboard in Grafana
-- [Prometheus Security Alerts](learn/07-observe-respond/03-prometheus-security-alerts.md) — Alert on the app and on security events with Prometheus
-- [Signed Images Only](learn/06-policy-secrets-runtime/05-signed-images-only.md) — Gatekeeper + Ratify admit only digest-pinned, Cosign-signed images
-- [Falco Detect Shell](learn/06-policy-secrets-runtime/07-falco-detect-shell.md) — Falco runtime shell detection, tuned by priority and filters
-- [Capstone: a secure delivery pipeline](learn/07-observe-respond/06-capstone.md) — Pull together secrets, SAST, SCA, SBOM, signing, IaC, GitOps, Vault, Falco and DefectDojo
-- [A security and SLO dashboard in Grafana](learn/07-observe-respond/04-grafana-security-dashboard.md) — Provision a security and SLO dashboard from a file kept in Git
-- [Alert on the app and on security events](learn/07-observe-respond/03-prometheus-security-alerts.md) — Alert on the app and on security events with Prometheus
-- [Admit only signed images](learn/06-policy-secrets-runtime/05-signed-images-only.md) — Gatekeeper + Ratify admit only digest-pinned, Cosign-signed images
-- [Detect a shell in a container with Falco](learn/06-policy-secrets-runtime/07-falco-detect-shell.md) — Falco runtime shell detection, tuned by priority and filters
+- [Run the Terraform code with OpenTofu](learn/08-optional/06-opentofu-optional.md) — Run Terraform-compatible IaC with OpenTofu instead of Terraform
+- [Runtime enforcement with Tetragon](learn/08-optional/07-tetragon-optional.md) — eBPF-based runtime security enforcement with Tetragon
+- [Dependency and container scanning with Snyk](learn/08-optional/03-snyk-optional.md) — Scan dependencies and containers for vulnerabilities with Snyk
+- [Secret detection with GitGuardian](learn/08-optional/01-gitguardian-optional.md) — Detect secrets and leaks with the GitGuardian platform
+- [Code quality and security with SonarQube](learn/08-optional/02-sonarqube-optional.md) — Track code quality and security with SonarQube
 
 ## Layout
 - **`00_index/`** — Navigation: topic map, quick links, glossary, learning path
@@ -51,7 +46,7 @@ Scope runs from Linux and Git fundamentals up through infrastructure as code and
 | Snyk | 6 | 4 | 2 | 3 | 1 | 10 | 1 | 1 | 1 |  |  | 29 | 2026-10-08 |
 | GitGuardian | 6 | 4 | 4 | 3 | 2 | 8 |  | 1 |  |  |  | 28 | 2026-10-03 |
 | Argo CD | 6 | 3 | 1 | 2 |  | 11 | 5 |  |  |  |  | 28 | 2026-10-27 |
-| Terraform | 3 | 2 | 4 | 12 | 1 | 5 | 1 |  |  |  |  | 28 | 2026-10-30 |
+| Terraform | 3 | 2 | 4 | 12 | 1 | 5 | 1 |  |  |  |  | 35 | 2026-10-30 |
 | Grype | 5 | 3 | 9 | 2 | 3 |  | 2 | 2 | 1 |  |  | 27 | 2026-10-05 |
 | Semgrep | 3 | 8 | 3 | 1 | 2 |  | 3 | 3 | 2 |  |  | 25 | 2026-10-18 |
 | Falco | 6 | 4 | 3 | 4 | 1 | 4 | 1 | 2 |  |  |  | 25 | 2026-09-30 |
@@ -83,4 +78,4 @@ Counts reflect files inside each category subfolder. `Last verified` is the most
 Recently added Grafana security dashboards and Prometheus security alerts, plus signed-image admission and Falco shell-detection notes. tfsec, Nuclei, Prometheus, and SonarQube remain thin corners where first configs or scripts are still sparse.
 
 ---
-_Last updated: 2026-12-01_
+_Last updated: 2026-12-05_

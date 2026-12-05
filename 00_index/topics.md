@@ -277,7 +277,7 @@
 - **Dockerfiles** (1): [Multi Stage Sbom](../syft/dockerfiles/multi-stage-sbom.Dockerfile)
 - **Notebooks** (4): [Syft Format Comparison Patterns](../syft/notebooks/syft-format-comparison-patterns.ipynb), [Source Vs Library Multiarch](../syft/notebooks/source-vs-library-multiarch.ipynb), [Sbom Layer Package Analysis](../syft/notebooks/sbom-layer-package-analysis.ipynb)  _…and 1 more under `syft/` — browse the folder._
 
-## Terraform · 28 files
+## Terraform · 35 files
 
 - **primer:** [Terraform — quick primer](../terraform/notes/0000-primer-terraform.md)
 - **Notes** (2): [Terraform — Install Terraform, run `terraform init`, and deploy my first VM — what tripped me up](../terraform/notes/2026-08-04-install-terraform-first-vm.md), [Exploring Terraform — state, providers, variables, and modules](../terraform/notes/2026-07-15-explore-terraform.md)
@@ -287,6 +287,7 @@
 - **Snippets** (1): [2026 07 20 Practice Terraform Variables Outputs Datasources](../terraform/snippets/2026-07-20-practice-terraform-variables-outputs-datasources.hcl)
 - **Templates** (5): [Versions](../terraform/templates/module-registry-publish-consume/versions.tf), [Variables](../terraform/templates/module-registry-publish-consume/variables.tf), [Outputs](../terraform/templates/module-registry-publish-consume/outputs.tf)  _…and 2 more under `terraform/` — browse the folder._
 - **Manifests** (1): [Terraform Cloud Workspace Automation](../terraform/manifests/terraform-cloud-workspace-automation.hcl)
+- **eventbridge-lambda** (7): [EventBridge + Lambda main](../terraform/eventbridge-lambda/main.tf), [Variables](../terraform/eventbridge-lambda/variables.tf), [Dev tfvars](../terraform/eventbridge-lambda/environments/dev.tfvars)  _…and 4 more under `terraform/eventbridge-lambda/` — browse the folder._
 
 ## Terrascan · 22 files
 
