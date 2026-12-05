@@ -77,4 +77,4 @@ And open `nuclei-out/first-result.txt`: you should see either a result block wit
 
 ## Next
 
-[IaC scanning with Terrascan](../../00_index/learning-path.md)
+[IaC scanning with Terrascan](05-terrascan-optional.md)

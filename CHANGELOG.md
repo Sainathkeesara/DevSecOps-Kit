@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## 2026-12-05
 
 ### Added
+- terrascan-022: `learn/08-optional/05-terrascan-optional.md` — IaC scanning with Terrascan: scan the Terraform with Terrascan and compare with Checkov (L3 optional lesson)
 - nuclei-009: `learn/08-optional/04-nuclei-optional.md` — Template-based scanning with Nuclei: run Nuclei templates against the running app and explain each result (L3 optional lesson)
 
 ## 2026-12-04
