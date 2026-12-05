@@ -22,6 +22,7 @@
 - [Gitleaks secret scanner primer](../gitleaks/notes/0000-primer-gitleaks.md)
 - [Gitleaks first scan script](../gitleaks/scripts/2026-09-26-run-first-gitleaks-scan.sh)
 - [GitGuardian secrets platform primer](../gitguardian/notes/0000-primer-gitguardian.md)
+- [Secret detection with GitGuardian](../learn/08-optional/01-gitguardian-optional.md) — Detect secrets and leaks with the GitGuardian platform
 - [GitGuardian pre-commit hook](../gitguardian/scripts/pre-commit-hook-ggshield.sh)
 - [Vault secrets management primer](../vault/notes/0000-primer-vault.md)
 
@@ -39,8 +40,10 @@
 - [CodeQL semantic analysis primer](../codeql/notes/0000-primer-codeql.md)
 - [SonarQube quality and security primer](../sonarqube/notes/0000-primer-sonarqube.md)
 - [OWASP ZAP DAST primer](../zap/notes/0000-primer-zap.md)
+- [Code quality and security with SonarQube](../learn/08-optional/02-sonarqube-optional.md) — Track code quality and security with SonarQube
 - [Nuclei template scanner primer](../nuclei/notes/0000-primer-nuclei.md)
 - [Snyk dependency and container security primer](../snyk/notes/0000-primer-snyk.md)
+- [Dependency and container scanning with Snyk](../learn/08-optional/03-snyk-optional.md) — Scan dependencies and containers for vulnerabilities with Snyk
 
 ### Build and sign container images
 
@@ -70,6 +73,7 @@
 - [Minimal namespace config](../kubernetes/configs/2026-10-14-minimal-namespace.yaml)
 - [Helm package manager primer](../helm/notes/0000-primer-helm.md)
 - [Kustomize YAML customization primer](../kustomize/notes/0000-primer-kustomize.md)
+- [Runtime enforcement with Tetragon](../learn/08-optional/07-tetragon-optional.md) — eBPF-based runtime security enforcement on Kubernetes
 
 ### Write and test infrastructure code
 
@@ -78,6 +82,7 @@
 - [OpenTofu primer](../opentofu/notes/0000-primer-opentofu.md)
 - [Ansible infrastructure workflow](../ansible/docs/wired-ansible-infrastructure-workflow.md)
 - [Ansible bootstrap target node](../ansible/scripts/bootstrap-target-node.sh)
+- [Run IaC with OpenTofu](../learn/08-optional/06-opentofu-optional.md) — Run Terraform-compatible IaC with OpenTofu instead of Terraform
 
 ### Manage secrets and access
 

@@ -104,4 +104,4 @@ On your own, add a Snyk container scan job to the sample app's CI workflow that 
 
 ## Next
 
-[Template-based scanning with Nuclei](../../00_index/learning-path.md)
+[Template-based scanning with Nuclei](04-nuclei-optional.md)
