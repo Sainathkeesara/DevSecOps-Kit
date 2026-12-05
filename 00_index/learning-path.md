@@ -84,7 +84,7 @@ Work through the stages in order. Each lesson says what it expects you to know a
 1. [Secret detection with GitGuardian](../learn/08-optional/01-gitguardian-optional.md) · needs: Search the whole history and verify secrets with TruffleHog
 2. [Code quality and security with SonarQube](../learn/08-optional/02-sonarqube-optional.md) · needs: Follow tainted data with CodeQL
 3. [Dependency and container scanning with Snyk](../learn/08-optional/03-snyk-optional.md) · needs: Keep dependencies patched with Dependabot, Gate the image on Trivy findings in CI
-4. Template-based scanning with Nuclei — *not written yet* · needs: Scan the running app with ZAP
+4. [Template-based scanning with Nuclei](../learn/08-optional/04-nuclei-optional.md) · needs: Scan the running app with ZAP
 5. [IaC scanning with Terrascan](../learn/08-optional/05-terrascan-optional.md) · needs: Block the public bucket with Checkov
 6. [Run the Terraform code with OpenTofu](../learn/08-optional/06-opentofu-optional.md) · needs: Plan, apply and destroy with remote state
 7. [Runtime enforcement with Tetragon](../learn/08-optional/07-tetragon-optional.md) · needs: Detect a shell in a container with Falco
