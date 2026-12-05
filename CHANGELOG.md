@@ -4,6 +4,11 @@ All notable changes to the DevSecOps-Kit repository will be documented in this f
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 2026-12-05
+
+### Added
+- terrascan-022: `learn/08-optional/05-terrascan-optional.md` — IaC scanning with Terrascan: scan the Terraform with Terrascan and compare with Checkov (L3 optional lesson)
+
 ## 2026-12-04
 
 ### Added
