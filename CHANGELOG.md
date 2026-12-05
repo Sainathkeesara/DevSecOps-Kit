@@ -4,6 +4,11 @@ All notable changes to the DevSecOps-Kit repository will be documented in this f
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 2026-12-05
+
+### Added
+- nuclei-009: `learn/08-optional/04-nuclei-optional.md` — Template-based scanning with Nuclei: run Nuclei templates against the running app and explain each result (L3 optional lesson)
+
 ## 2026-12-04
 
 ### Added
