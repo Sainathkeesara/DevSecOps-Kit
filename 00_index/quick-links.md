@@ -11,6 +11,7 @@
 - [Public-read S3 bucket target](../checkov/configs/public-bucket/main.tf)
 - [tfsec Terraform security scanner primer](../tfsec/notes/0000-primer-tfsec.md)
 - [Terrascan IaC scanner primer](../terrascan/notes/0000-primer-terrascan.md)
+- [IaC scanning with Terrascan](../learn/08-optional/05-terrascan-optional.md) — Optional lesson: install Terrascan and run a first IaC scan.
 - [OPA policy engine primer](../opa/notes/0000-primer-opa.md)
 - [OPA Rego basics](../learn/06-policy-secrets-runtime/01-rego-basics.md)
 - [Semgrep SAST primer](../semgrep/notes/0000-primer-semgrep.md)
@@ -42,6 +43,7 @@
 - [OWASP ZAP DAST primer](../zap/notes/0000-primer-zap.md)
 - [Code quality and security with SonarQube](../learn/08-optional/02-sonarqube-optional.md) — Track code quality and security with SonarQube
 - [Nuclei template scanner primer](../nuclei/notes/0000-primer-nuclei.md)
+- [Template-based scanning with Nuclei](../learn/08-optional/04-nuclei-optional.md) — Optional lesson: YAML templates, severity filtering, CI integration.
 - [Snyk dependency and container security primer](../snyk/notes/0000-primer-snyk.md)
 - [Dependency and container scanning with Snyk](../learn/08-optional/03-snyk-optional.md) — Scan dependencies and containers for vulnerabilities with Snyk
 
