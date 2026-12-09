@@ -7,19 +7,15 @@
 
 ## Who this is for
 
-A working DevOps and DevSecOps engineer's quick-reference: first-contact notes, runnable snippets, configs, and starter templates for the tools you reach for every day. Use it as a shelf you grab from, not a tutorial site. It deliberately does not try to replace each tool's official docs.
-
-## What's in here
-
-Scope runs from Linux and Git fundamentals up through infrastructure as code and Kubernetes delivery, then into the security tooling that rides on top of it — scanning (Trivy, Syft, Grype, Semgrep, CodeQL, Snyk, ZAP, Nuclei), secrets (TruffleHog, Gitleaks, GitGuardian, Vault, Cosign), policy (OPA, Falco, Tetragon, Checkov, Terrascan, tfsec), and delivery (Docker, Kubernetes, Helm, Kustomize, Argo CD, GitHub Actions, Terraform, OpenTofu, Ansible). Cross-cutting folders hold concept primers, cheatsheets, runbooks, starter templates, environment promotion configs, and a lab sandbox. Every entry is written to be adapted for real infrastructure work rather than read end to end.
+A working DevOps and DevSecOps engineer's quick-reference: first-contact notes, runnable snippets, configs, and starter templates for the tools you reach for every day. Use it as a shelf you grab from, not a tutorial site. It deliberately does not try to replace each tool's official docs. The kit covers scanning (Trivy, Syft, Grype, Semgrep, CodeQL, Snyk, ZAP, Nuclei), secrets (TruffleHog, Gitleaks, GitGuardian, Vault, Cosign), policy (OPA, Falco, Tetragon, Checkov, Terrascan, tfsec), and delivery (Docker, Kubernetes, Helm, Kustomize, Argo CD, GitHub Actions, Terraform, OpenTofu, Ansible), plus Linux, Git, and supply-chain fundamentals.
 
 ## Quick links
 
-- [IaC scanning with Terrascan](learn/08-optional/05-terrascan-optional.md) — IaC scanning with Terrascan — optional lesson covering install, config, and first scan.
-- [Template-based scanning with Nuclei](learn/08-optional/04-nuclei-optional.md) — Template-based scanning with Nuclei — optional lesson on YAML templates and CI integration.
-- [Run the Terraform code with OpenTofu](learn/08-optional/06-opentofu-optional.md) — Run Terraform code with OpenTofu — optional lesson on the Terraform-compatible IaC tool.
-- [Runtime enforcement with Tetragon](learn/08-optional/07-tetragon-optional.md) — Runtime enforcement with Tetragon — optional lesson on eBPF-based runtime security.
-- [Dependency and container scanning with Snyk](learn/08-optional/03-snyk-optional.md) — Dependency and container scanning with Snyk — optional lesson on SCA and container security.
+- [IaC scanning with Terrascan](learn/08-optional/05-terrascan-optional.md) — Run Terrascan against a misconfigured Terraform file and compare its output with Checkov.
+- [Template-based scanning with Nuclei](learn/08-optional/04-nuclei-optional.md) — Run Nuclei YAML templates against a running app and read each result.
+- [Run the Terraform code with OpenTofu](learn/08-optional/06-opentofu-optional.md) — Apply a Terraform configuration with OpenTofu and note where the two tools diverge.
+- [Runtime enforcement with Tetragon](learn/08-optional/07-tetragon-optional.md) — Turn a Tetragon TracingPolicy into an enforcement (blocking) policy, contrasted with Falco detection.
+- [Dependency and container scanning with Snyk](learn/08-optional/03-snyk-optional.md) — Scan dependencies and container images with Snyk and gate CI on the result.
 
 ## Layout
 
@@ -41,12 +37,12 @@ Scope runs from Linux and Git fundamentals up through infrastructure as code and
 
 | Tool | notes | docs | scripts | configs | snippets | templates | manifests | dockerfiles | notebooks | policies | charts | Total | Last verified |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| trufflehog | 4 | 4 | 3 | 2 | 3 | 28 | 2 | 2 | 3 |  |  | 51 | 2026-10-13 |
+| trufflehog | 4 | 4 | 3 | 2 | 3 | 28 | 2 | 2 | 3 | 2 |  | 51 | 2026-10-13 |
 | checkov | 4 | 6 | 4 | 4 | 4 | 16 | 3 |  | 4 | 2 |  | 47 | 2026-09-17 |
 | syft | 5 | 8 | 5 | 1 | 3 | 13 | 4 | 1 | 4 |  |  | 44 | 2026-10-10 |
 | trivy | 8 | 6 | 6 | 4 | 1 | 10 | 2 | 1 | 2 |  |  | 40 | 2026-10-11 |
 | opa | 5 | 4 | 2 | 2 | 8 | 8 | 5 |  | 1 |  |  | 35 | 2026-10-06 |
-| terraform | 3 | 2 | 4 | 12 | 1 | 5 | 1 |  |  |  | 7 | 35 | 2026-10-30 |
+| terraform | 3 | 2 | 4 | 12 | 1 | 5 | 1 |  |  |  | 4 | 35 | 2026-10-30 |
 | ansible | 3 | 1 | 5 | 3 | 1 | 21 |  |  |  |  |  | 34 | 2026-09-22 |
 | codeql | 5 | 4 | 2 | 2 | 6 | 7 | 3 | 1 | 2 |  |  | 32 | 2026-10-08 |
 | zap | 6 | 5 | 3 | 3 | 4 | 7 | 1 | 1 | 1 |  |  | 31 | 2026-10-14 |
@@ -77,7 +73,7 @@ Scope runs from Linux and Git fundamentals up through infrastructure as code and
 | tfsec | 3 |  | 1 | 1 | 1 |  |  |  |  |  |  | 6 | - |
 | nuclei | 3 |  | 1 | 1 |  |  |  |  |  |  |  | 5 | - |
 
-Counts reflect files inside each category subfolder. `Last verified` is the most recent `last_verified` marker found in that tool's docs; `-` means none found yet.
+Counts reflect files inside each category subfolder. `Last verified` is the most recent `last_verified` marker found in that tool's docs' front-matter; `-` means none found yet.
 
 </details>
 
@@ -86,5 +82,4 @@ Counts reflect files inside each category subfolder. `Last verified` is the most
 Currently filling out the optional tool lessons (Terrascan, Nuclei, OpenTofu, Tetragon, Snyk) and first-contact primers across the per-tool folders.
 
 ---
-
 _Last updated: 2026-12-08_
