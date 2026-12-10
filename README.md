@@ -1,38 +1,38 @@
 # DevSecOps-Kit
-> A working DevOps and DevSecOps engineer's quick-reference: first-contact notes, runnable snippets, configs, and starter templates across scanning, secrets, SBOMs, supply-chain security, policy, infrastructure automation, and observability.
+> A working DevOps and DevSecOps engineer's quick-reference for scanning, secrets, policy, SBOMs, and delivery tools.
 
 [![Last commit](https://img.shields.io/github/last-commit/Sainathkeesara/DevSecOps-Kit)](https://github.com/Sainathkeesara/DevSecOps-Kit/commits/master) [![Top language](https://img.shields.io/github/languages/top/Sainathkeesara/DevSecOps-Kit)](https://github.com/Sainathkeesara/DevSecOps-Kit) [![Languages](https://img.shields.io/github/languages/count/Sainathkeesara/DevSecOps-Kit)](https://github.com/Sainathkeesara/DevSecOps-Kit) [![Repo size](https://img.shields.io/github/repo-size/Sainathkeesara/DevSecOps-Kit)](https://github.com/Sainathkeesara/DevSecOps-Kit)
 
-> **New here? Start at [the learning path](00_index/learning-path.md).** It walks you from first-contact to confident in a sensible order — read that before the reference tables.
+> **New here? Start at [the learning path](00_index/learning-path.md).** It walks you from first contact to confident use in a sensible order — read that before this table.
 
 ## Who this is for
 
-A working DevOps and DevSecOps engineer's quick-reference: first-contact notes, runnable snippets, and configs for the tools on this shelf — scanning (Trivy, Grype, Syft, Snyk, ZAP, Nuclei, Semgrep, CodeQL), secrets (TruffleHog, Gitleaks, GitGuardian, Vault, Cosign), policy (OPA, Falco, Tetragon, Checkov, Terrascan, tfsec), and delivery (Docker, Kubernetes, Helm, Kustomize, Argo CD, GitHub Actions, Terraform, OpenTofu, Ansible). Use it as a shelf you grab from, not a tutorial site. It deliberately does not try to replace each tool's official docs.
+A working DevOps and DevSecOps engineer's quick-reference: first-contact notes, runnable snippets, and configs for the tools on this shelf — scanning (Trivy, Grype, Syft, Snyk, ZAP, Nuclei, Semgrep, CodeQL), secrets (TruffleHog, Gitleaks, GitGuardian, Vault, Cosign), policy (OPA, Falco, Tetragon, Checkov, Terrascan, tfsec), and delivery (Docker, Kubernetes, Helm, Kustomize, Argo CD, GitHub Actions, Terraform, OpenTofu, Ansible). Use it as a shelf you grab from, not a tutorial site. It does not try to replace each tool's official docs.
 
 ## What's in here
 
-The kit holds per-tool folders for the security and delivery tools above, plus cross-cutting folders for shared material: ordered lessons under `learn/`, concepts and how-to guides under `docs/`, shell toolkits under `scripts/`, copy-paste snippets under `snippets/`, starter templates under `templates/`, dev/staging/prod Terraform environments under `environments/`, lab mini-projects under `lab/`, and architecture diagrams under `assets/`. Everything is written to be adapted for real infrastructure work rather than read end to end.
+The kit holds per-tool folders for security and delivery tools, plus cross-cutting material: ordered lessons under `learn/`, guides and references under `docs/`, shell helpers under `scripts/`, copy-paste snippets under `snippets/`, starter templates under `templates/`, Terraform environment layouts under `environments/`, lab sandboxes under `lab/`, and diagrams under `assets/`. Content is written to adapt to real infrastructure work.
 
 ## Quick links
 
-- [05 Terrascan Optional](learn/08-optional/05-terrascan-optional.md) — Scan Terraform with Terrascan and compare its findings with Checkov.
-- [04 Nuclei Optional](learn/08-optional/04-nuclei-optional.md) — Run Nuclei YAML templates against a running app and explain each match.
-- [06 Opentofu Optional](learn/08-optional/06-opentofu-optional.md) — Apply the same config with OpenTofu and note where it diverges from Terraform.
-- [07 Tetragon Optional](learn/08-optional/07-tetragon-optional.md) — Block a matched exec before it runs — Tetragon enforcement vs Falco detection.
-- [03 Snyk Optional](learn/08-optional/03-snyk-optional.md) — Gate dependencies and container images on severity with the Snyk CLI.
+- [05 Terrascan Optional](learn/08-optional/05-terrascan-optional.md) — Scan Terraform with Terrascan and compare findings with Checkov.
+- [04 Nuclei Optional](learn/08-optional/04-nuclei-optional.md) — Run Nuclei templates against a running app and explain matches.
+- [06 OpenTofu Optional](learn/08-optional/06-opentofu-optional.md) — Apply the same config with OpenTofu and note differences from Terraform.
+- [07 Tetragon Optional](learn/08-optional/07-tetragon-optional.md) — Block a matched exec with Tetragon enforcement versus Falco detection.
+- [03 Snyk Optional](learn/08-optional/03-snyk-optional.md) — Gate dependencies and images on severity with the Snyk CLI.
 
 ## Layout
 
-- **`00_index/`** — Navigation: topic map, quick links, glossary, learning path
-- **`learn/`** — Ordered lessons that follow the learning path (stage-by-stage, hands-on)
-- **`docs/`** — Concepts, how-to guides, reference, runbooks, troubleshooting, and setup notes
-- **`scripts/`** — Shell toolkits, pipeline helpers, and reusable utilities
-- **`snippets/`** — Copy-paste cheatsheets and one-liners
-- **`templates/`** — Starter configs for Kubernetes, Terraform, and platform tooling
-- **`environments/`** — Terraform environment configs (dev / staging / prod) and promotion workflow
-- **`lab/`** — Mini-projects and learning sandboxes
-- **`assets/`** — Architecture diagrams and workflow illustrations
-- **`<tool>/`** — Per-tool folders (notes, docs, scripts, configs, snippets, templates, manifests, dockerfiles, notebooks)
+- `00_index/` — Navigation: topics, quick links, glossary, learning path
+- `learn/` — Ordered lessons that follow the learning path
+- `docs/` — Concepts, how-to guides, reference, runbooks, troubleshooting, setup
+- `scripts/` — Shell toolkits, pipeline helpers, reusable utilities
+- `snippets/` — Copy-paste cheatsheets and one-liners
+- `templates/` — Starter configs for Kubernetes, Terraform, and platform tooling
+- `environments/` — Terraform dev/staging/prod layouts and promotion workflow
+- `lab/` — Mini-projects and learning sandboxes
+- `assets/` — Architecture diagrams and workflow illustrations
+- `<tool>/` — Per-tool folders (notes, docs, scripts, configs, snippets, templates, manifests, dockerfiles, notebooks)
 
 ## Coverage
 
@@ -77,12 +77,12 @@ The kit holds per-tool folders for the security and delivery tools above, plus c
 | Nuclei | 3 |  | 1 | 1 |  |  |  |  |  |  |  | 5 | 2026-10-15 |
 </details>
 
-Counts reflect files inside each category subfolder. `Last verified` is the most recent `last_verified` marker found in that tool's docs; `-` means none found yet.
+Counts reflect files inside each category subfolder. `Last verified` is the most recent `last_verified` marker found in that tool's docs; `-` means none found.
 
 ## Status
 
-Currently working through the optional tool lessons (Terrascan, Nuclei, OpenTofu, Tetragon, Snyk) and first-contact primers across the per-tool folders.
+Working through optional tool lessons (Terrascan, Nuclei, OpenTofu, Tetragon, Snyk) and first-contact primers across per-tool folders.
 
 ---
 
-_Last updated: 2026-12-09_
+_Last updated: 2026-12-10_
