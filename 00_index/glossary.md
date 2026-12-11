@@ -412,6 +412,8 @@
 
 **Plan (OpenTofu/Terraform)** — Diff showing what changes OpenTofu will make. Example: `tofu plan`.
 
+**null_resource (OpenTofu/Terraform)** — A Terraform/OpenTofu resource that runs local provisioners or commands (e.g. scripts) as part of a plan/apply, without managing a remote object. Often used for ad-hoc steps that don't map to a cloud API.
+
 **Init (Terraform)** — The `terraform init` command that downloads provider plugins and sets up the working directory before other Terraform commands can run.
 
 **SonarQube** — Static analysis platform inspecting code for bugs, code smells, and security issues with Quality Gates enforced in CI.

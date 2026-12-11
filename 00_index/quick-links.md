@@ -16,17 +16,17 @@
 - [TruffleHog — quick primer](../trufflehog/notes/0000-primer-trufflehog.md) — TruffleHog secret scanner primer — regex and entropy detection.
 - [First Secret Scan](../trufflehog/snippets/2026-10-14-first-secret-scan.sh) — First TruffleHog secret scan on a local repo.
 - [Gitleaks — quick primer](../gitleaks/notes/0000-primer-gitleaks.md) — Gitleaks secret scanner primer — TOML rules and pre-commit modes.
-- [# last_verified: 2026-09-26 · gitleaks n/a](../gitleaks/scripts/2026-09-26-run-first-gitleaks-scan.sh) — Run your first gitleaks secret scan.
+- [Run your first gitleaks secret scan](../gitleaks/scripts/2026-09-26-run-first-gitleaks-scan.sh) — Run your first gitleaks secret scan.
 - [GitGuardian — quick primer](../gitguardian/notes/0000-primer-gitguardian.md) — GitGuardian secrets platform primer — ggshield CLI and policies.
-- [Minimal GitGuardian pre-commit hook integration](../gitguardian/scripts/pre-commit-hook-ggshield.sh) — GitGuardian pre-commit hook for staged secret scanning.
+- [GitGuardian pre-commit hook](../gitguardian/scripts/pre-commit-hook-ggshield.sh) — GitGuardian pre-commit hook for staged secret scanning.
 - [HashiCorp Vault — quick primer](../vault/notes/0000-primer-vault.md) — Vault secrets management primer — KV, dynamic secrets, and sealing.
 
 ### Generate SBOMs and scan for vulnerabilities
 
 - [Syft — quick primer](../syft/notes/0000-primer-syft.md) — Syft SBOM generation primer — CycloneDX, SPDX, and Syft JSON output.
-- [Generate SBOMs in every format Syft supports for a container image](../syft/scripts/gen-multi-format-sboms.sh) — Generate SBOMs in every format Syft supports.
+- [Generate SBOMs in every format Syft supports](../syft/scripts/gen-multi-format-sboms.sh) — Generate SBOMs in every format Syft supports.
 - [Grype — quick primer](../grype/notes/0000-primer-grype.md) — Grype vulnerability scanner primer — CVE matching for images and filesystems.
-- [Grype + Syft integration guide for container image SBOM workflows](../grype/docs/grype-syft-integration-guide.md) — Grype + Syft integration guide for container SBOM workflows.
+- [Grype + Syft integration guide](../grype/docs/grype-syft-integration-guide.md) — Grype + Syft integration guide for container SBOM workflows.
 - [Trivy — quick primer](../trivy/notes/0000-primer-trivy.md) — Trivy scanner primer — containers, configs, and filesystems.
 - [Dependency and container scanning with Snyk](../learn/08-optional/03-snyk-optional.md) — Dependency and container scanning with Snyk — CLI gating and fix PRs.
 
@@ -48,7 +48,7 @@
 ### Set up CI/CD and GitOps
 
 - [GitHub Actions — quick primer](../github-actions/notes/0000-primer-github-actions.md) — GitHub Actions quick primer — workflows, runners, events.
-- [GitHub Actions — run my first workflow and record what happened](../github-actions/notes/2026-10-14-run-first-workflow.md) — Run your first GitHub Actions workflow.
+- [GitHub Actions — run my first workflow](../github-actions/notes/2026-10-14-run-first-workflow.md) — Run your first GitHub Actions workflow.
 - [Trigger First Workflow Gh](../github-actions/snippets/2026-10-14-trigger-first-workflow-gh.sh) — Trigger a workflow with the gh CLI.
 - [ArgoCD — quick primer](../argocd/notes/0000-primer-argocd.md) — Argo CD GitOps primer — install and deploy your first app.
 - [ArgoCD App of Apps — Multi-Environment GitOps Scaffold](../argocd/templates/app-of-apps-multienv/README.md) — Argo CD app-of-apps multi-env scaffold.
@@ -67,6 +67,7 @@
 
 - [Terraform — quick primer](../terraform/notes/0000-primer-terraform.md) — Terraform quick primer — state, providers, variables, modules.
 - [OpenTofu — quick primer](../opentofu/notes/0000-primer-opentofu.md) — OpenTofu primer — the open-source Terraform fork.
+- [Run the Terraform code with OpenTofu](../learn/08-optional/06-opentofu-optional.md) — Apply the same Terraform config with OpenTofu and note where it diverges.
 - [How I wired Ansible into my infrastructure workflow](../ansible/docs/wired-ansible-infrastructure-workflow.md) — Ansible infrastructure workflow — wired into a real provisioning flow.
 - [Bootstrap Target Node](../ansible/scripts/bootstrap-target-node.sh) — Ansible bootstrap target node — prepare a host for management.
 
