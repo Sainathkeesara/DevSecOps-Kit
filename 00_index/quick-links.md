@@ -16,7 +16,7 @@
 - [TruffleHog — quick primer](../trufflehog/notes/0000-primer-trufflehog.md) — TruffleHog secret scanner primer — regex and entropy detection.
 - [First Secret Scan](../trufflehog/snippets/2026-10-14-first-secret-scan.sh) — First TruffleHog secret scan on a local repo.
 - [Gitleaks — quick primer](../gitleaks/notes/0000-primer-gitleaks.md) — Gitleaks secret scanner primer — TOML rules and pre-commit modes.
-- [# last_verified: 2026-09-26 · gitleaks n/a](../gitleaks/scripts/2026-09-26-run-first-gitleaks-scan.sh) — Run your first gitleaks secret scan.
+- [Run your first gitleaks secret scan](../gitleaks/scripts/2026-09-26-run-first-gitleaks-scan.sh) — Run your first gitleaks secret scan.
 - [GitGuardian — quick primer](../gitguardian/notes/0000-primer-gitguardian.md) — GitGuardian secrets platform primer — ggshield CLI and policies.
 - [Minimal GitGuardian pre-commit hook integration](../gitguardian/scripts/pre-commit-hook-ggshield.sh) — GitGuardian pre-commit hook for staged secret scanning.
 - [HashiCorp Vault — quick primer](../vault/notes/0000-primer-vault.md) — Vault secrets management primer — KV, dynamic secrets, and sealing.
@@ -67,6 +67,7 @@
 
 - [Terraform — quick primer](../terraform/notes/0000-primer-terraform.md) — Terraform quick primer — state, providers, variables, modules.
 - [OpenTofu — quick primer](../opentofu/notes/0000-primer-opentofu.md) — OpenTofu primer — the open-source Terraform fork.
+- [Apply the same config with OpenTofu](../learn/08-optional/06-opentofu-optional.md) — Apply the same config with OpenTofu and note differences from Terraform.
 - [How I wired Ansible into my infrastructure workflow](../ansible/docs/wired-ansible-infrastructure-workflow.md) — Ansible infrastructure workflow — wired into a real provisioning flow.
 - [Bootstrap Target Node](../ansible/scripts/bootstrap-target-node.sh) — Ansible bootstrap target node — prepare a host for management.
 
