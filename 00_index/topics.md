@@ -2,368 +2,367 @@
 
 > A map of what is here. For a beginner-to-advanced reading order, see [learning-path.md](learning-path.md).
 
-## TruffleHog · 51 files
+## Ansible · 34 files
 
-- **primer:** [TruffleHog — quick primer](../trufflehog/notes/0000-primer-trufflehog.md)
-- **notes** (3): [Explore the TruffleHog CLI — what's there](../trufflehog/notes/2026-07-27-explore-cli.md), [Following the TruffleHog quickstart — what tripped me up](../trufflehog/notes/2026-05-27-following-trufflehog-quickstart.md), [Installing TruffleHog and scanning a local repo](../trufflehog/notes/2026-05-27-install-trufflehog.md)
-- **docs** (4): [TruffleHog output format reference — JSON, SARIF, and CSV for CI ingestion](../trufflehog/docs/trufflehog-output-formats-json-sarif-csv.md), [TruffleHog integration reference for secret detection](../trufflehog/docs/trufflehog-integration-reference-secret-detection.md), [Comparing TruffleHog scan modes: git history vs filesystem vs S3 buckets](../trufflehog/docs/comparing-scan-modes-git-filesystem-s3.md) — _…and 1 more under `trufflehog/`_
-- **scripts** (3): [multi repo scan pipeline](../trufflehog/scripts/multi-repo-scan-pipeline.sh), [analyze trufflehog results](../trufflehog/scripts/analyze-trufflehog-results.py), [pre commit scan pipeline](../trufflehog/scripts/pre-commit-scan-pipeline.sh)
-- **configs** (2): [custom detector rules](../trufflehog/configs/custom-detector-rules.yaml), [trufflehog custom regex config](../trufflehog/configs/trufflehog-custom-regex-config.yaml)
-- **snippets** (3): [scan github repo for secrets](../trufflehog/snippets/scan-github-repo-for-secrets.sh), [fake secrets test](../trufflehog/snippets/fake-secrets-test.sh), [2026 10 14 first secret scan](../trufflehog/snippets/2026-10-14-first-secret-scan.sh)
-- **templates** (28): [.gitignore](../trufflehog/templates/github-secret-scanning-integration/.gitignore), [Makefile](../trufflehog/templates/github-secret-scanning-integration/Makefile), [TruffleHog GitHub Secret Scanning Integration](../trufflehog/templates/github-secret-scanning-integration/README.md) — _…and 25 more under `trufflehog/`_
-- **manifests** (2): [trufflehog pr secret scan reusable](../trufflehog/manifests/trufflehog-pr-secret-scan-reusable.yaml), [trufflehog cicd pipeline](../trufflehog/manifests/trufflehog-cicd-pipeline.yaml)
-- **dockerfiles** (2): [pre commit scanner](../trufflehog/dockerfiles/pre-commit-scanner.Dockerfile), [pipeline scanner](../trufflehog/dockerfiles/pipeline-scanner.Dockerfile)
-- **notebooks** (3): [analyzing trufflehog false positives](../trufflehog/notebooks/analyzing-trufflehog-false-positives.ipynb), [detector comparison patterns](../trufflehog/notebooks/detector-comparison-patterns.ipynb), [trufflehog scan modes comparison](../trufflehog/notebooks/trufflehog-scan-modes-comparison.ipynb)
+- **notes** (3): [Roles VS Tasks](../ansible/notes/roles-vs-tasks.md), [Followed Ansible Quickstart What Tripped Me Up](../ansible/notes/2026-08-25-followed-ansible-quickstart-what-tripped-me-up.md), [Verify Ansible CVE 2026 33228 Paths](../ansible/notes/2026-08-17-verify-ansible-cve-2026-33228-paths.md)
+- **docs** (1): [Wired Ansible Infrastructure Workflow](../ansible/docs/wired-ansible-infrastructure-workflow.md)
+- **scripts** (5): [Reusable Inventory Generator From Terraform Outputs For Ansible](../ansible/scripts/reusable-inventory-generator-from-terraform-outputs-for-ansible.py), [Bootstrap](../ansible/scripts/bootstrap.sh), [Bootstrap Target Node](../ansible/scripts/bootstrap-target-node.sh) — _…and 2 more under `ansible/`_
+- **configs** (3): [Terraform Nginx Integration](../ansible/configs/terraform-nginx-integration.yaml), [Small Ansible Project](../ansible/configs/small-ansible-project.yaml), [Inventory Groups Host Vars](../ansible/configs/2026-09-15-inventory-groups-host-vars.yaml)
+- **snippets** (1): [Minimal Ansible Playbook Package Service](../ansible/snippets/2026-08-25-minimal-ansible-playbook-package-service.yaml)
+- **templates** (21): [Main](../ansible/templates/project-scaffold-ansible-terraform-kubernetes/terraform/modules/vpc/main.tf), [Main](../ansible/templates/project-scaffold-ansible-terraform-kubernetes/terraform/main.tf), [Kustomization](../ansible/templates/project-scaffold-ansible-terraform-kubernetes/kubernetes/overlays/dev/kustomization.yaml) — _…and 18 more under `ansible/`_
+
+## Argo CD · 28 files
+
+- **primer:** [Argo CD — quick primer](../argocd/notes/0000-primer-argocd.md)
+- **notes** (6): [Quickstart Tripups](../argocd/notes/2026-08-12-quickstart-tripups.md), [Verify Readme Layout](../argocd/notes/2026-08-01-verify-readme-layout.md), [Verify Readme Layout](../argocd/notes/2026-07-31-verify-readme-layout.md) — _…and 3 more under `argocd/`_
+- **docs** (3): [Multi Environment Gitops Delivery](../argocd/docs/multi-environment-gitops-delivery.md), [Helm Kustomize Composition](../argocd/docs/helm-kustomize-composition.md), [Gitops Workflow Wiring](../argocd/docs/gitops-workflow-wiring.md)
+- **scripts** (1): [Argocd API Automation](../argocd/scripts/argocd-api-automation.sh)
+- **configs** (2): [Values Dev](../argocd/configs/2026-09-20-values-dev.yaml), [Private Repo Credentials RBAC](../argocd/configs/2026-08-17-private-repo-credentials-rbac.yaml)
+- **templates** (11): [Staging](../argocd/templates/app-of-apps-multienv/values/environments/staging.yaml), [Production](../argocd/templates/app-of-apps-multienv/values/environments/production.yaml), [Development](../argocd/templates/app-of-apps-multienv/values/environments/development.yaml) — _…and 8 more under `argocd/`_
+- **manifests** (5): [Helm Guestbook Application](../argocd/manifests/helm-guestbook-application.yaml), [Application Set With Matrix Generator](../argocd/manifests/application-set-with-matrix-generator.yaml), [Install](../argocd/manifests/2026-10-28-install.yaml) — _…and 2 more under `argocd/`_
 
 ## Checkov · 47 files
 
 - **primer:** [Checkov — quick primer](../checkov/notes/0000-primer-checkov.md)
-- **notes** (3): [2026-05-27: Following the official Checkov quickstart — what tripped me up](../checkov/notes/2026-05-27-checkov-quickstart-trip-ups.md), [2026-05-26: CLI vs SDK scanning with Checkov](../checkov/notes/2026-05-26-cli-vs-sdk-comparison.md), [Scanning a Terraform plan with Checkov](../checkov/notes/2026-05-25-scan-terraform-plan.md)
-- **docs** (6): [Checkov v3 migration guide: removed flags, custom-check API changes, and CI updates](../checkov/docs/checkov-v3-migration-guide.md), [Checkov AI infrastructure checks reference](../checkov/docs/checkov-ai-infrastructure-checks.md), [Checkov integration patterns: Terraform plan scanning and custom policies](../checkov/docs/checkov-integration-patterns.md) — _…and 3 more under `checkov/`_
-- **scripts** (4): [deep terraform plan scan](../checkov/scripts/deep-terraform-plan-scan.sh), [validate policies](../checkov/scripts/validate-policies.sh), [checkov health check and rollback](../checkov/scripts/checkov-health-check-and-rollback.sh) — _…and 1 more under `checkov/`_
-- **configs** (4): [checkov ci config](../checkov/configs/checkov-ci-config.yaml), [platform config](../checkov/configs/platform-config.yaml), [checkov skip severity config](../checkov/configs/checkov-skip-severity-config.yaml) — _…and 1 more under `checkov/`_
-- **snippets** (4): [scan kubernetes](../checkov/snippets/scan-kubernetes.sh), [scan a terraform file](../checkov/snippets/scan-a-terraform-file.py), [scan terraform dir](../checkov/snippets/scan-terraform-dir.py) — _…and 1 more under `checkov/`_
-- **templates** (16): [example caller workflow](../checkov/templates/multi-repo-drift-auto-pr-remediation/example-caller-workflow.yml), [Checkov Multi-Repository Drift Detection and Auto-PR Remediation Scaffold](../checkov/templates/multi-repo-drift-auto-pr-remediation/README.md), [repositories](../checkov/templates/multi-repo-drift-auto-pr-remediation/repositories.yaml) — _…and 13 more under `checkov/`_
-- **manifests** (3): [checkov sarif pr blocking](../checkov/manifests/checkov-sarif-pr-blocking.yaml), [checkov gitlab ci multi cloud drift](../checkov/manifests/checkov-gitlab-ci-multi-cloud-drift.yaml), [layered checkov ci pr gate deep scan merge block](../checkov/manifests/layered-checkov-ci-pr-gate-deep-scan-merge-block.yaml)
-- **notebooks** (4): [compare static vs plan scanning](../checkov/notebooks/compare-static-vs-plan-scanning.ipynb), [compare cross module scanning limitations](../checkov/notebooks/compare-cross-module-scanning-limitations.ipynb), [compare custom policy expressiveness](../checkov/notebooks/compare-custom-policy-expressiveness.ipynb) — _…and 1 more under `checkov/`_
-- **policies** (2): [no public s3 buckets](../checkov/policies/no-public-s3-buckets/no_public_s3_buckets.yaml), [no public bucket](../checkov/policies/ckv2-no-public-bucket/no_public_bucket.yaml)
-
-## Syft · 44 files
-
-- **primer:** [Syft — quick primer](../syft/notes/0000-primer-syft.md)
-- **notes** (4): [Comparing CycloneDX vs SPDX vs Syft JSON SBOM output formats](../syft/notes/2026-05-30-sbom-format-comparison.md), [Installing Syft and generating my first SBOM](../syft/notes/2026-05-27-install-syft-first-sbom.md), [Following the official Syft quickstart — what tripped me up](../syft/notes/2026-05-29-syft-quickstart-trip-ups.md) — _…and 1 more under `syft/`_
-- **docs** (8): [Syft output format selection guide](../syft/docs/output-format-selection-guide.md), [Syft enterprise registry authentication and caching patterns for high-scale CI](../syft/docs/enterprise-registry-auth-caching.md), [Syft SBOM output formats reference](../syft/docs/sbom-output-formats-reference.md) — _…and 5 more under `syft/`_
-- **scripts** (5): [gen multi format sboms](../syft/scripts/gen-multi-format-sboms.sh), [2026 10 27 scan docker images aggregate sboms](../syft/scripts/2026-10-27-scan-docker-images-aggregate-sboms.sh), [multi image sbom pipeline](../syft/scripts/multi-image-sbom-pipeline.sh) — _…and 2 more under `syft/`_
-- **configs** (1): [.syft](../syft/configs/.syft.yaml)
-- **snippets** (3): [2026 10 14 first sbom](../syft/snippets/2026-10-14-first-sbom.sh), [tried sbom formats](../syft/snippets/tried-sbom-formats.sh), [2026 10 27 syft cli output formats](../syft/snippets/2026-10-27-syft-cli-output-formats.sh)
-- **templates** (13): [.gitignore](../syft/templates/syft-trivy-k8s-scan-scaffold/.gitignore), [syft](../syft/templates/syft-trivy-k8s-scan-scaffold/syft.yaml), [trivy](../syft/templates/syft-trivy-k8s-scan-scaffold/trivy.yaml) — _…and 10 more under `syft/`_
-- **manifests** (4): [syft remote state backend deployment](../syft/manifests/syft-remote-state-backend-deployment.yaml), [syft gha multi arch sbom registry auth](../syft/manifests/syft-gha-multi-arch-sbom-registry-auth.yaml), [syft cicd pipeline](../syft/manifests/syft-cicd-pipeline.yaml) — _…and 1 more under `syft/`_
-- **dockerfiles** (1): [multi stage sbom](../syft/dockerfiles/multi-stage-sbom.Dockerfile)
-- **notebooks** (4): [source vs library multiarch](../syft/notebooks/source-vs-library-multiarch.ipynb), [syft format comparison patterns](../syft/notebooks/syft-format-comparison-patterns.ipynb), [sbom layer package analysis](../syft/notebooks/sbom-layer-package-analysis.ipynb) — _…and 1 more under `syft/`_
-
-## Trivy · 40 files
-
-- **primer:** [Trivy — quick primer](../trivy/notes/0000-primer-trivy.md)
-- **notes** (7): [Following the Trivy quickstart](../trivy/notes/2026-05-26-trivy-quickstart.md), [Following the trivy quickstart — what tripped me up](../trivy/notes/2026-10-14-quickstart-trip-ups.md), [Install Trivy and scan my first container image](../trivy/notes/2026-09-05-install-trivy-first-container-scan.md) — _…and 4 more under `trivy/`_
-- **docs** (6): [Trivy vulnerability scanning patterns for multi-arch container images](../trivy/docs/multi-arch-vulnerability-scanning.md), [Trivy integration reference for container scanning](../trivy/docs/trivy-integration-reference-container-scanning.md), [Trivy CI/CD pipeline recipes](../trivy/docs/ci-cd-pipeline-recipes.md) — _…and 3 more under `trivy/`_
-- **scripts** (6): [compose multi scan](../trivy/scripts/compose-multi-scan.sh), [multi target scanner](../trivy/scripts/multi-target-scanner.sh), [container vuln scan](../trivy/scripts/container-vuln-scan.sh) — _…and 3 more under `trivy/`_
-- **configs** (4): [2026 10 19 minimal trivy config](../trivy/configs/2026-10-19-minimal-trivy-config.yaml), [trivy scan config](../trivy/configs/trivy-scan-config.yaml), [trivy ci gate](../trivy/configs/trivy-ci-gate.yml) — _…and 1 more under `trivy/`_
-- **snippets** (1): [scan docker image](../trivy/snippets/scan-docker-image.sh)
-- **templates** (10): [k8s scan job](../trivy/templates/trivy-k8s-workload-scanning/k8s-scan-job.yaml), [k8s scan cronjob](../trivy/templates/trivy-k8s-workload-scanning/k8s-scan-cronjob.yaml), [Trivy Kubernetes Workload Scanning — pipeline scaffold](../trivy/templates/trivy-k8s-workload-scanning/README.md) — _…and 7 more under `trivy/`_
-- **manifests** (2): [trivy operator deployment](../trivy/manifests/trivy-operator-deployment.yaml), [trivy sarif code scanning](../trivy/manifests/trivy-sarif-code-scanning.yaml)
-- **dockerfiles** (1): [custom policies](../trivy/dockerfiles/custom-policies.Dockerfile)
-- **notebooks** (2): [trivy sarif output processing](../trivy/notebooks/trivy-sarif-output-processing.ipynb), [trivy scan mode comparison](../trivy/notebooks/trivy-scan-mode-comparison.ipynb)
-
-## OPA · 35 files
-
-- **primer:** [OPA/Gatekeeper — quick primer](../opa/notes/0000-primer-opa.md)
-- **notes** (4): [OPA — install and first policy eval](../opa/notes/2026-10-24-install-opa-first-policy-eval.md), [OPA — quick primer (my first hands-on steps)](../opa/notes/2026-10-27-opa-install-first-policy.md), [Following the OPA getting-started tutorial — what tripped me up](../opa/notes/2026-06-15-opa-getting-started-trip-ups.md) — _…and 1 more under `opa/`_
-- **docs** (4): [How I wired OPA into admission control](../opa/docs/wired-opa-admission-control.md), [OPA Gatekeeper constraint template design patterns for pod security](../opa/docs/constraint-template-design-patterns.md), [OPA policy version migration patterns](../opa/docs/opa-policy-version-migration-patterns.md) — _…and 1 more under `opa/`_
-- **scripts** (2): [how i test policies locally](../opa/scripts/how-i-test-policies-locally.sh), [export audit results](../opa/scripts/export-audit-results.sh)
-- **configs** (2): [tried a gatekeeper constraint](../opa/configs/tried-a-gatekeeper-constraint.yaml), [opa policy configuration template](../opa/configs/opa-policy-configuration-template.yaml)
-- **snippets** (8): [2026 10 14 first rego policy](../opa/snippets/2026-10-14-first-rego-policy.py), [pod input](../opa/snippets/pod-input.json), [contradictory deny](../opa/snippets/contradictory-deny.rego) — _…and 5 more under `opa/`_
-- **templates** (8): [Gatekeeper policy library scaffold](../opa/templates/gatekeeper-policy-library-scaffold/README.md), [k8sallowedregistries](../opa/templates/gatekeeper-policy-library-scaffold/constraint-templates/k8sallowedregistries.yaml), [k8ssecuritybaseline](../opa/templates/gatekeeper-policy-library-scaffold/constraint-templates/k8ssecuritybaseline.yaml) — _…and 5 more under `opa/`_
-- **manifests** (5): [constraint templates](../opa/manifests/constraint-templates.yaml), [gatekeeper production deployment](../opa/manifests/gatekeeper-production-deployment.yaml), [gatekeeper pod security](../opa/manifests/gatekeeper-pod-security.yaml) — _…and 2 more under `opa/`_
-- **notebooks** (1): [rego vs builtin policies](../opa/notebooks/rego-vs-builtin-policies.ipynb)
-
-## Terraform · 35 files
-
-- **primer:** [Terraform — quick primer](../terraform/notes/0000-primer-terraform.md)
-- **notes** (2): [Terraform — Install Terraform, run `terraform init`, and deploy my first VM — what tripped me up](../terraform/notes/2026-08-04-install-terraform-first-vm.md), [Exploring Terraform — state, providers, variables, and modules](../terraform/notes/2026-07-15-explore-terraform.md)
-- **docs** (2): [Terraform module composition patterns](../terraform/docs/terraform-module-composition.md), [Terraform testing: unit, contract, and integration patterns](../terraform/docs/terraform-testing-patterns.md)
-- **scripts** (4): [2026 07 18 deploy](../terraform/scripts/2026-07-18-deploy.sh), [2026 07 13 zip build](../terraform/scripts/2026-07-13-zip-build.sh), [state management workflow](../terraform/scripts/state-management-workflow.sh) — _…and 1 more under `terraform/`_
-- **configs** (12): [small module from scratch](../terraform/configs/small-module-from-scratch.hcl), [2026 10 19 minimal quickstart config](../terraform/configs/2026-10-19-minimal-quickstart-config.hcl), [2026 08 04 first configuration](../terraform/configs/2026-08-04-first-configuration.hcl) — _…and 9 more under `terraform/`_
-- **snippets** (1): [2026 07 20 practice terraform variables outputs datasources](../terraform/snippets/2026-07-20-practice-terraform-variables-outputs-datasources.hcl)
-- **templates** (5): [main](../terraform/templates/module-registry-publish-consume/main.tf), [versions](../terraform/templates/module-registry-publish-consume/versions.tf), [variables](../terraform/templates/module-registry-publish-consume/variables.tf) — _…and 2 more under `terraform/`_
-- **manifests** (1): [terraform cloud workspace automation](../terraform/manifests/terraform-cloud-workspace-automation.hcl)
-
-## Ansible · 34 files
-
-- **notes** (3): [Roles vs tasks in Ansible — comparing two structural approaches](../ansible/notes/roles-vs-tasks.md), [Followed the official Ansible quickstart — what tripped me up](../ansible/notes/2026-08-25-followed-ansible-quickstart-what-tripped-me-up.md), [Verify ansible-002: CVE runbook script paths](../ansible/notes/2026-08-17-verify-ansible-cve-2026-33228-paths.md)
-- **docs** (1): [How I wired Ansible into my infrastructure workflow](../ansible/docs/wired-ansible-infrastructure-workflow.md)
-- **scripts** (5): [2026 10 27 first ad hoc command](../ansible/scripts/2026-10-27-first-ad-hoc-command.sh), [bootstrap target node](../ansible/scripts/bootstrap-target-node.sh), [bootstrap](../ansible/scripts/bootstrap.sh) — _…and 2 more under `ansible/`_
-- **configs** (3): [small ansible project](../ansible/configs/small-ansible-project.yaml), [2026 09 15 inventory groups host vars](../ansible/configs/2026-09-15-inventory-groups-host-vars.yaml), [terraform nginx integration](../ansible/configs/terraform-nginx-integration.yaml)
-- **snippets** (1): [2026 08 25 minimal ansible playbook package service](../ansible/snippets/2026-08-25-minimal-ansible-playbook-package-service.yaml)
-- **templates** (21): [requirements](../ansible/templates/ansible-roles-staging-production/requirements.yml), [.gitignore](../ansible/templates/ansible-roles-staging-production/.gitignore), [ansible](../ansible/templates/ansible-roles-staging-production/ansible.cfg) — _…and 18 more under `ansible/`_
+- **notes** (4): [Checkov Quickstart Trip Ups](../checkov/notes/2026-05-27-checkov-quickstart-trip-ups.md), [CLI VS SDK Comparison](../checkov/notes/2026-05-26-cli-vs-sdk-comparison.md), [Scan Terraform Plan](../checkov/notes/2026-05-25-scan-terraform-plan.md) — _…and 1 more under `checkov/`_
+- **docs** (6): [Pre Commit Hook With Version Pinning](../checkov/docs/pre-commit-hook-with-version-pinning.md), [Multi Cloud Policy Management](../checkov/docs/multi-cloud-policy-management.md), [Checkov V3 Upgrade Checklist](../checkov/docs/checkov-v3-upgrade-checklist.md) — _…and 3 more under `checkov/`_
+- **scripts** (4): [Validate Policies](../checkov/scripts/validate-policies.sh), [Scan Terraform Plan](../checkov/scripts/scan-terraform-plan.sh), [Deep Terraform Plan Scan](../checkov/scripts/deep-terraform-plan-scan.sh) — _…and 1 more under `checkov/`_
+- **configs** (4): [Main](../checkov/configs/public-bucket/main.tf), [Platform Config](../checkov/configs/platform-config.yaml), [Checkov Skip Severity Config](../checkov/configs/checkov-skip-severity-config.yaml) — _…and 1 more under `checkov/`_
+- **snippets** (4): [Terraform Scan Custom Policies](../checkov/snippets/terraform-scan-custom-policies.py), [Scan Terraform Dir](../checkov/snippets/scan-terraform-dir.py), [Scan Kubernetes](../checkov/snippets/scan-kubernetes.sh) — _…and 1 more under `checkov/`_
+- **templates** (16): [Example Caller Workflow](../checkov/templates/reusable-workflow-custom-policies/example-caller-workflow.yml), [Restrict EC2 Public Ip](../checkov/templates/reusable-workflow-custom-policies/custom-policies/restrict_ec2_public_ip.yaml), [No Public S3 Buckets](../checkov/templates/reusable-workflow-custom-policies/custom-policies/no_public_s3_buckets.yaml) — _…and 13 more under `checkov/`_
+- **manifests** (3): [Layered Checkov CI Pr Gate Deep Scan Merge Block](../checkov/manifests/layered-checkov-ci-pr-gate-deep-scan-merge-block.yaml), [Checkov Sarif Pr Blocking](../checkov/manifests/checkov-sarif-pr-blocking.yaml), [Checkov Gitlab CI Multi Cloud Drift](../checkov/manifests/checkov-gitlab-ci-multi-cloud-drift.yaml)
+- **notebooks** (4): [Compare Static VS Plan Scanning](../checkov/notebooks/compare-static-vs-plan-scanning.ipynb), [Compare Custom Policy Expressiveness](../checkov/notebooks/compare-custom-policy-expressiveness.ipynb), [Compare Cross Module Scanning Limitations](../checkov/notebooks/compare-cross-module-scanning-limitations.ipynb) — _…and 1 more under `checkov/`_
+- **policies** (2): [No Public S3 Buckets](../checkov/policies/no-public-s3-buckets/no_public_s3_buckets.yaml), [No Public Bucket](../checkov/policies/ckv2-no-public-bucket/no_public_bucket.yaml)
 
 ## CodeQL · 32 files
 
 - **primer:** [CodeQL — quick primer](../codeql/notes/0000-primer-codeql.md)
-- **notes** (4): [CodeQL QL language tutorial: Datalog gotchas](../codeql/notes/2026-06-14-codeql-datalog-gotchas.md), [Install CodeQL CLI and run my first query](../codeql/notes/2026-08-26-install-codeql-first-query.md), [Following the CodeQL quickstart: custom query and upload trip-ups](../codeql/notes/2026-06-05-install-codeql-first-analysis.md) — _…and 1 more under `codeql/`_
-- **docs** (4): [CodeQL query writing patterns — data flow analysis for JavaScript/TypeScript](../codeql/docs/query-writing-patterns-dataflow-javascript-typescript.md), [CodeQL integration reference for security analysis](../codeql/docs/codeql-integration-reference.md), [CodeQL database migration guide](../codeql/docs/codeql-database-migration-guide.md) — _…and 1 more under `codeql/`_
-- **scripts** (2): [first codeql analysis](../codeql/scripts/first-codeql-analysis.sh), [codeql security issue detector](../codeql/scripts/codeql-security-issue-detector.py)
-- **configs** (2): [first codeql analysis](../codeql/configs/first-codeql-analysis.yml), [codeql analysis workflow](../codeql/configs/codeql-analysis-workflow.yaml)
-- **snippets** (6): [2026 10 27 hardcoded secrets](../codeql/snippets/2026-10-27-hardcoded-secrets.ql), [2026 09 24 first codeql query](../codeql/snippets/2026-09-24-first-codeql-query.py), [find hardcoded creds](../codeql/snippets/find-hardcoded-creds.ql) — _…and 3 more under `codeql/`_
-- **templates** (7): [qlpack](../codeql/templates/custom-query-pack-ci-harness/qlpack.yml), [CodeQL custom query pack scaffold with CI integration harness](../codeql/templates/custom-query-pack-ci-harness/README.md), [hardcoded credential check](../codeql/templates/custom-query-pack-ci-harness/queries/hardcoded-credential-check.ql) — _…and 4 more under `codeql/`_
-- **manifests** (3): [multi language codeql analysis](../codeql/manifests/multi-language-codeql-analysis.yaml), [codeql multi language scan](../codeql/manifests/codeql-multi-language-scan.yaml), [codeql cicd pipeline](../codeql/manifests/codeql-cicd-pipeline.yaml)
-- **dockerfiles** (1): [custom codeql analysis image](../codeql/dockerfiles/custom-codeql-analysis-image.Dockerfile)
-- **notebooks** (2): [codeql query comparison patterns](../codeql/notebooks/codeql-query-comparison-patterns.ipynb), [compare cli vs actions scan modes](../codeql/notebooks/compare-cli-vs-actions-scan-modes.ipynb)
-
-## ZAP · 31 files
-
-- **primer:** [OWASP ZAP — quick primer](../zap/notes/0000-primer-zap.md)
-- **notes** (5): [Installing OWASP ZAP and exploring the desktop UI](../zap/notes/2026-06-06-install-zap-desktop-ui.md), [Spider scanning with ZAP against a test app](../zap/notes/2026-06-13-spider-scan-test-app.md), [ZAP quickstart walkthrough — UI gotchas](../zap/notes/2026-06-06-zap-quickstart-ui-gotchas.md) — _…and 2 more under `zap/`_
-- **docs** (5): [ZAP scan configuration migration guide](../zap/docs/zap-scan-configuration-migration-guide.md), [ZAP integration patterns for web app security testing](../zap/docs/zap-integration-patterns.md), [ZAP Automation Framework plan structure](../zap/docs/zap-automation-plan-structure.md) — _…and 2 more under `zap/`_
-- **scripts** (3): [dast workflow from scratch](../zap/scripts/dast-workflow-from-scratch.sh), [zap baseline scan](../zap/scripts/zap-baseline-scan.sh), [zap dast sarif code scanning](../zap/scripts/zap-dast-sarif-code-scanning.sh)
-- **configs** (3): [ci dast automation framework plan](../zap/configs/ci-dast-automation-framework-plan.yaml), [zap authenticated scan context](../zap/configs/zap-authenticated-scan-context.yaml), [zap dast github actions workflow](../zap/configs/zap-dast-github-actions-workflow.yaml)
-- **snippets** (4): [my first zap baseline scan](../zap/snippets/my-first-zap-baseline-scan.sh), [2026 07 16 zap docker quickstart json export](../zap/snippets/2026-07-16-zap-docker-quickstart-json-export.sh), [my first zap spider scan](../zap/snippets/my-first-zap-spider-scan.sh) — _…and 1 more under `zap/`_
-- **templates** (7): [zap automation plan](../zap/templates/zap-dast-integration-scaffold/zap-automation-plan.yaml), [.gitignore](../zap/templates/zap-dast-integration-scaffold/.gitignore), [Makefile](../zap/templates/zap-dast-integration-scaffold/Makefile) — _…and 4 more under `zap/`_
-- **manifests** (1): [zap cicd pipeline](../zap/manifests/zap-cicd-pipeline.yaml)
-- **dockerfiles** (1): [custom zap automation](../zap/dockerfiles/custom-zap-automation.Dockerfile)
-- **notebooks** (1): [scan strategy comparison patterns](../zap/notebooks/scan-strategy-comparison-patterns.ipynb)
-
-## Snyk · 29 files
-
-- **primer:** [Snyk — quick primer](../snyk/notes/0000-primer-snyk.md)
-- **notes** (5): [Exploring the Snyk CLI — what commands are there](../snyk/notes/2026-10-07-explore-snyk-cli-commands.md), [Snyk — quickstart and what tripped me up](../snyk/notes/2026-10-27-snyk-quickstart-tripped.md), [Snyk notes — installing the CLI and running my first project test](../snyk/notes/2026-06-08-install-snyk-first-test.md) — _…and 2 more under `snyk/`_
-- **docs** (4): [Multi-project Snyk CI pipeline with per-service monitoring](../snyk/docs/multi-project-ci-pipeline.md), [Snyk security policy migration patterns](../snyk/docs/snyk-security-policy-migration-patterns.md), [Integrating Snyk with CI/CD security scanning](../snyk/docs/integrating-snyk-with-cicd-security-scanning.md) — _…and 1 more under `snyk/`_
-- **scripts** (2): [snyk vuln scan pipeline](../snyk/scripts/snyk-vuln-scan-pipeline.sh), [2026 10 20 first snyk test](../snyk/scripts/2026-10-20-first-snyk-test.sh)
-- **configs** (3): [snyk dependency patch ignore](../snyk/configs/snyk-dependency-patch-ignore.yaml), [snyk project configuration template](../snyk/configs/snyk-project-configuration-template.yaml), [snyk ci github actions](../snyk/configs/snyk-ci-github-actions.yaml)
-- **snippets** (1): [my first snyk commands](../snyk/snippets/my-first-snyk-commands.sh)
-- **templates** (10): [.snyk](../snyk/templates/snyk-multilang-scan-scaffold/.snyk), [Makefile](../snyk/templates/snyk-multilang-scan-scaffold/Makefile), [Snyk Multi-Language Project Scanning Scaffold](../snyk/templates/snyk-multilang-scan-scaffold/README.md) — _…and 7 more under `snyk/`_
-- **manifests** (1): [snyk github actions cicd workflow](../snyk/manifests/snyk-github-actions-cicd-workflow.yaml)
-- **dockerfiles** (1): [custom snyk cli air gapped](../snyk/dockerfiles/custom-snyk-cli-air-gapped.Dockerfile)
-- **notebooks** (1): [cli vs api modes](../snyk/notebooks/cli-vs-api-modes.ipynb)
-
-## Argo CD · 28 files
-
-- **primer:** [ArgoCD — quick primer](../argocd/notes/0000-primer-argocd.md)
-- **notes** (5): [argocd/ README Layout — verification check](../argocd/notes/2026-07-31-verify-readme-layout.md), [Install ArgoCD on a local cluster and deploy my first app](../argocd/notes/2026-07-06-install-argocd-first-app.md), [Following the official ArgoCD quickstart — what tripped me up](../argocd/notes/2026-08-12-quickstart-tripups.md) — _…and 2 more under `argocd/`_
-- **docs** (3): [How I wired ArgoCD into a multi-environment GitOps delivery workflow](../argocd/docs/multi-environment-gitops-delivery.md), [Helm + Kustomize composition in ArgoCD](../argocd/docs/helm-kustomize-composition.md), [How I wired ArgoCD into my GitOps workflow](../argocd/docs/gitops-workflow-wiring.md)
-- **scripts** (1): [argocd api automation](../argocd/scripts/argocd-api-automation.sh)
-- **configs** (2): [2026 08 17 private repo credentials rbac](../argocd/configs/2026-08-17-private-repo-credentials-rbac.yaml), [2026 09 20 values dev](../argocd/configs/2026-09-20-values-dev.yaml)
-- **templates** (11): [ArgoCD App of Apps — Multi-Environment GitOps Scaffold](../argocd/templates/app-of-apps-multienv/README.md), [Chart](../argocd/templates/app-of-apps-multienv/services/frontend/Chart.yaml), [values](../argocd/templates/app-of-apps-multienv/services/frontend/values.yaml) — _…and 8 more under `argocd/`_
-- **manifests** (5): [2026 07 06 sample app application](../argocd/manifests/2026-07-06-sample-app-application.yaml), [application set with matrix generator](../argocd/manifests/application-set-with-matrix-generator.yaml), [2026 08 12 gitops sync sample web app](../argocd/manifests/2026-08-12-gitops-sync-sample-web-app.yaml) — _…and 2 more under `argocd/`_
-
-## GitGuardian · 28 files
-
-- **primer:** [GitGuardian — quick primer](../gitguardian/notes/0000-primer-gitguardian.md)
-- **notes** (5): [Run my first secrets scan on a repo](../gitguardian/notes/2026-06-14-first-secrets-scan-repo.md), [First ggshield scan](../gitguardian/notes/2026-06-07-first-ggshield-scan.md), [Following the ggshield quickstart](../gitguardian/notes/2026-06-13-ggshield-quickstart-trip-ups.md) — _…and 2 more under `gitguardian/`_
-- **docs** (4): [GitGuardian secret scanning migration patterns](../gitguardian/docs/gitguardian-secret-scanning-migration-patterns.md), [How I wired GitGuardian into a monorepo CI and configured per-team exclusions](../gitguardian/docs/monorepo-ci-per-team-exclusions.md), [GitGuardian incident response workflow — alert triage to remediation](../gitguardian/docs/gitguardian-incident-response-workflow.md) — _…and 1 more under `gitguardian/`_
-- **scripts** (4): [2026 10 20 first ggshield scan](../gitguardian/scripts/2026-10-20-first-ggshield-scan.sh), [gitguardian api integration](../gitguardian/scripts/gitguardian-api-integration.py), [pre commit hook ggshield](../gitguardian/scripts/pre-commit-hook-ggshield.sh) — _…and 1 more under `gitguardian/`_
-- **configs** (3): [monorepo allowlists](../gitguardian/configs/monorepo-allowlists.yaml), [policy configuration](../gitguardian/configs/policy-configuration.yaml), [.ggshield](../gitguardian/configs/.ggshield.yaml)
-- **snippets** (2): [custom policy engine ggshield](../gitguardian/snippets/custom-policy-engine-ggshield.sh), [my first ggshield commands](../gitguardian/snippets/my-first-ggshield-commands.sh)
-- **templates** (8): [.gitignore](../gitguardian/templates/gitguardian-multi-repo-scanning-scaffold/.gitignore), [ggshield](../gitguardian/templates/gitguardian-multi-repo-scanning-scaffold/ggshield.yaml), [Makefile](../gitguardian/templates/gitguardian-multi-repo-scanning-scaffold/Makefile) — _…and 5 more under `gitguardian/`_
-- **notebooks** (1): [choosing between on premise and cloud modes](../gitguardian/notebooks/choosing-between-on-premise-and-cloud-modes.ipynb)
-
-## Grype · 27 files
-
-- **primer:** [Grype — quick primer](../grype/notes/0000-primer-grype.md)
-- **notes** (4): [Poking at the grype vulnerability database](../grype/notes/2026-10-14-explore-vulnerability-database.md), [Installed Grype and ran my first vulnerability scan](../grype/notes/2026-06-08-first-grype-scan.md), [Installing Grype and running my first scan](../grype/notes/2026-05-31-install-grype.md) — _…and 1 more under `grype/`_
-- **docs** (3): [Release-neutral by design: this page makes no version-, schema-, or](../grype/docs/vulnerability-management-pipeline-integration.md), [Grype + Syft integration guide for container image SBOM workflows](../grype/docs/grype-syft-integration-guide.md), [Release-neutral by design: this page makes no version-, schema-, or](../grype/docs/grype-vulnerability-reporting-migration-patterns.md)
-- **scripts** (9): [grype scan pipeline end to end](../grype/scripts/grype-scan-pipeline-end-to-end.sh), [grype scan from scratch](../grype/scripts/grype-scan-from-scratch.sh), [grype pipeline ci scan](../grype/scripts/grype-pipeline-ci-scan.sh) — _…and 6 more under `grype/`_
-- **configs** (2): [grype filtering configuration template](../grype/configs/grype-filtering-configuration-template.yaml), [grype ci github actions](../grype/configs/grype-ci-github-actions.yaml)
-- **snippets** (3): [minimal grype scan](../grype/snippets/minimal-grype-scan.go), [my first grype commands](../grype/snippets/my-first-grype-commands.sh), [2026 10 27 grype filter severity formats](../grype/snippets/2026-10-27-grype-filter-severity-formats.sh)
-- **manifests** (2): [grype sarif reusable workflow](../grype/manifests/grype-sarif-reusable-workflow.yaml), [grype reusable sarif workflow](../grype/manifests/grype-reusable-sarif-workflow.yaml)
-- **dockerfiles** (1): [multi stage grype scan](../grype/dockerfiles/multi-stage-grype-scan.Dockerfile)
-- **notebooks** (2): [grype db vs registry sources](../grype/notebooks/grype-db-vs-registry-sources.ipynb), [grype sbom output explorer](../grype/notebooks/grype-sbom-output-explorer.ipynb)
-
-## Falco · 25 files
-
-- **primer:** [Falco — quick primer](../falco/notes/0000-primer-falco.md)
-- **notes** (5): [Exploring the Falco CLI — list rules, capture events, and inspect output formats](../falco/notes/2026-07-19-explore-falco-cli-rules-events-output.md), [My first Falco install and detection](../falco/notes/2026-06-10-install-falco-first-detection.md), [Falco quickstart — what tripped me up](../falco/notes/2026-10-27-follow-official-falco-quickstart.md) — _…and 2 more under `falco/`_
-- **docs** (4): [Falco runtime security monitoring integration](../falco/docs/runtime-security-monitoring-integration.md), [How I tuned Falco rules to reduce noisy alerts](../falco/docs/tuned-falco-rules-noise-reduction.md), [Falco rule optimization patterns — reducing noise with priority-based filtering](../falco/docs/rule-optimization-priority-filtering.md) — _…and 1 more under `falco/`_
-- **scripts** (3): [deploy falco ruleset](../falco/scripts/deploy-falco-ruleset.sh), [tried falco k8s deploy alert forwarding](../falco/scripts/tried-falco-k8s-deploy-alert-forwarding.sh), [tried falco k8s alert forwarding](../falco/scripts/tried-falco-k8s-alert-forwarding.sh)
-- **configs** (4): [first custom rule detect shell in container](../falco/configs/first-custom-rule-detect-shell-in-container.yaml), [container drift detection](../falco/configs/container-drift-detection.yaml), [2026 06 10 first custom rule detect shell in container](../falco/configs/2026-06-10-first-custom-rule-detect-shell-in-container.yaml) — _…and 1 more under `falco/`_
-- **snippets** (1): [tried file access detector](../falco/snippets/tried-file-access-detector.go)
-- **templates** (4): [Falco custom rules library scaffold](../falco/templates/falco-custom-rules-library/README.md), [custom rules](../falco/templates/falco-custom-rules-library/rules/custom-rules.yaml), [override example](../falco/templates/falco-custom-rules-library/examples/override-example.yaml) — _…and 1 more under `falco/`_
-- **manifests** (1): [falco k8s admission control](../falco/manifests/falco-k8s-admission-control.yaml)
-- **notebooks** (2): [rule engine vs ebpf probes](../falco/notebooks/rule-engine-vs-ebpf-probes.ipynb), [falco event output formats](../falco/notebooks/falco-event-output-formats.ipynb)
-
-## Semgrep · 25 files
-
-- **primer:** [Semgrep — quick primer](../semgrep/notes/0000-primer-semgrep.md)
-- **notes** (2): [2026-05-26: Installing Semgrep — what tripped me up](../semgrep/notes/2026-05-26-install-semgrep-pitfalls.md), [2026-05-25: Installing Semgrep and running my first SAST scan](../semgrep/notes/2026-05-25-install-semgrep.md)
-- **docs** (8): [How I wired Semgrep into a GitHub Actions CI pipeline from scratch](../semgrep/docs/github-actions-ci-from-scratch.md), [Semgrep Integration Reference for Code Scanning](../semgrep/docs/semgrep-code-scanning-integration-reference.md), [Semgrep Rules Migration Guide](../semgrep/docs/semgrep-rules-migration-guide.md) — _…and 5 more under `semgrep/`_
-- **scripts** (3): [bulk scan helper](../semgrep/scripts/bulk-scan-helper.py), [detect hardcoded secrets](../semgrep/scripts/detect-hardcoded-secrets.py), [scan python codebase](../semgrep/scripts/scan-python-codebase.sh)
-- **configs** (1): [multi rule pack](../semgrep/configs/multi-rule-pack.yaml)
-- **snippets** (2): [first custom rule](../semgrep/snippets/first-custom-rule.yaml), [catch privileged containers](../semgrep/snippets/catch-privileged-containers.yaml)
-- **manifests** (3): [diff aware semgrep ci](../semgrep/manifests/diff-aware-semgrep-ci.yaml), [semgrep ci cd pipeline](../semgrep/manifests/semgrep-ci-cd-pipeline.yaml), [semgrep gitlab ci](../semgrep/manifests/semgrep-gitlab-ci.yaml)
-- **dockerfiles** (2): [custom scanning image](../semgrep/dockerfiles/custom-scanning-image.Dockerfile), [ci entrypoint](../semgrep/dockerfiles/ci-entrypoint.sh)
-- **notebooks** (3): [rule matching mode comparison](../semgrep/notebooks/rule-matching-mode-comparison.ipynb), [semgrep scan vs ci comparison](../semgrep/notebooks/semgrep-scan-vs-ci-comparison.ipynb), [comparing community vs custom rules](../semgrep/notebooks/comparing-community-vs-custom-rules.ipynb)
-
-## GitHub Actions · 22 files
-
-- **primer:** [GitHub Actions — quick primer](../github-actions/notes/0000-primer-github-actions.md)
-- **notes** (6): [GitHub Actions — run my first workflow and record what happened](../github-actions/notes/2026-10-14-run-first-workflow.md), [Exploring GitHub Actions — workflows, runners, events, marketplace](../github-actions/notes/2026-07-14-explore-github-actions.md), [GitHub Actions quickstart — what tripped me up](../github-actions/notes/2026-09-21-quickstart-tripped-me-up.md) — _…and 3 more under `github-actions/`_
-- **docs** (1): [How I wired GitHub Actions into my CI workflow](../github-actions/docs/how-i-wired-github-actions-into-my-ci-workflow.md)
-- **scripts** (1): [triage latest failed run](../github-actions/scripts/triage-latest-failed-run.sh)
-- **configs** (8): [2026 07 14 first github actions workflow](../github-actions/configs/2026-07-14-first-github-actions-workflow.yaml), [2026 10 14 first scheduled workflow](../github-actions/configs/2026-10-14-first-scheduled-workflow.yaml), [sample app ci](../github-actions/configs/sample-app-ci.yml) — _…and 5 more under `github-actions/`_
-- **snippets** (3): [2026 08 26 first workflow](../github-actions/snippets/2026-08-26-first-workflow.yaml), [2026 08 26 composite action input reuse](../github-actions/snippets/2026-08-26-composite-action-input-reuse.yaml), [2026 10 14 trigger first workflow gh](../github-actions/snippets/2026-10-14-trigger-first-workflow-gh.sh)
-- **manifests** (2): [2026 08 04 what is github actions](../github-actions/manifests/2026-08-04-what-is-github-actions.yaml), [2026 08 04 pr validation](../github-actions/manifests/2026-08-04-pr-validation.yml)
-
-## Terrascan · 22 files
-
-- **primer:** [Terrascan — quick primer](../terrascan/notes/0000-primer-terrascan.md)
-- **notes** (4): [Tried installing Terrascan and scanning a tiny Terraform file today](../terrascan/notes/2026-06-19-install-terrascan-tiny-tf.md), [Following the Terrascan getting-started tutorial — what tripped me up](../terrascan/notes/2026-07-10-terrascan-getting-started-trip-ups.md), [First Terrascan scan](../terrascan/notes/2026-06-13-first-scan.md) — _…and 1 more under `terrascan/`_
-- **docs** (3): [Terrascan vs Checkov: comparing IaC scanning for Terraform](../terrascan/docs/terrascan-vs-checkov-terraform-iac-scanning.md), [Integrating Terrascan with infrastructure as code pipelines](../terrascan/docs/iac-pipeline-integration.md), [Terrascan scan configuration migration patterns](../terrascan/docs/terrascan-scan-configuration-migration-patterns.md)
-- **scripts** (2): [tried terrascan ci scan](../terrascan/scripts/tried-terrascan-ci-scan.sh), [policy as code workflow](../terrascan/scripts/policy-as-code-workflow.sh)
-- **configs** (2): [terrascan config template](../terrascan/configs/terrascan-config-template.yaml), [tried custom s3 rule](../terrascan/configs/tried-custom-s3-rule.yaml)
-- **snippets** (2): [insecure terraform](../terrascan/snippets/insecure-terraform.tf), [tiny tf with findings](../terrascan/snippets/tiny-tf-with-findings.tf)
-- **templates** (6): [.gitignore](../terrascan/templates/scanning-pipeline-scaffold/.gitignore), [config](../terrascan/templates/scanning-pipeline-scaffold/config.yaml), [Terrascan scanning pipeline scaffold — usage notes](../terrascan/templates/scanning-pipeline-scaffold/README.md) — _…and 3 more under `terrascan/`_
-- **manifests** (1): [terrascan gha ci multi iac](../terrascan/manifests/terrascan-gha-ci-multi-iac.yaml)
-- **notebooks** (1): [rego vs yaml rule authoring](../terrascan/notebooks/rego-vs-yaml-rule-authoring.ipynb)
-
-## Vault · 21 files
-
-- **primer:** [HashiCorp Vault — quick primer](../vault/notes/0000-primer-vault.md)
-- **notes** (3): [Installing Vault and poking around the CLI](../vault/notes/2026-06-05-install-vault-and-explore-cli.md), [Install HashiCorp Vault and run my first command](../vault/notes/2026-08-26-install-vault-first-command.md), [Vault getting-started tutorial — my trip-ups](../vault/notes/2026-06-15-vault-getting-started-trip-ups.md)
-- **docs** (3): [Vault Secrets Engine Selection Guide](../vault/docs/vault-secrets-engine-selection-guide.md), [Vault Agent auto-auth with Kubernetes service accounts](../vault/docs/vault-agent-auto-auth-kubernetes.md), [Configuring Vault's dev server — what I learned](../vault/docs/configuring-vault-dev-server.md)
-- **scripts** (4): [vault kv crud](../vault/scripts/vault-kv-crud.sh), [vault pki workflow](../vault/scripts/vault-pki-workflow.sh), [vault db dynamic secrets](../vault/scripts/vault-db-dynamic-secrets.sh) — _…and 1 more under `vault/`_
-- **configs** (3): [2026 06 26 dev test policies](../vault/configs/2026-06-26-dev-test-policies.hcl), [2026 09 04 aws secrets engine policy](../vault/configs/2026-09-04-aws-secrets-engine-policy.hcl), [multi environment access control](../vault/configs/multi-environment-access-control.hcl)
-- **snippets** (2): [2026 08 30 first vault secret](../vault/snippets/2026-08-30-first-vault-secret.sh), [vault read write](../vault/snippets/vault-read-write.go)
-- **manifests** (2): [vault cluster deployment](../vault/manifests/vault-cluster-deployment.yaml), [vault sidecar secrets refresh](../vault/manifests/vault-sidecar-secrets-refresh.yaml)
-- **dockerfiles** (1): [custom vault image with plugins tls](../vault/dockerfiles/custom-vault-image-with-plugins-tls.Dockerfile)
-- **notebooks** (2): [static vs dynamic secrets](../vault/notebooks/static-vs-dynamic-secrets.ipynb), [vault secrets backend comparison patterns](../vault/notebooks/vault-secrets-backend-comparison-patterns.ipynb)
+- **notes** (5): [Install Codeql First Query](../codeql/notes/2026-10-27-install-codeql-first-query.md), [Install Codeql First Query](../codeql/notes/2026-08-26-install-codeql-first-query.md), [Codeql Datalog Gotchas](../codeql/notes/2026-06-14-codeql-datalog-gotchas.md) — _…and 2 more under `codeql/`_
+- **docs** (4): [Wired Custom Queries Into CI](../codeql/docs/wired-custom-queries-into-ci.md), [Query Writing Patterns Dataflow Javascript Typescript](../codeql/docs/query-writing-patterns-dataflow-javascript-typescript.md), [Codeql Integration Reference](../codeql/docs/codeql-integration-reference.md) — _…and 1 more under `codeql/`_
+- **scripts** (2): [First Codeql Analysis](../codeql/scripts/first-codeql-analysis.sh), [Codeql Security Issue Detector](../codeql/scripts/codeql-security-issue-detector.py)
+- **configs** (2): [First Codeql Analysis](../codeql/configs/first-codeql-analysis.yml), [Codeql Analysis Workflow](../codeql/configs/codeql-analysis-workflow.yaml)
+- **snippets** (6): [My First Codeql Commands](../codeql/snippets/my-first-codeql-commands.sh), [Hardcoded Secret From Scratch](../codeql/snippets/hardcoded-secret-from-scratch.ql), [Hardcoded Creds Local Flow](../codeql/snippets/hardcoded-creds-local-flow.ql) — _…and 3 more under `codeql/`_
+- **templates** (7): [Custom Suite](../codeql/templates/custom-query-pack-ci-harness/suites/custom-suite.qls), [Test Pack](../codeql/templates/custom-query-pack-ci-harness/scripts/test-pack.sh), [Hardcoded Credential Check](../codeql/templates/custom-query-pack-ci-harness/queries/hardcoded-credential-check.ql) — _…and 4 more under `codeql/`_
+- **manifests** (3): [Multi Language Codeql Analysis](../codeql/manifests/multi-language-codeql-analysis.yaml), [Codeql Multi Language Scan](../codeql/manifests/codeql-multi-language-scan.yaml), [Codeql Cicd Pipeline](../codeql/manifests/codeql-cicd-pipeline.yaml)
+- **dockerfiles** (1): [Custom Codeql Analysis Image](../codeql/dockerfiles/custom-codeql-analysis-image.Dockerfile)
+- **notebooks** (2): [Compare CLI VS Actions Scan Modes](../codeql/notebooks/compare-cli-vs-actions-scan-modes.ipynb), [Codeql Query Comparison Patterns](../codeql/notebooks/codeql-query-comparison-patterns.ipynb)
 
 ## Cosign · 20 files
 
 - **primer:** [Cosign — quick primer](../cosign/notes/0000-primer-cosign.md)
-- **notes** (4): [Install Cosign and generate my first keypair](../cosign/notes/2026-06-14-install-cosign-generate-first-keypair.md), [Following the Cosign getting-started tutorial — what tripped me up](../cosign/notes/2026-06-22-cosign-getting-started-trip-ups.md), [Installing Cosign and signing my first image](../cosign/notes/2026-06-13-install-cosign-sign-first-image.md) — _…and 1 more under `cosign/`_
-- **docs** (4): [Integrating Fulcio and Rekor for keyless signing in production](../cosign/docs/keyless-signing-patterns.md), [Integrating cosign with container signing pipelines](../cosign/docs/container-signing-pipeline.md), [Cosign verification patterns — policy-based verification with custom OCI rules](../cosign/docs/cosign-verification-patterns.md) — _…and 1 more under `cosign/`_
-- **scripts** (3): [verify signed image](../cosign/scripts/verify-signed-image.sh), [minimal sign verify](../cosign/scripts/minimal-sign-verify.sh), [cosign key management workflow](../cosign/scripts/cosign-key-management-workflow.sh)
-- **configs** (2): [keyless signing github actions](../cosign/configs/keyless-signing-github-actions.yaml), [cosign signature configuration](../cosign/configs/cosign-signature-configuration.yaml)
-- **snippets** (1): [first cosign sign verify image](../cosign/snippets/first-cosign-sign-verify-image.sh)
-- **manifests** (2): [2026 07 10 keyless oidc ci](../cosign/manifests/2026-07-10-keyless-oidc-ci.yaml), [signed container build oidc](../cosign/manifests/signed-container-build-oidc.yaml)
-- **dockerfiles** (2): [entrypoint](../cosign/dockerfiles/entrypoint.sh), [custom cosign image](../cosign/dockerfiles/custom-cosign-image.Dockerfile)
-- **notebooks** (1): [key based vs keyless signing](../cosign/notebooks/key-based-vs-keyless-signing.ipynb)
-
-## Kubernetes · 20 files
-
-- **primer:** [Kubernetes — quick primer](../kubernetes/notes/0000-primer-kubernetes.md)
-- **notes** (3): [Exploring Kubernetes — pods, deployments, services, namespaces](../kubernetes/notes/2026-07-15-explore-kubernetes.md), [Following the Kubernetes quickstart — what tripped me up](../kubernetes/notes/2026-10-20-quickstart-followup.md), [Poking at the cluster — what resources are even here](../kubernetes/notes/2026-10-14-cluster-resources.md)
-- **docs** (2): [How I wired Kubernetes into my cluster workflow](../kubernetes/docs/cluster-workflow-wiring.md), [RBAC design patterns for multi-tenant clusters](../kubernetes/docs/rbac-design-patterns-for-multi-tenant-clusters.md)
-- **scripts** (2): [2026 10 20 quickstart repro](../kubernetes/scripts/2026-10-20-quickstart-repro.sh), [cluster health check and conformance validation](../kubernetes/scripts/cluster-health-check-and-conformance-validation.sh)
-- **configs** (3): [2026 10 14 minimal namespace](../kubernetes/configs/2026-10-14-minimal-namespace.yaml), [namespace strategy environment vs team](../kubernetes/configs/namespace-strategy-environment-vs-team.yaml), [2026 10 20 minimal deployment](../kubernetes/configs/2026-10-20-minimal-deployment.yaml)
-- **templates** (5): [Cluster bootstrap: CNI, CSI, Ingress, Cert-Manager](../kubernetes/templates/cluster-bootstrap/README.md), [cert manager bootstrap](../kubernetes/templates/cluster-bootstrap/cert-manager/cert-manager-bootstrap.yaml), [storage class](../kubernetes/templates/cluster-bootstrap/csi/storage-class.yaml) — _…and 2 more under `kubernetes/`_
-- **manifests** (4): [2026 07 15 first pod service](../kubernetes/manifests/2026-07-15-first-pod-service.yaml), [kustomize overlays](../kubernetes/manifests/kustomize-overlays.yaml), [2026 09 10 first pod](../kubernetes/manifests/2026-09-10-first-pod.yaml) — _…and 1 more under `kubernetes/`_
+- **notes** (5): [Install Cosign First Signing Command](../cosign/notes/2026-10-14-install-cosign-first-signing-command.md), [Cosign Getting Started Trip Ups](../cosign/notes/2026-06-22-cosign-getting-started-trip-ups.md), [Install Cosign Generate First Keypair](../cosign/notes/2026-06-14-install-cosign-generate-first-keypair.md) — _…and 2 more under `cosign/`_
+- **docs** (4): [Keyless Signing Patterns](../cosign/docs/keyless-signing-patterns.md), [Key Rotation And Migration Patterns](../cosign/docs/key-rotation-and-migration-patterns.md), [Cosign Verification Patterns](../cosign/docs/cosign-verification-patterns.md) — _…and 1 more under `cosign/`_
+- **scripts** (3): [Verify Signed Image](../cosign/scripts/verify-signed-image.sh), [Minimal Sign Verify](../cosign/scripts/minimal-sign-verify.sh), [Cosign Key Management Workflow](../cosign/scripts/cosign-key-management-workflow.sh)
+- **configs** (2): [Keyless Signing Github Actions](../cosign/configs/keyless-signing-github-actions.yaml), [Cosign Signature Configuration](../cosign/configs/cosign-signature-configuration.yaml)
+- **snippets** (1): [First Cosign Sign Verify Image](../cosign/snippets/first-cosign-sign-verify-image.sh)
+- **manifests** (2): [Signed Container Build OIDC](../cosign/manifests/signed-container-build-oidc.yaml), [Keyless OIDC CI](../cosign/manifests/2026-07-10-keyless-oidc-ci.yaml)
+- **dockerfiles** (2): [Entrypoint](../cosign/dockerfiles/entrypoint.sh), [Custom Cosign Image](../cosign/dockerfiles/custom-cosign-image.Dockerfile)
+- **notebooks** (1): [Key Based VS Keyless Signing](../cosign/notebooks/key-based-vs-keyless-signing.ipynb)
 
 ## DefectDojo · 19 files
 
 - **primer:** [DefectDojo — quick primer](../defectdojo/notes/0000-primer-defectdojo.md)
-- **notes** (3): [Exploring the DefectDojo UI](../defectdojo/notes/2026-08-04-explore-defectdojo-ui.md), [DefectDojo quickstart — what tripped me up](../defectdojo/notes/2026-10-19-followed-defectdojo-quickstart-what-tripped-me-up.md), [Following the DefectDojo quickstart — what tripped me up](../defectdojo/notes/2026-09-21-quickstart-tripups.md)
-- **docs** (2): [How I wired DefectDojo into my triage workflow](../defectdojo/docs/how-i-wired-defectdojo-into-my-triage-workflow.md), [DefectDojo scan-tool ingestion: end-to-end integration](../defectdojo/docs/defectdojo-scan-tool-ingestion-end-to-end.md)
-- **scripts** (3): [product scan import](../defectdojo/scripts/product-scan-import.py), [product engagement setup](../defectdojo/scripts/product-engagement-setup.py), [2026 09 20 defectdojo tutorial check](../defectdojo/scripts/2026-09-20-defectdojo-tutorial-check.sh)
-- **configs** (2): [2026 09 21 vulnerability scanner setup](../defectdojo/configs/2026-09-21-vulnerability-scanner-setup.yaml), [api vs ui ingestion](../defectdojo/configs/api-vs-ui-ingestion.yaml)
-- **snippets** (2): [2026 10 19 minimal product setup api](../defectdojo/snippets/2026-10-19-minimal-product-setup-api.py), [install defectdojo first scan report](../defectdojo/snippets/install-defectdojo-first-scan-report.sh)
-- **templates** (6): [docker compose](../defectdojo/templates/defectdojo-scan-ingestion-starter/docker-compose.yaml), [.env](../defectdojo/templates/defectdojo-scan-ingestion-starter/.env.example), [DefectDojo Scan Ingestion Starter](../defectdojo/templates/defectdojo-scan-ingestion-starter/README.md) — _…and 3 more under `defectdojo/`_
+- **notes** (4): [Followed Defectdojo Quickstart What Tripped Me Up](../defectdojo/notes/2026-10-19-followed-defectdojo-quickstart-what-tripped-me-up.md), [Quickstart Tripups](../defectdojo/notes/2026-09-21-quickstart-tripups.md), [Explore Defectdojo Ui](../defectdojo/notes/2026-08-04-explore-defectdojo-ui.md) — _…and 1 more under `defectdojo/`_
+- **docs** (2): [How I Wired Defectdojo Into My Triage Workflow](../defectdojo/docs/how-i-wired-defectdojo-into-my-triage-workflow.md), [Defectdojo Scan Tool Ingestion End To End](../defectdojo/docs/defectdojo-scan-tool-ingestion-end-to-end.md)
+- **scripts** (3): [Product Scan Import](../defectdojo/scripts/product-scan-import.py), [Product Engagement Setup](../defectdojo/scripts/product-engagement-setup.py), [Defectdojo Tutorial Check](../defectdojo/scripts/2026-09-20-defectdojo-tutorial-check.sh)
+- **configs** (2): [API VS Ui Ingestion](../defectdojo/configs/api-vs-ui-ingestion.yaml), [Vulnerability Scanner Setup](../defectdojo/configs/2026-09-21-vulnerability-scanner-setup.yaml)
+- **snippets** (2): [Install Defectdojo First Scan Report](../defectdojo/snippets/install-defectdojo-first-scan-report.sh), [Minimal Product Setup API](../defectdojo/snippets/2026-10-19-minimal-product-setup-api.py)
+- **templates** (6): [Setup Product Engagement](../defectdojo/templates/defectdojo-scan-ingestion-starter/scripts/setup-product-engagement.py), [Import Scan](../defectdojo/templates/defectdojo-scan-ingestion-starter/scripts/import-scan.py), [Docker Compose](../defectdojo/templates/defectdojo-scan-ingestion-starter/docker-compose.yaml) — _…and 3 more under `defectdojo/`_
 
 ## Dependabot · 19 files
 
 - **primer:** [Dependabot — quick primer](../dependabot/notes/0000-primer-dependabot.md)
-- **notes** (6): [Enabling Dependabot alerts and security updates — what I learned](../dependabot/notes/2026-07-21-enabling-dependabot-alerts-security-updates.md), [Enabling Dependabot alerts and security updates — what tripped me up](../dependabot/notes/dependabot-alerts-security-updates.md), [Enabling Dependabot on my first repo and triggering a version bump PR](../dependabot/notes/2026-06-22-first-time-dependabot-setup.md) — _…and 3 more under `dependabot/`_
-- **docs** (4): [Dependabot integration with version control workflows](../dependabot/docs/dependabot-version-control-workflow-integration.md), [How I wired Dependabot into my version control workflow](../dependabot/docs/wired-dependabot-version-control-workflow.md), [Dependabot security alert migration patterns](../dependabot/docs/dependabot-security-alert-migration-patterns.md) — _…and 1 more under `dependabot/`_
-- **scripts** (2): [2026 08 04 dependabot alert triage](../dependabot/scripts/2026-08-04-dependabot-alert-triage.py), [dependabot alert aggregation](../dependabot/scripts/dependabot-alert-aggregation.py)
-- **configs** (5): [2026 07 18 python project version update](../dependabot/configs/2026-07-18-python-project-version-update.yaml), [2026 07 10 npm version strategy](../dependabot/configs/2026-07-10-npm-version-strategy.yaml), [dependabot configuration template](../dependabot/configs/dependabot-configuration-template.yaml) — _…and 2 more under `dependabot/`_
-- **notebooks** (1): [auto merge vs manual review](../dependabot/notebooks/auto-merge-vs-manual-review.ipynb)
+- **notes** (7): [Dependabot Alerts Security Updates](../dependabot/notes/dependabot-alerts-security-updates.md), [Dependabot Custom Registry Tutorial](../dependabot/notes/2026-08-08-dependabot-custom-registry-tutorial.md), [Enabling Dependabot Alerts Security Updates](../dependabot/notes/2026-07-21-enabling-dependabot-alerts-security-updates.md) — _…and 4 more under `dependabot/`_
+- **docs** (4): [Wired Dependabot Version Control Workflow](../dependabot/docs/wired-dependabot-version-control-workflow.md), [Dependabot Version Control Workflow Integration](../dependabot/docs/dependabot-version-control-workflow-integration.md), [Dependabot Security Update Auto Merge](../dependabot/docs/dependabot-security-update-auto-merge.md) — _…and 1 more under `dependabot/`_
+- **scripts** (2): [Dependabot Alert Aggregation](../dependabot/scripts/dependabot-alert-aggregation.py), [Dependabot Alert Triage](../dependabot/scripts/2026-08-04-dependabot-alert-triage.py)
+- **configs** (5): [Tried Npm Dependabot](../dependabot/configs/tried-npm-dependabot.yaml), [Monorepo Ecosystem Schedules Reviewers](../dependabot/configs/monorepo-ecosystem-schedules-reviewers.yaml), [Dependabot Configuration Template](../dependabot/configs/dependabot-configuration-template.yaml) — _…and 2 more under `dependabot/`_
+- **notebooks** (1): [Auto Merge VS Manual Review](../dependabot/notebooks/auto-merge-vs-manual-review.ipynb)
 
 ## Docker · 19 files
 
 - **primer:** [Docker — quick primer](../docker/notes/0000-primer-docker.md)
-- **notes** (1): [Explore the Docker CLI](../docker/notes/2026-07-12-explore-docker-cli.md)
-- **docs** (2): [Dockerfile optimization patterns for CI](../docker/docs/dockerfile-optimization-patterns.md), [Docker integration: CI/CD end-to-end](../docker/docs/cicd-end-to-end.md)
-- **scripts** (3): [reusable build](../docker/scripts/reusable-build.sh), [build multi service compose app](../docker/scripts/build-multi-service-compose-app.sh), [2026 07 18 custom network volume mounts](../docker/scripts/2026-07-18-custom-network-volume-mounts.sh)
-- **configs** (1): [docker compose dev environment](../docker/configs/docker-compose-dev-environment.yaml)
-- **templates** (7): [.env](../docker/templates/multi-service-setup/.env.example), [Docker multi-service setup — project scaffold](../docker/templates/multi-service-setup/README.md), [compose](../docker/templates/multi-service-setup/compose.yaml) — _…and 4 more under `docker/`_
-- **manifests** (1): [docker compose production](../docker/manifests/docker-compose-production.yaml)
-- **dockerfiles** (3): [2026 07 12 first custom docker image](../docker/dockerfiles/2026-07-12-first-custom-docker-image.Dockerfile), [small app](../docker/dockerfiles/small-app.Dockerfile), [2026 07 10 first custom image](../docker/dockerfiles/2026-07-10-first-custom-image.Dockerfile)
+- **notes** (2): [Explore Docker CLI](../docker/notes/2026-07-12-explore-docker-cli.md), [0000 Primer Docker](../docker/notes/0000-primer-docker.md)
+- **docs** (2): [Dockerfile Optimization Patterns](../docker/docs/dockerfile-optimization-patterns.md), [Cicd End To End](../docker/docs/cicd-end-to-end.md)
+- **scripts** (3): [Reusable Build](../docker/scripts/reusable-build.sh), [Build Multi Service Compose App](../docker/scripts/build-multi-service-compose-app.sh), [Custom Network Volume Mounts](../docker/scripts/2026-07-18-custom-network-volume-mounts.sh)
+- **configs** (1): [Docker Compose Dev Environment](../docker/configs/docker-compose-dev-environment.yaml)
+- **templates** (7): [Index](../docker/templates/multi-service-setup/web/index.html), [Dockerfile](../docker/templates/multi-service-setup/web/Dockerfile), [Compose](../docker/templates/multi-service-setup/compose.yaml) — _…and 4 more under `docker/`_
+- **manifests** (1): [Docker Compose Production](../docker/manifests/docker-compose-production.yaml)
+- **dockerfiles** (3): [Small App](../docker/dockerfiles/small-app.Dockerfile), [First Custom Docker Image](../docker/dockerfiles/2026-07-12-first-custom-docker-image.Dockerfile), [First Custom Image](../docker/dockerfiles/2026-07-10-first-custom-image.Dockerfile)
 
-## Kustomize · 17 files
+## Falco · 25 files
 
-- **primer:** [Kustomize — quick primer](../kustomize/notes/0000-primer-kustomize.md)
-- **notes** (2): [Install Kustomize and create my first overlay](../kustomize/notes/2026-07-08-install-kustomize-first-overlay.md), [Followed the official Kustomize quickstart — what tripped me up](../kustomize/notes/2026-09-21-kustomize-quickstart-tripped-me-up.md)
-- **docs** (1): [How I wired Kustomize into my manifest workflow](../kustomize/docs/how-i-wired-kustomize-into-my-manifest-workflow.md)
-- **scripts** (2): [2026 10 20 kustomize tutorial](../kustomize/scripts/2026-10-20-kustomize-tutorial.sh), [bases vs remote resources](../kustomize/scripts/bases-vs-remote-resources.sh)
-- **configs** (10): [2026 09 22 minimal kustomization with overlay](../kustomize/configs/2026-09-22-minimal-kustomization-with-overlay.yaml), [2026 07 08 minimal kustomization](../kustomize/configs/2026-07-08-minimal-kustomization.yaml), [small overlay](../kustomize/configs/small-overlay.yaml) — _…and 7 more under `kustomize/`_
-- **manifests** (1): [2026 09 21 kustomize tutorial](../kustomize/manifests/2026-09-21-kustomize-tutorial.yaml)
-
-## Helm · 13 files
-
-- **primer:** [Helm — quick primer](../helm/notes/0000-primer-helm.md)
-- **notes** (3): [Helm quickstart — what tripped me up](../helm/notes/2026-09-21-quickstart-tripped-me-up.md), [Helm — followed the quickstart, what tripped me up](../helm/notes/2026-10-20-followed-quickstart.md), [Exploring Helm — charts, releases, values, and repositories](../helm/notes/2026-07-19-explore-helm-charts-releases-values-repos.md)
-- **docs** (1): [How I wired Helm into my release workflow](../helm/docs/how-i-wired-helm-into-my-release-workflow.md)
-- **scripts** (1): [build and deploy chart](../helm/scripts/build-and-deploy-chart.sh)
-- **configs** (1): [values file vs set flags](../helm/configs/values-file-vs-set-flags.yaml)
-- **manifests** (2): [2026 07 15 first chart values](../helm/manifests/2026-07-15-first-chart-values.yaml), [2026 09 21 minimal service chart](../helm/manifests/2026-09-21-minimal-service-chart.yaml)
-- **charts** (4): [values prod](../helm/charts/sample-app/values-prod.yaml), [values dev](../helm/charts/sample-app/values-dev.yaml), [Chart](../helm/charts/sample-app/Chart.yaml) — _…and 1 more under `helm/`_
-
-## Grafana · 11 files
-
-- **primer:** [Grafana — quick primer](../grafana/notes/0000-primer-grafana.md)
-- **notes** (3): [Explore the Grafana dashboard UI — what panels and queries are there](../grafana/notes/2026-09-26-explore-grafana-dashboard-ui.md), [My first Grafana dashboard check](../grafana/notes/2026-09-19-first-dashboard-browser.md), [Grafana quickstart — what tripped me up](../grafana/notes/2026-10-14-grafana-quickstart-trip-ups.md)
-- **docs** (1): [Grafana alerting: routing and templates](../grafana/docs/grafana-alerting-routing-templates.md)
-- **scripts** (1): [build dashboard provisioning](../grafana/scripts/build-dashboard-provisioning.py)
-- **configs** (3): [2026 10 14 dashboard provisioning](../grafana/configs/2026-10-14-dashboard-provisioning.yaml), [security slo dashboard](../grafana/configs/security-slo-dashboard.json), [2026 09 19 first datasource](../grafana/configs/2026-09-19-first-datasource.yaml)
-- **snippets** (1): [2026 10 14 first grafana datasource query](../grafana/snippets/2026-10-14-first-grafana-datasource-query.py)
-- **manifests** (1): [grafana datasource dashboard](../grafana/manifests/grafana-datasource-dashboard.yaml)
-
-## Tetragon · 11 files
-
-- **primer:** [Tetragon — quick primer](../tetragon/notes/0000-primer-tetragon.md)
-- **notes** (2): [Install Tetragon via Docker and observe my first system events](../tetragon/notes/2026-06-23-install-tetragon-docker-first-events.md), [Following the Tetragon observability tutorial — what tripped me up](../tetragon/notes/2026-08-06-tetragon-observability-tutorial.md)
-- **docs** (1): [How I wired Tetragon into my runtime security workflow](../tetragon/docs/runtime-security-workflow.md)
-- **scripts** (3): [2026 08 05 tetragon event collection pipeline](../tetragon/scripts/2026-08-05-tetragon-event-collection-pipeline.sh), [build tetragon file access tracing policy](../tetragon/scripts/build-tetragon-file-access-tracing-policy.sh), [build tetragon policy](../tetragon/scripts/build-tetragon-policy.sh)
-- **configs** (4): [first tracing policy exec file](../tetragon/configs/first-tracing-policy-exec-file.yaml), [tetragon policy config for k8s runtime monitoring](../tetragon/configs/tetragon-policy-config-for-k8s-runtime-monitoring.yaml), [2026 08 05 minimal network tracing policy](../tetragon/configs/2026-08-05-minimal-network-tracing-policy.yaml) — _…and 1 more under `tetragon/`_
+- **primer:** [Falco — quick primer](../falco/notes/0000-primer-falco.md)
+- **notes** (6): [Follow Official Falco Quickstart](../falco/notes/2026-10-27-follow-official-falco-quickstart.md), [Install Falco First Event](../falco/notes/2026-10-15-install-falco-first-event.md), [Explore Falco CLI Rules Events Output](../falco/notes/2026-07-19-explore-falco-cli-rules-events-output.md) — _…and 3 more under `falco/`_
+- **docs** (4): [Tuned Falco Rules Noise Reduction](../falco/docs/tuned-falco-rules-noise-reduction.md), [Syscall VS Tracepoint Rules](../falco/docs/syscall-vs-tracepoint-rules.md), [Runtime Security Monitoring Integration](../falco/docs/runtime-security-monitoring-integration.md) — _…and 1 more under `falco/`_
+- **scripts** (3): [Tried Falco K8s Deploy Alert Forwarding](../falco/scripts/tried-falco-k8s-deploy-alert-forwarding.sh), [Tried Falco K8s Alert Forwarding](../falco/scripts/tried-falco-k8s-alert-forwarding.sh), [Deploy Falco Ruleset](../falco/scripts/deploy-falco-ruleset.sh)
+- **configs** (4): [First Custom Rule Detect Shell In Container](../falco/configs/first-custom-rule-detect-shell-in-container.yaml), [Container Drift Detection](../falco/configs/container-drift-detection.yaml), [Minimal Runtime Config](../falco/configs/2026-10-03-minimal-runtime-config.yaml) — _…and 1 more under `falco/`_
+- **snippets** (1): [Tried File Access Detector](../falco/snippets/tried-file-access-detector.go)
+- **templates** (4): [Test Rules](../falco/templates/falco-custom-rules-library/tests/test-rules.sh), [Custom Rules](../falco/templates/falco-custom-rules-library/rules/custom-rules.yaml), [Override Example](../falco/templates/falco-custom-rules-library/examples/override-example.yaml) — _…and 1 more under `falco/`_
+- **manifests** (1): [Falco K8s Admission Control](../falco/manifests/falco-k8s-admission-control.yaml)
+- **notebooks** (2): [Rule Engine VS Ebpf Probes](../falco/notebooks/rule-engine-vs-ebpf-probes.ipynb), [Falco Event Output Formats](../falco/notebooks/falco-event-output-formats.ipynb)
 
 ## Git · 10 files
 
 - **primer:** [Git — quick primer](../git/notes/0000-primer-git.md)
-- **notes** (2): [Installing Git and making my first commit — what tripped me up](../git/notes/2026-07-12-install-git-identity-first-commit.md), [Following a Git branching and merging tutorial — my confusions](../git/notes/2026-07-04-git-branching-merge-confusions.md)
-- **docs** (1): [How I wired Git into my version control workflow](../git/docs/how-i-wired-git-into-my-version-control-workflow.md)
-- **scripts** (4): [2026 07 12 bump version](../git/scripts/2026-07-12-bump-version.sh), [2026 08 24 first repo stage log](../git/scripts/2026-08-24-first-repo-stage-log.sh), [2026 07 10 local ci simulation](../git/scripts/2026-07-10-local-ci-simulation.sh) — _…and 1 more under `git/`_
-- **configs** (1): [config strategy layered vs conditional](../git/configs/config-strategy-layered-vs-conditional.yaml)
-- **snippets** (1): [2026 07 04 git rebase vs merge conflict patterns](../git/snippets/2026-07-04-git-rebase-vs-merge-conflict-patterns.sh)
+- **notes** (3): [Install Git Identity First Commit](../git/notes/2026-07-12-install-git-identity-first-commit.md), [Git Branching Merge Confusions](../git/notes/2026-07-04-git-branching-merge-confusions.md), [0000 Primer Git](../git/notes/0000-primer-git.md)
+- **docs** (1): [How I Wired Git Into My Version Control Workflow](../git/docs/how-i-wired-git-into-my-version-control-workflow.md)
+- **scripts** (4): [Git Automation](../git/scripts/git-automation.sh), [First Repo Stage Log](../git/scripts/2026-08-24-first-repo-stage-log.sh), [Bump Version](../git/scripts/2026-07-12-bump-version.sh) — _…and 1 more under `git/`_
+- **configs** (1): [Config Strategy Layered VS Conditional](../git/configs/config-strategy-layered-vs-conditional.yaml)
+- **snippets** (1): [Git Rebase VS Merge Conflict Patterns](../git/snippets/2026-07-04-git-rebase-vs-merge-conflict-patterns.sh)
 
-## OpenTofu · 10 files
+## GitGuardian · 28 files
 
-- **primer:** [OpenTofu — quick primer](../opentofu/notes/0000-primer-opentofu.md)
-- **notes** (3): [Follow the official OpenTofu test quickstart — what tripped me up](../opentofu/notes/2026-10-20-follow-opentofu-test-quickstart.md), [Follow the official OpenTofu quickstart — what tripped me up](../opentofu/notes/2026-09-21-follow-open-tofu-quickstart.md), [Explore OpenTofu — state, providers, modules, and CLI](../opentofu/notes/2026-07-20-explore-open-tofu.md)
-- **docs** (2): [OpenTofu vs Terraform: migration decision matrix](../opentofu/docs/open-tofu-vs-terraform-migration-decision-matrix.md), [How I wired OpenTofu into my IaC workflow](../opentofu/docs/how-i-wired-opentofu-into-my-iac-workflow.md)
-- **scripts** (1): [module registry publisher](../opentofu/scripts/module-registry-publisher.sh)
-- **configs** (3): [2026 09 21 minimal opentofu config with vars](../opentofu/configs/2026-09-21-minimal-opentofu-config-with-vars.hcl), [2026 07 20 first open tofu config](../opentofu/configs/2026-07-20-first-open-tofu-config.hcl), [2026 09 10 minimal opentofu config](../opentofu/configs/2026-09-10-minimal-opentofu-config.hcl)
+- **primer:** [GitGuardian — quick primer](../gitguardian/notes/0000-primer-gitguardian.md)
+- **notes** (6): [Quickstart Trip Ups](../gitguardian/notes/2026-10-27-quickstart-trip-ups.md), [Explore Interface](../gitguardian/notes/2026-10-14-explore-interface.md), [First Secrets Scan Repo](../gitguardian/notes/2026-06-14-first-secrets-scan-repo.md) — _…and 3 more under `gitguardian/`_
+- **docs** (4): [Monorepo CI Per Team Exclusions](../gitguardian/docs/monorepo-ci-per-team-exclusions.md), [Gitguardian Secret Scanning Migration Patterns](../gitguardian/docs/gitguardian-secret-scanning-migration-patterns.md), [Gitguardian Incident Response Workflow](../gitguardian/docs/gitguardian-incident-response-workflow.md) — _…and 1 more under `gitguardian/`_
+- **scripts** (4): [Pre Commit Hook Ggshield](../gitguardian/scripts/pre-commit-hook-ggshield.sh), [Gitguardian API Integration](../gitguardian/scripts/gitguardian-api-integration.py), [Gg Incident Response Pipeline](../gitguardian/scripts/gg-incident-response-pipeline.sh) — _…and 1 more under `gitguardian/`_
+- **configs** (3): [Policy Configuration](../gitguardian/configs/policy-configuration.yaml), [Monorepo Allowlists](../gitguardian/configs/monorepo-allowlists.yaml), [.ggshield](../gitguardian/configs/.ggshield.yaml)
+- **snippets** (2): [My First Ggshield Commands](../gitguardian/snippets/my-first-ggshield-commands.sh), [Custom Policy Engine Ggshield](../gitguardian/snippets/custom-policy-engine-ggshield.sh)
+- **templates** (8): [Scan Multi Repo](../gitguardian/templates/gitguardian-multi-repo-scanning-scaffold/scripts/scan-multi-repo.sh), [Aggregate Report](../gitguardian/templates/gitguardian-multi-repo-scanning-scaffold/scripts/aggregate-report.sh), [Repos](../gitguardian/templates/gitguardian-multi-repo-scanning-scaffold/repos.txt) — _…and 5 more under `gitguardian/`_
+- **notebooks** (1): [Choosing Between On Premise And Cloud Modes](../gitguardian/notebooks/choosing-between-on-premise-and-cloud-modes.ipynb)
+
+## GitHub Actions · 22 files
+
+- **primer:** [GitHub Actions — quick primer](../github-actions/notes/0000-primer-github-actions.md)
+- **notes** (7): [Followed Quickstart](../github-actions/notes/2026-10-20-followed-quickstart.md), [Run First Workflow](../github-actions/notes/2026-10-14-run-first-workflow.md), [Quickstart Tripped Me Up](../github-actions/notes/2026-09-21-quickstart-tripped-me-up.md) — _…and 4 more under `github-actions/`_
+- **docs** (1): [How I Wired Github Actions Into My CI Workflow](../github-actions/docs/how-i-wired-github-actions-into-my-ci-workflow.md)
+- **scripts** (1): [Triage Latest Failed Run](../github-actions/scripts/triage-latest-failed-run.sh)
+- **configs** (8): [Sample App CI](../github-actions/configs/sample-app-ci.yml), [Reusable Deployment Workflow](../github-actions/configs/reusable-deployment-workflow.yaml), [Minimal CI](../github-actions/configs/2026-10-20-minimal-ci.yaml) — _…and 5 more under `github-actions/`_
+- **snippets** (3): [Trigger First Workflow Gh](../github-actions/snippets/2026-10-14-trigger-first-workflow-gh.sh), [First Workflow](../github-actions/snippets/2026-08-26-first-workflow.yaml), [Composite Action Input Reuse](../github-actions/snippets/2026-08-26-composite-action-input-reuse.yaml)
+- **manifests** (2): [What Is Github Actions](../github-actions/manifests/2026-08-04-what-is-github-actions.yaml), [Pr Validation](../github-actions/manifests/2026-08-04-pr-validation.yml)
 
 ## Gitleaks · 9 files
 
 - **primer:** [Gitleaks — quick primer](../gitleaks/notes/0000-primer-gitleaks.md)
-- **notes** (2): [Following the gitleaks quickstart — what tripped me up](../gitleaks/notes/2026-10-07-quickstart-trip-ups.md), [My first secret scan](../gitleaks/notes/2026-09-19-first-secret-scan.md)
-- **docs** (1): [Integrating gitleaks into pre-commit and CI](../gitleaks/docs/integrating-gitleaks-pre-commit-ci.md)
-- **scripts** (3): [2026 10 13 auditing git secrets](../gitleaks/scripts/2026-10-13-auditing-git-secrets.sh), [build custom gitleaks ruleset](../gitleaks/scripts/build-custom-gitleaks-ruleset.sh), [2026 09 26 run first gitleaks scan](../gitleaks/scripts/2026-09-26-run-first-gitleaks-scan.sh)
-- **configs** (2): [gitleaks config](../gitleaks/configs/gitleaks-config.toml), [2026 10 07 detection rules](../gitleaks/configs/2026-10-07-detection-rules.yaml)
+- **notes** (3): [Quickstart Trip Ups](../gitleaks/notes/2026-10-07-quickstart-trip-ups.md), [First Secret Scan](../gitleaks/notes/2026-09-19-first-secret-scan.md), [0000 Primer Gitleaks](../gitleaks/notes/0000-primer-gitleaks.md)
+- **docs** (1): [Integrating Gitleaks Pre Commit CI](../gitleaks/docs/integrating-gitleaks-pre-commit-ci.md)
+- **scripts** (3): [Build Custom Gitleaks Ruleset](../gitleaks/scripts/build-custom-gitleaks-ruleset.sh), [Auditing Git Secrets](../gitleaks/scripts/2026-10-13-auditing-git-secrets.sh), [Run First Gitleaks Scan](../gitleaks/scripts/2026-09-26-run-first-gitleaks-scan.sh)
+- **configs** (2): [Gitleaks Config](../gitleaks/configs/gitleaks-config.toml), [Detection Rules](../gitleaks/configs/2026-10-07-detection-rules.yaml)
+
+## Grafana · 11 files
+
+- **primer:** [Grafana — quick primer](../grafana/notes/0000-primer-grafana.md)
+- **notes** (4): [Grafana Quickstart Trip Ups](../grafana/notes/2026-10-14-grafana-quickstart-trip-ups.md), [Explore Grafana Dashboard Ui](../grafana/notes/2026-09-26-explore-grafana-dashboard-ui.md), [First Dashboard Browser](../grafana/notes/2026-09-19-first-dashboard-browser.md) — _…and 1 more under `grafana/`_
+- **docs** (1): [Grafana Alerting Routing Templates](../grafana/docs/grafana-alerting-routing-templates.md)
+- **scripts** (1): [Build Dashboard Provisioning](../grafana/scripts/build-dashboard-provisioning.py)
+- **configs** (3): [Security SLO Dashboard](../grafana/configs/security-slo-dashboard.json), [Dashboard Provisioning](../grafana/configs/2026-10-14-dashboard-provisioning.yaml), [First Datasource](../grafana/configs/2026-09-19-first-datasource.yaml)
+- **snippets** (1): [First Grafana Datasource Query](../grafana/snippets/2026-10-14-first-grafana-datasource-query.py)
+- **manifests** (1): [Grafana Datasource Dashboard](../grafana/manifests/grafana-datasource-dashboard.yaml)
+
+## Grype · 27 files
+
+- **primer:** [Grype — quick primer](../grype/notes/0000-primer-grype.md)
+- **notes** (5): [Explore Vulnerability Database](../grype/notes/2026-10-14-explore-vulnerability-database.md), [First Grype Scan](../grype/notes/2026-06-08-first-grype-scan.md), [Grype Quickstart Trip Ups](../grype/notes/2026-06-04-grype-quickstart-trip-ups.md) — _…and 2 more under `grype/`_
+- **docs** (3): [Vulnerability Management Pipeline Integration](../grype/docs/vulnerability-management-pipeline-integration.md), [Grype Vulnerability Reporting Migration Patterns](../grype/docs/grype-vulnerability-reporting-migration-patterns.md), [Grype Syft Integration Guide](../grype/docs/grype-syft-integration-guide.md)
+- **scripts** (9): [Vuln Diff Two Images](../grype/scripts/vuln-diff-two-images.sh), [Minimal Grype Scan](../grype/scripts/minimal-grype-scan.sh), [Grype Vuln Pipeline](../grype/scripts/grype-vuln-pipeline.sh) — _…and 6 more under `grype/`_
+- **configs** (2): [Grype Filtering Configuration Template](../grype/configs/grype-filtering-configuration-template.yaml), [Grype CI Github Actions](../grype/configs/grype-ci-github-actions.yaml)
+- **snippets** (3): [My First Grype Commands](../grype/snippets/my-first-grype-commands.sh), [Minimal Grype Scan](../grype/snippets/minimal-grype-scan.go), [Grype Filter Severity Formats](../grype/snippets/2026-10-27-grype-filter-severity-formats.sh)
+- **manifests** (2): [Grype Sarif Reusable Workflow](../grype/manifests/grype-sarif-reusable-workflow.yaml), [Grype Reusable Sarif Workflow](../grype/manifests/grype-reusable-sarif-workflow.yaml)
+- **dockerfiles** (1): [Multi Stage Grype Scan](../grype/dockerfiles/multi-stage-grype-scan.Dockerfile)
+- **notebooks** (2): [Grype SBOM Output Explorer](../grype/notebooks/grype-sbom-output-explorer.ipynb), [Grype Db VS Registry Sources](../grype/notebooks/grype-db-vs-registry-sources.ipynb)
+
+## Helm · 13 files
+
+- **primer:** [Helm — quick primer](../helm/notes/0000-primer-helm.md)
+- **notes** (4): [Followed Quickstart](../helm/notes/2026-10-20-followed-quickstart.md), [Quickstart Tripped Me Up](../helm/notes/2026-09-21-quickstart-tripped-me-up.md), [Explore Helm Charts Releases Values Repos](../helm/notes/2026-07-19-explore-helm-charts-releases-values-repos.md) — _…and 1 more under `helm/`_
+- **docs** (1): [How I Wired Helm Into My Release Workflow](../helm/docs/how-i-wired-helm-into-my-release-workflow.md)
+- **scripts** (1): [Build And Deploy Chart](../helm/scripts/build-and-deploy-chart.sh)
+- **configs** (1): [Values File VS Set Flags](../helm/configs/values-file-vs-set-flags.yaml)
+- **manifests** (2): [Minimal Service Chart](../helm/manifests/2026-09-21-minimal-service-chart.yaml), [First Chart Values](../helm/manifests/2026-07-15-first-chart-values.yaml)
+- **charts** (4): [Values](../helm/charts/sample-app/values.yaml), [Values Prod](../helm/charts/sample-app/values-prod.yaml), [Values Dev](../helm/charts/sample-app/values-dev.yaml) — _…and 1 more under `helm/`_
+
+## Kubernetes · 20 files
+
+- **primer:** [Kubernetes — quick primer](../kubernetes/notes/0000-primer-kubernetes.md)
+- **notes** (4): [Quickstart Followup](../kubernetes/notes/2026-10-20-quickstart-followup.md), [Cluster Resources](../kubernetes/notes/2026-10-14-cluster-resources.md), [Explore Kubernetes](../kubernetes/notes/2026-07-15-explore-kubernetes.md) — _…and 1 more under `kubernetes/`_
+- **docs** (2): [RBAC Design Patterns For Multi Tenant Clusters](../kubernetes/docs/rbac-design-patterns-for-multi-tenant-clusters.md), [Cluster Workflow Wiring](../kubernetes/docs/cluster-workflow-wiring.md)
+- **scripts** (2): [Cluster Health Check And Conformance Validation](../kubernetes/scripts/cluster-health-check-and-conformance-validation.sh), [Quickstart Repro](../kubernetes/scripts/2026-10-20-quickstart-repro.sh)
+- **configs** (3): [Namespace Strategy Environment VS Team](../kubernetes/configs/namespace-strategy-environment-vs-team.yaml), [Minimal Deployment](../kubernetes/configs/2026-10-20-minimal-deployment.yaml), [Minimal Namespace](../kubernetes/configs/2026-10-14-minimal-namespace.yaml)
+- **templates** (5): [Ingress Class](../kubernetes/templates/cluster-bootstrap/ingress/ingress-class.yaml), [Storage Class](../kubernetes/templates/cluster-bootstrap/csi/storage-class.yaml), [Calico Installation](../kubernetes/templates/cluster-bootstrap/cni/calico-installation.yaml) — _…and 2 more under `kubernetes/`_
+- **manifests** (4): [Small Deployment From Scratch](../kubernetes/manifests/small-deployment-from-scratch.yaml), [Kustomize Overlays](../kubernetes/manifests/kustomize-overlays.yaml), [First Pod](../kubernetes/manifests/2026-09-10-first-pod.yaml) — _…and 1 more under `kubernetes/`_
+
+## Kustomize · 17 files
+
+- **primer:** [Kustomize — quick primer](../kustomize/notes/0000-primer-kustomize.md)
+- **notes** (3): [Kustomize Quickstart Tripped Me Up](../kustomize/notes/2026-09-21-kustomize-quickstart-tripped-me-up.md), [Install Kustomize First Overlay](../kustomize/notes/2026-07-08-install-kustomize-first-overlay.md), [0000 Primer Kustomize](../kustomize/notes/0000-primer-kustomize.md)
+- **docs** (1): [How I Wired Kustomize Into My Manifest Workflow](../kustomize/docs/how-i-wired-kustomize-into-my-manifest-workflow.md)
+- **scripts** (2): [Bases VS Remote Resources](../kustomize/scripts/bases-vs-remote-resources.sh), [Kustomize Tutorial](../kustomize/scripts/2026-10-20-kustomize-tutorial.sh)
+- **configs** (10): [Small Overlay](../kustomize/configs/small-overlay.yaml), [Patch Deployment](../kustomize/configs/environment-overlays/overlays/prod/patch-deployment.yaml), [Kustomization](../kustomize/configs/environment-overlays/overlays/prod/kustomization.yaml) — _…and 7 more under `kustomize/`_
+- **manifests** (1): [Kustomize Tutorial](../kustomize/manifests/2026-09-21-kustomize-tutorial.yaml)
 
 ## Linux · 7 files
 
-- **notes** (3): [Poking around my Linux box for the first time](../linux/notes/2026-10-02-explore-linux-environment.md), [Install Linux in a VM and run my first commands — what tripped me up](../linux/notes/2026-07-21-install-linux-vm-terminal-first-commands.md), [Linux shell scripting tutorial — what tripped me up](../linux/notes/2026-08-06-linux-shell-scripting-tutorial-confusions.md)
-- **docs** (1): [Linux production system administration runbook](../linux/docs/system-administration-runbook.md)
-- **scripts** (2): [health check and rollback](../linux/scripts/health-check-and-rollback.sh), [find large logs](../linux/scripts/find-large-logs.sh)
-- **configs** (1): [2026 08 06 cron job configuration](../linux/configs/2026-08-06-cron-job-configuration.ini)
-
-## Prometheus · 7 files
-
-- **primer:** [Prometheus — quick primer](../prometheus/notes/0000-primer-prometheus.md)
-- **notes** (4): [prometheus — checking the metrics interface](../prometheus/notes/2026-09-20-checking-the-metrics-interface.md), [Logging my first Prometheus query](../prometheus/notes/2026-10-14-first-query-log.md), [Deduping the observability primer](../prometheus/notes/2026-10-14-observability-primer-dedup.md) — _…and 1 more under `prometheus/`_
-- **scripts** (1): [2026 10 25 query api python](../prometheus/scripts/2026-10-25-query-api-python.py)
-- **snippets** (1): [2026 10 25 minimal scrape config](../prometheus/snippets/2026-10-25-minimal-scrape-config.yaml)
-
-## SonarQube · 7 files
-
-- **primer:** [SonarQube — quick primer](../sonarqube/notes/0000-primer-sonarqube.md)
-- **notes** (2): [Follow the SonarQube quickstart — what tripped me up](../sonarqube/notes/2026-09-21-follow-sonarqube-quickstart.md), [Exploring SonarQube — Quality Gates, profiles, and issues](../sonarqube/notes/2026-07-19-explore-sonarqube-quality-gates-profiles.md)
-- **scripts** (1): [2026 09 21 sonarqube scan setup](../sonarqube/scripts/2026-09-21-sonarqube-scan-setup.sh)
-- **configs** (2): [minimal project quality gate](../sonarqube/configs/minimal-project-quality-gate.yaml), [2026 09 21 minimal quality gate](../sonarqube/configs/2026-09-21-minimal-quality-gate.yaml)
-- **snippets** (1): [2026 07 16 first sonarscanner run](../sonarqube/snippets/2026-07-16-first-sonarscanner-run.sh)
-
-## tfsec · 6 files
-
-- **primer:** [tfsec — quick primer](../tfsec/notes/0000-primer-tfsec.md)
-- **notes** (2): [Followed the tfsec quickstart — what tripped me up](../tfsec/notes/2026-10-19-followed-tfsec-quickstart-what-tripped-me-up.md), [First tfsec security check](../tfsec/notes/2026-09-20-first-tfsec-scan.md)
-- **scripts** (1): [2026 10 19 ran my first tfsec scan](../tfsec/scripts/2026-10-19-ran-my-first-tfsec-scan.sh)
-- **configs** (1): [2026 10 19 minimal tfsec scan config](../tfsec/configs/2026-10-19-minimal-tfsec-scan-config.yaml)
-- **snippets** (1): [enforce s3 bucket encryption](../tfsec/snippets/enforce-s3-bucket-encryption.rego)
+- **notes** (3): [Explore Linux Environment](../linux/notes/2026-10-02-explore-linux-environment.md), [Linux Shell Scripting Tutorial Confusions](../linux/notes/2026-08-06-linux-shell-scripting-tutorial-confusions.md), [Install Linux VM Terminal First Commands](../linux/notes/2026-07-21-install-linux-vm-terminal-first-commands.md)
+- **docs** (1): [System Administration Runbook](../linux/docs/system-administration-runbook.md)
+- **scripts** (2): [Health Check And Rollback](../linux/scripts/health-check-and-rollback.sh), [Find Large Logs](../linux/scripts/find-large-logs.sh)
+- **configs** (1): [Cron Job Configuration](../linux/configs/2026-08-06-cron-job-configuration.ini)
 
 ## Nuclei · 5 files
 
 - **primer:** [Nuclei — quick primer](../nuclei/notes/0000-primer-nuclei.md)
-- **notes** (2): [Following the nuclei quickstart — what tripped me up](../nuclei/notes/2026-10-15-nuclei-quickstart-trip-ups.md), [nuclei — first template scan attempt](../nuclei/notes/2026-09-20-first-template-scan-attempt.md)
-- **scripts** (1): [2026 10 15 first nuclei scan](../nuclei/scripts/2026-10-15-first-nuclei-scan.sh)
-- **configs** (1): [2026 10 15 minimal scan template](../nuclei/configs/2026-10-15-minimal-scan-template.yaml)
+- **notes** (3): [Nuclei Quickstart Trip Ups](../nuclei/notes/2026-10-15-nuclei-quickstart-trip-ups.md), [First Template Scan Attempt](../nuclei/notes/2026-09-20-first-template-scan-attempt.md), [0000 Primer Nuclei](../nuclei/notes/0000-primer-nuclei.md)
+- **scripts** (1): [First Nuclei Scan](../nuclei/scripts/2026-10-15-first-nuclei-scan.sh)
+- **configs** (1): [Minimal Scan Template](../nuclei/configs/2026-10-15-minimal-scan-template.yaml)
 
+## OPA · 35 files
+
+- **primer:** [OPA — quick primer](../opa/notes/0000-primer-opa.md)
+- **notes** (5): [OPA Install First Policy](../opa/notes/2026-10-27-opa-install-first-policy.md), [Install OPA First Policy Eval](../opa/notes/2026-10-24-install-opa-first-policy-eval.md), [OPA Getting Started Trip Ups](../opa/notes/2026-06-15-opa-getting-started-trip-ups.md) — _…and 2 more under `opa/`_
+- **docs** (4): [Wired OPA Admission Control](../opa/docs/wired-opa-admission-control.md), [OPA Policy Version Migration Patterns](../opa/docs/opa-policy-version-migration-patterns.md), [Integrating OPA With Policy As Code Governance](../opa/docs/integrating-opa-with-policy-as-code-governance.md) — _…and 1 more under `opa/`_
+- **scripts** (2): [How I Test Policies Locally](../opa/scripts/how-i-test-policies-locally.sh), [Export Audit Results](../opa/scripts/export-audit-results.sh)
+- **configs** (2): [Tried A Gatekeeper Constraint](../opa/configs/tried-a-gatekeeper-constraint.yaml), [OPA Policy Configuration Template](../opa/configs/opa-policy-configuration-template.yaml)
+- **snippets** (8): [Pod Input](../opa/snippets/pod-input.json), [My First OPA Policy Eval](../opa/snippets/my-first-opa-policy-eval.sh), [Enforce Image Registry Constraints](../opa/snippets/enforce-image-registry-constraints.rego) — _…and 5 more under `opa/`_
+- **templates** (8): [Test Policies](../opa/templates/gatekeeper-policy-library-scaffold/tests/test-policies.sh), [Require Read Only Root Filesystem](../opa/templates/gatekeeper-policy-library-scaffold/policies/require-read-only-root-filesystem.rego), [Enforce Image Registry](../opa/templates/gatekeeper-policy-library-scaffold/policies/enforce-image-registry.rego) — _…and 5 more under `opa/`_
+- **manifests** (5): [Gatekeeper Production Deployment](../opa/manifests/gatekeeper-production-deployment.yaml), [Gatekeeper Pod Security](../opa/manifests/gatekeeper-pod-security.yaml), [Constraints](../opa/manifests/constraints.yaml) — _…and 2 more under `opa/`_
+- **notebooks** (1): [Rego VS Builtin Policies](../opa/notebooks/rego-vs-builtin-policies.ipynb)
+
+## OpenTofu · 10 files
+
+- **primer:** [OpenTofu — quick primer](../opentofu/notes/0000-primer-opentofu.md)
+- **notes** (4): [Follow Opentofu Test Quickstart](../opentofu/notes/2026-10-20-follow-opentofu-test-quickstart.md), [Follow Open Tofu Quickstart](../opentofu/notes/2026-09-21-follow-open-tofu-quickstart.md), [Explore Open Tofu](../opentofu/notes/2026-07-20-explore-open-tofu.md) — _…and 1 more under `opentofu/`_
+- **docs** (2): [Open Tofu VS Terraform Migration Decision Matrix](../opentofu/docs/open-tofu-vs-terraform-migration-decision-matrix.md), [How I Wired Opentofu Into My Iac Workflow](../opentofu/docs/how-i-wired-opentofu-into-my-iac-workflow.md)
+- **scripts** (1): [Module Registry Publisher](../opentofu/scripts/module-registry-publisher.sh)
+- **configs** (3): [Minimal Opentofu Config With Vars](../opentofu/configs/2026-09-21-minimal-opentofu-config-with-vars.hcl), [Minimal Opentofu Config](../opentofu/configs/2026-09-10-minimal-opentofu-config.hcl), [First Open Tofu Config](../opentofu/configs/2026-07-20-first-open-tofu-config.hcl)
+
+## Prometheus · 7 files
+
+- **primer:** [Prometheus — quick primer](../prometheus/notes/0000-primer-prometheus.md)
+- **notes** (5): [Followed Quickstart](../prometheus/notes/2026-10-25-followed-quickstart.md), [Observability Primer Dedup](../prometheus/notes/2026-10-14-observability-primer-dedup.md), [First Query Log](../prometheus/notes/2026-10-14-first-query-log.md) — _…and 2 more under `prometheus/`_
+- **scripts** (1): [Query API Python](../prometheus/scripts/2026-10-25-query-api-python.py)
+- **snippets** (1): [Minimal Scrape Config](../prometheus/snippets/2026-10-25-minimal-scrape-config.yaml)
+
+## Semgrep · 25 files
+
+- **primer:** [Semgrep — quick primer](../semgrep/notes/0000-primer-semgrep.md)
+- **notes** (3): [Install Semgrep Pitfalls](../semgrep/notes/2026-05-26-install-semgrep-pitfalls.md), [Install Semgrep](../semgrep/notes/2026-05-25-install-semgrep.md), [0000 Primer Semgrep](../semgrep/notes/0000-primer-semgrep.md)
+- **docs** (8): [Semgrep Rules Migration Guide](../semgrep/docs/semgrep-rules-migration-guide.md), [Semgrep Rule Writing Reference](../semgrep/docs/semgrep-rule-writing-reference.md), [Semgrep Rule Performance Optimization](../semgrep/docs/semgrep-rule-performance-optimization.md) — _…and 5 more under `semgrep/`_
+- **scripts** (3): [Scan Python Codebase](../semgrep/scripts/scan-python-codebase.sh), [Detect Hardcoded Secrets](../semgrep/scripts/detect-hardcoded-secrets.py), [Bulk Scan Helper](../semgrep/scripts/bulk-scan-helper.py)
+- **configs** (1): [Multi Rule Pack](../semgrep/configs/multi-rule-pack.yaml)
+- **snippets** (2): [First Custom Rule](../semgrep/snippets/first-custom-rule.yaml), [Catch Privileged Containers](../semgrep/snippets/catch-privileged-containers.yaml)
+- **manifests** (3): [Semgrep Gitlab CI](../semgrep/manifests/semgrep-gitlab-ci.yaml), [Semgrep CI CD Pipeline](../semgrep/manifests/semgrep-ci-cd-pipeline.yaml), [Diff Aware Semgrep CI](../semgrep/manifests/diff-aware-semgrep-ci.yaml)
+- **dockerfiles** (2): [Custom Scanning Image](../semgrep/dockerfiles/custom-scanning-image.Dockerfile), [CI Entrypoint](../semgrep/dockerfiles/ci-entrypoint.sh)
+- **notebooks** (3): [Semgrep Scan VS CI Comparison](../semgrep/notebooks/semgrep-scan-vs-ci-comparison.ipynb), [Rule Matching Mode Comparison](../semgrep/notebooks/rule-matching-mode-comparison.ipynb), [Comparing Community VS Custom Rules](../semgrep/notebooks/comparing-community-vs-custom-rules.ipynb)
+
+## Snyk · 29 files
+
+- **primer:** [Snyk — quick primer](../snyk/notes/0000-primer-snyk.md)
+- **notes** (6): [Snyk Quickstart Tripped](../snyk/notes/2026-10-27-snyk-quickstart-tripped.md), [Explore Snyk CLI Commands](../snyk/notes/2026-10-07-explore-snyk-cli-commands.md), [First Vulnerability Scan](../snyk/notes/2026-06-14-first-vulnerability-scan.md) — _…and 3 more under `snyk/`_
+- **docs** (4): [Vulnerability Prioritization Reachability Fix Prs License Compliance](../snyk/docs/vulnerability-prioritization-reachability-fix-prs-license-compliance.md), [Snyk Security Policy Migration Patterns](../snyk/docs/snyk-security-policy-migration-patterns.md), [Multi Project CI Pipeline](../snyk/docs/multi-project-ci-pipeline.md) — _…and 1 more under `snyk/`_
+- **scripts** (2): [Snyk Vuln Scan Pipeline](../snyk/scripts/snyk-vuln-scan-pipeline.sh), [First Snyk Test](../snyk/scripts/2026-10-20-first-snyk-test.sh)
+- **configs** (3): [Snyk Project Configuration Template](../snyk/configs/snyk-project-configuration-template.yaml), [Snyk Dependency Patch Ignore](../snyk/configs/snyk-dependency-patch-ignore.yaml), [Snyk CI Github Actions](../snyk/configs/snyk-ci-github-actions.yaml)
+- **snippets** (1): [My First Snyk Commands](../snyk/snippets/my-first-snyk-commands.sh)
+- **templates** (10): [Scan Ruby](../snyk/templates/snyk-multilang-scan-scaffold/scripts/scan-ruby.sh), [Scan Python](../snyk/templates/snyk-multilang-scan-scaffold/scripts/scan-python.sh), [Scan Node](../snyk/templates/snyk-multilang-scan-scaffold/scripts/scan-node.sh) — _…and 7 more under `snyk/`_
+- **manifests** (1): [Snyk Github Actions Cicd Workflow](../snyk/manifests/snyk-github-actions-cicd-workflow.yaml)
+- **dockerfiles** (1): [Custom Snyk CLI Air Gapped](../snyk/dockerfiles/custom-snyk-cli-air-gapped.Dockerfile)
+- **notebooks** (1): [CLI VS API Modes](../snyk/notebooks/cli-vs-api-modes.ipynb)
+
+## SonarQube · 7 files
+
+- **primer:** [SonarQube — quick primer](../sonarqube/notes/0000-primer-sonarqube.md)
+- **notes** (3): [Follow Sonarqube Quickstart](../sonarqube/notes/2026-09-21-follow-sonarqube-quickstart.md), [Explore Sonarqube Quality Gates Profiles](../sonarqube/notes/2026-07-19-explore-sonarqube-quality-gates-profiles.md), [0000 Primer Sonarqube](../sonarqube/notes/0000-primer-sonarqube.md)
+- **scripts** (1): [Sonarqube Scan Setup](../sonarqube/scripts/2026-09-21-sonarqube-scan-setup.sh)
+- **configs** (2): [Minimal Project Quality Gate](../sonarqube/configs/minimal-project-quality-gate.yaml), [Minimal Quality Gate](../sonarqube/configs/2026-09-21-minimal-quality-gate.yaml)
+- **snippets** (1): [First Sonarscanner Run](../sonarqube/snippets/2026-07-16-first-sonarscanner-run.sh)
+
+## Syft · 44 files
+
+- **primer:** [Syft — quick primer](../syft/notes/0000-primer-syft.md)
+- **notes** (5): [First Image SBOM](../syft/notes/2026-10-27-first-image-sbom.md), [SBOM Format Comparison](../syft/notes/2026-05-30-sbom-format-comparison.md), [Syft Quickstart Trip Ups](../syft/notes/2026-05-29-syft-quickstart-trip-ups.md) — _…and 2 more under `syft/`_
+- **docs** (8): [Syft Integration Reference](../syft/docs/syft-integration-reference.md), [Syft Format Migration Guide](../syft/docs/syft-format-migration-guide.md), [SBOM Output Formats Reference](../syft/docs/sbom-output-formats-reference.md) — _…and 5 more under `syft/`_
+- **scripts** (5): [Syft SBOM Generation](../syft/scripts/syft-sbom-generation.py), [SBOM Vuln Pipeline](../syft/scripts/sbom-vuln-pipeline.sh), [Multi Image SBOM Pipeline](../syft/scripts/multi-image-sbom-pipeline.sh) — _…and 2 more under `syft/`_
+- **configs** (1): [.syft](../syft/configs/.syft.yaml)
+- **snippets** (3): [Tried SBOM Formats](../syft/snippets/tried-sbom-formats.sh), [Syft CLI Output Formats](../syft/snippets/2026-10-27-syft-cli-output-formats.sh), [First SBOM](../syft/snippets/2026-10-14-first-sbom.sh)
+- **templates** (13): [Trivy](../syft/templates/syft-trivy-k8s-scan-scaffold/trivy.yaml), [Syft](../syft/templates/syft-trivy-k8s-scan-scaffold/syft.yaml), [Scan Workload Images](../syft/templates/syft-trivy-k8s-scan-scaffold/scripts/scan-workload-images.sh) — _…and 10 more under `syft/`_
+- **manifests** (4): [Syft Remote State Backend Deployment](../syft/manifests/syft-remote-state-backend-deployment.yaml), [Syft Gha SBOM OCI Push Attestation](../syft/manifests/syft-gha-sbom-oci-push-attestation.yaml), [Syft Gha Multi Arch SBOM Registry Auth](../syft/manifests/syft-gha-multi-arch-sbom-registry-auth.yaml) — _…and 1 more under `syft/`_
+- **dockerfiles** (1): [Multi Stage SBOM](../syft/dockerfiles/multi-stage-sbom.Dockerfile)
+- **notebooks** (4): [Syft Format Comparison Patterns](../syft/notebooks/syft-format-comparison-patterns.ipynb), [Source VS Library Multiarch](../syft/notebooks/source-vs-library-multiarch.ipynb), [SBOM Layer Package Analysis](../syft/notebooks/sbom-layer-package-analysis.ipynb) — _…and 1 more under `syft/`_
+
+## Terraform · 35 files
+
+- **primer:** [Terraform — quick primer](../terraform/notes/0000-primer-terraform.md)
+- **notes** (3): [Install Terraform First VM](../terraform/notes/2026-08-04-install-terraform-first-vm.md), [Explore Terraform](../terraform/notes/2026-07-15-explore-terraform.md), [0000 Primer Terraform](../terraform/notes/0000-primer-terraform.md)
+- **docs** (2): [Terraform Testing Patterns](../terraform/docs/terraform-testing-patterns.md), [Terraform Module Composition](../terraform/docs/terraform-module-composition.md)
+- **scripts** (4): [State Management Workflow](../terraform/scripts/state-management-workflow.sh), [Deploy](../terraform/scripts/2026-07-18-deploy.sh), [Cleanup](../terraform/scripts/2026-07-18-cleanup.sh) — _…and 1 more under `terraform/`_
+- **configs** (12): [Workspace Variable Precedence](../terraform/configs/workspace-variable-precedence.hcl), [Small Module From Scratch](../terraform/configs/small-module-from-scratch.hcl), [Multi Environment Workspaces Variables](../terraform/configs/multi-environment-workspaces-variables.hcl) — _…and 9 more under `terraform/`_
+- **snippets** (1): [Practice Terraform Variables Outputs Datasources](../terraform/snippets/2026-07-20-practice-terraform-variables-outputs-datasources.hcl)
+- **templates** (5): [Versions](../terraform/templates/module-registry-publish-consume/versions.tf), [Variables](../terraform/templates/module-registry-publish-consume/variables.tf), [Outputs](../terraform/templates/module-registry-publish-consume/outputs.tf) — _…and 2 more under `terraform/`_
+- **manifests** (1): [Terraform Cloud Workspace Automation](../terraform/manifests/terraform-cloud-workspace-automation.hcl)
+
+## Terrascan · 22 files
+
+- **primer:** [Terrascan — quick primer](../terrascan/notes/0000-primer-terrascan.md)
+- **notes** (5): [Terrascan Getting Started Trip Ups](../terrascan/notes/2026-07-10-terrascan-getting-started-trip-ups.md), [Terrascan Getting Started Trip Ups](../terrascan/notes/2026-06-29-terrascan-getting-started-trip-ups.md), [Install Terrascan Tiny Tf](../terrascan/notes/2026-06-19-install-terrascan-tiny-tf.md) — _…and 2 more under `terrascan/`_
+- **docs** (3): [Terrascan VS Checkov Terraform Iac Scanning](../terrascan/docs/terrascan-vs-checkov-terraform-iac-scanning.md), [Terrascan Scan Configuration Migration Patterns](../terrascan/docs/terrascan-scan-configuration-migration-patterns.md), [Iac Pipeline Integration](../terrascan/docs/iac-pipeline-integration.md)
+- **scripts** (2): [Tried Terrascan CI Scan](../terrascan/scripts/tried-terrascan-ci-scan.sh), [Policy As Code Workflow](../terrascan/scripts/policy-as-code-workflow.sh)
+- **configs** (2): [Tried Custom S3 Rule](../terrascan/configs/tried-custom-s3-rule.yaml), [Terrascan Config Template](../terrascan/configs/terrascan-config-template.yaml)
+- **snippets** (2): [Tiny Tf With Findings](../terrascan/snippets/tiny-tf-with-findings.tf), [Insecure Terraform](../terrascan/snippets/insecure-terraform.tf)
+- **templates** (6): [Run Scan](../terrascan/templates/scanning-pipeline-scaffold/scripts/run-scan.sh), [Require Encryption](../terrascan/templates/scanning-pipeline-scaffold/policies/require-encryption.rego), [Block Public S3 Buckets](../terrascan/templates/scanning-pipeline-scaffold/policies/block-public-s3-buckets.rego) — _…and 3 more under `terrascan/`_
+- **manifests** (1): [Terrascan Gha CI Multi Iac](../terrascan/manifests/terrascan-gha-ci-multi-iac.yaml)
+- **notebooks** (1): [Rego VS YAML Rule Authoring](../terrascan/notebooks/rego-vs-yaml-rule-authoring.ipynb)
+
+## Tetragon · 11 files
+
+- **primer:** [Tetragon — quick primer](../tetragon/notes/0000-primer-tetragon.md)
+- **notes** (3): [Tetragon Observability Tutorial](../tetragon/notes/2026-08-06-tetragon-observability-tutorial.md), [Install Tetragon Docker First Events](../tetragon/notes/2026-06-23-install-tetragon-docker-first-events.md), [0000 Primer Tetragon](../tetragon/notes/0000-primer-tetragon.md)
+- **docs** (1): [Runtime Security Workflow](../tetragon/docs/runtime-security-workflow.md)
+- **scripts** (3): [Build Tetragon Policy](../tetragon/scripts/build-tetragon-policy.sh), [Build Tetragon File Access Tracing Policy](../tetragon/scripts/build-tetragon-file-access-tracing-policy.sh), [Tetragon Event Collection Pipeline](../tetragon/scripts/2026-08-05-tetragon-event-collection-pipeline.sh)
+- **configs** (4): [Tetragon Policy Config For K8s Runtime Monitoring](../tetragon/configs/tetragon-policy-config-for-k8s-runtime-monitoring.yaml), [Policy Approaches Comparison](../tetragon/configs/policy-approaches-comparison.yaml), [First Tracing Policy Exec File](../tetragon/configs/first-tracing-policy-exec-file.yaml) — _…and 1 more under `tetragon/`_
+
+## tfsec · 6 files
+
+- **primer:** [tfsec — quick primer](../tfsec/notes/0000-primer-tfsec.md)
+- **notes** (3): [Followed Tfsec Quickstart What Tripped Me Up](../tfsec/notes/2026-10-19-followed-tfsec-quickstart-what-tripped-me-up.md), [First Tfsec Scan](../tfsec/notes/2026-09-20-first-tfsec-scan.md), [0000 Primer Tfsec](../tfsec/notes/0000-primer-tfsec.md)
+- **scripts** (1): [Ran My First Tfsec Scan](../tfsec/scripts/2026-10-19-ran-my-first-tfsec-scan.sh)
+- **configs** (1): [Minimal Tfsec Scan Config](../tfsec/configs/2026-10-19-minimal-tfsec-scan-config.yaml)
+- **snippets** (1): [Enforce S3 Bucket Encryption](../tfsec/snippets/enforce-s3-bucket-encryption.rego)
+
+## Trivy · 40 files
+
+- **primer:** [Trivy — quick primer](../trivy/notes/0000-primer-trivy.md)
+- **notes** (8): [Scanning Performance Optimization](../trivy/notes/scanning-performance-optimization.md), [Trivy First Image Scan](../trivy/notes/2026-10-19-trivy-first-image-scan.md), [Quickstart Trip Ups](../trivy/notes/2026-10-14-quickstart-trip-ups.md) — _…and 5 more under `trivy/`_
+- **docs** (6): [Trivy Integration Reference Container Scanning](../trivy/docs/trivy-integration-reference-container-scanning.md), [Trivy Database Migration Guide](../trivy/docs/trivy-database-migration-guide.md), [SBOM Scanning Reference Guide](../trivy/docs/sbom-scanning-reference-guide.md) — _…and 3 more under `trivy/`_
+- **scripts** (6): [Multi Target Scanner](../trivy/scripts/multi-target-scanner.sh), [Image Vuln Pipeline](../trivy/scripts/image-vuln-pipeline.sh), [Ignore Rules Pipeline](../trivy/scripts/ignore-rules-pipeline.sh) — _…and 3 more under `trivy/`_
+- **configs** (4): [Trivy Scan Config](../trivy/configs/trivy-scan-config.yaml), [Trivy CI Gate](../trivy/configs/trivy-ci-gate.yml), [Minimal Trivy Config](../trivy/configs/2026-10-19-minimal-trivy-config.yaml) — _…and 1 more under `trivy/`_
+- **snippets** (1): [Scan Docker Image](../trivy/snippets/scan-docker-image.sh)
+- **templates** (10): [Trivy](../trivy/templates/trivy-monorepo-scanner/trivy.yaml), [Scan All](../trivy/templates/trivy-monorepo-scanner/scripts/scan-all.sh), [Readme](../trivy/templates/trivy-monorepo-scanner/README.md) — _…and 7 more under `trivy/`_
+- **manifests** (2): [Trivy Sarif Code Scanning](../trivy/manifests/trivy-sarif-code-scanning.yaml), [Trivy Operator Deployment](../trivy/manifests/trivy-operator-deployment.yaml)
+- **dockerfiles** (1): [Custom Policies](../trivy/dockerfiles/custom-policies.Dockerfile)
+- **notebooks** (2): [Trivy Scan Mode Comparison](../trivy/notebooks/trivy-scan-mode-comparison.ipynb), [Trivy Sarif Output Processing](../trivy/notebooks/trivy-sarif-output-processing.ipynb)
+
+## TruffleHog · 51 files
+
+- **primer:** [TruffleHog — quick primer](../trufflehog/notes/0000-primer-trufflehog.md)
+- **notes** (4): [Explore CLI](../trufflehog/notes/2026-07-27-explore-cli.md), [Install Trufflehog](../trufflehog/notes/2026-05-27-install-trufflehog.md), [Following Trufflehog Quickstart](../trufflehog/notes/2026-05-27-following-trufflehog-quickstart.md) — _…and 1 more under `trufflehog/`_
+- **docs** (4): [Trufflehog Secrets Database Migration Guide](../trufflehog/docs/trufflehog-secrets-database-migration-guide.md), [Trufflehog Output Formats JSON Sarif Csv](../trufflehog/docs/trufflehog-output-formats-json-sarif-csv.md), [Trufflehog Integration Reference Secret Detection](../trufflehog/docs/trufflehog-integration-reference-secret-detection.md) — _…and 1 more under `trufflehog/`_
+- **scripts** (3): [Pre Commit Scan Pipeline](../trufflehog/scripts/pre-commit-scan-pipeline.sh), [Multi Repo Scan Pipeline](../trufflehog/scripts/multi-repo-scan-pipeline.sh), [Analyze Trufflehog Results](../trufflehog/scripts/analyze-trufflehog-results.py)
+- **configs** (2): [Trufflehog Custom Regex Config](../trufflehog/configs/trufflehog-custom-regex-config.yaml), [Custom Detector Rules](../trufflehog/configs/custom-detector-rules.yaml)
+- **snippets** (3): [Scan Github Repo For Secrets](../trufflehog/snippets/scan-github-repo-for-secrets.sh), [Fake Secrets Test](../trufflehog/snippets/fake-secrets-test.sh), [First Secret Scan](../trufflehog/snippets/2026-10-14-first-secret-scan.sh)
+- **templates** (28): [Trufflehog Config](../trufflehog/templates/trufflehog-ci-integration/trufflehog-config.yaml), [Scan](../trufflehog/templates/trufflehog-ci-integration/scripts/scan.sh), [Scan CI](../trufflehog/templates/trufflehog-ci-integration/scripts/scan-ci.sh) — _…and 25 more under `trufflehog/`_
+- **manifests** (2): [Trufflehog Pr Secret Scan Reusable](../trufflehog/manifests/trufflehog-pr-secret-scan-reusable.yaml), [Trufflehog Cicd Pipeline](../trufflehog/manifests/trufflehog-cicd-pipeline.yaml)
+- **dockerfiles** (2): [Pre Commit Scanner](../trufflehog/dockerfiles/pre-commit-scanner.Dockerfile), [Pipeline Scanner](../trufflehog/dockerfiles/pipeline-scanner.Dockerfile)
+- **notebooks** (3): [Trufflehog Scan Modes Comparison](../trufflehog/notebooks/trufflehog-scan-modes-comparison.ipynb), [Detector Comparison Patterns](../trufflehog/notebooks/detector-comparison-patterns.ipynb), [Analyzing Trufflehog False Positives](../trufflehog/notebooks/analyzing-trufflehog-false-positives.ipynb)
+
+## Vault · 21 files
+
+- **primer:** [Vault — quick primer](../vault/notes/0000-primer-vault.md)
+- **notes** (4): [Install Vault First Command](../vault/notes/2026-08-26-install-vault-first-command.md), [Vault Getting Started Trip Ups](../vault/notes/2026-06-15-vault-getting-started-trip-ups.md), [Install Vault And Explore CLI](../vault/notes/2026-06-05-install-vault-and-explore-cli.md) — _…and 1 more under `vault/`_
+- **docs** (3): [Vault Secrets Engine Selection Guide](../vault/docs/vault-secrets-engine-selection-guide.md), [Vault Agent Auto Auth Kubernetes](../vault/docs/vault-agent-auto-auth-kubernetes.md), [Configuring Vault Dev Server](../vault/docs/configuring-vault-dev-server.md)
+- **scripts** (4): [Vault PKI Workflow](../vault/scripts/vault-pki-workflow.sh), [Vault Kv Crud](../vault/scripts/vault-kv-crud.sh), [Vault Db Dynamic Secrets](../vault/scripts/vault-db-dynamic-secrets.sh) — _…and 1 more under `vault/`_
+- **configs** (3): [Multi Environment Access Control](../vault/configs/multi-environment-access-control.hcl), [AWS Secrets Engine Policy](../vault/configs/2026-09-04-aws-secrets-engine-policy.hcl), [Dev Test Policies](../vault/configs/2026-06-26-dev-test-policies.hcl)
+- **snippets** (2): [Vault Read Write](../vault/snippets/vault-read-write.go), [First Vault Secret](../vault/snippets/2026-08-30-first-vault-secret.sh)
+- **manifests** (2): [Vault Sidecar Secrets Refresh](../vault/manifests/vault-sidecar-secrets-refresh.yaml), [Vault Cluster Deployment](../vault/manifests/vault-cluster-deployment.yaml)
+- **dockerfiles** (1): [Custom Vault Image With Plugins TLS](../vault/dockerfiles/custom-vault-image-with-plugins-tls.Dockerfile)
+- **notebooks** (2): [Vault Secrets Backend Comparison Patterns](../vault/notebooks/vault-secrets-backend-comparison-patterns.ipynb), [Static VS Dynamic Secrets](../vault/notebooks/static-vs-dynamic-secrets.ipynb)
+
+## ZAP · 31 files
+
+- **primer:** [ZAP — quick primer](../zap/notes/0000-primer-zap.md)
+- **notes** (6): [Install Zap First Baseline Scan](../zap/notes/2026-09-05-install-zap-first-baseline-scan.md), [Install Zap Baseline Scan](../zap/notes/2026-07-20-install-zap-baseline-scan.md), [Spider Scan Test App](../zap/notes/2026-06-13-spider-scan-test-app.md) — _…and 3 more under `zap/`_
+- **docs** (5): [Zap Scan Configuration Migration Guide](../zap/docs/zap-scan-configuration-migration-guide.md), [Zap Integration Reference](../zap/docs/zap-integration-reference.md), [Zap Integration Patterns](../zap/docs/zap-integration-patterns.md) — _…and 2 more under `zap/`_
+- **scripts** (3): [Zap DAST Sarif Code Scanning](../zap/scripts/zap-dast-sarif-code-scanning.sh), [Zap Baseline Scan](../zap/scripts/zap-baseline-scan.sh), [DAST Workflow From Scratch](../zap/scripts/dast-workflow-from-scratch.sh)
+- **configs** (3): [Zap DAST Github Actions Workflow](../zap/configs/zap-dast-github-actions-workflow.yaml), [Zap Authenticated Scan Context](../zap/configs/zap-authenticated-scan-context.yaml), [CI DAST Automation Framework Plan](../zap/configs/ci-dast-automation-framework-plan.yaml)
+- **snippets** (4): [My First Zap Spider Scan](../zap/snippets/my-first-zap-spider-scan.sh), [My First Zap Baseline Scan](../zap/snippets/my-first-zap-baseline-scan.sh), [Authenticated Scan With Context](../zap/snippets/authenticated-scan-with-context.sh) — _…and 1 more under `zap/`_
+- **templates** (7): [Zap Automation Plan](../zap/templates/zap-dast-integration-scaffold/zap-automation-plan.yaml), [Run Zap DAST](../zap/templates/zap-dast-integration-scaffold/scripts/run-zap-dast.sh), [Quick Scan](../zap/templates/zap-dast-integration-scaffold/plans/quick-scan.yaml) — _…and 4 more under `zap/`_
+- **manifests** (1): [Zap Cicd Pipeline](../zap/manifests/zap-cicd-pipeline.yaml)
+- **dockerfiles** (1): [Custom Zap Automation](../zap/dockerfiles/custom-zap-automation.Dockerfile)
+- **notebooks** (1): [Scan Strategy Comparison Patterns](../zap/notebooks/scan-strategy-comparison-patterns.ipynb)
