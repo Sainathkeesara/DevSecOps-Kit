@@ -5,7 +5,7 @@
 ### Scan infrastructure as code
 
 - [Checkov — quick primer](../checkov/notes/0000-primer-checkov.md) — Checkov IaC scanner primer — first scan and custom policies.
-- [Deep Checkov Terraform plan analysis script with CI/CD gating.](../checkov/scripts/deep-terraform-plan-scan.sh) — Deep Terraform plan scan with CI/CD gating.
+- [Deep Checkov Terraform plan analysis with CI/CD gating](../checkov/scripts/deep-terraform-plan-scan.sh) — Deep Terraform plan scan with CI/CD gating.
 - [Terrascan — quick primer](../terrascan/notes/0000-primer-terrascan.md) — Terrascan IaC scanner primer — Rego-based static analysis.
 - [IaC scanning with Terrascan](../learn/08-optional/05-terrascan-optional.md) — IaC scanning with Terrascan — compare Terrascan findings with Checkov.
 - [OPA/Gatekeeper — quick primer](../opa/notes/0000-primer-opa.md) — OPA policy engine primer — Rego policies and Gatekeeper admission control.
