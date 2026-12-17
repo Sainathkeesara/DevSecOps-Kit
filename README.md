@@ -85,4 +85,4 @@ Counts reflect files inside each category subfolder. `Last verified` is the most
 Currently working through the optional tool lessons (Terrascan, Nuclei, OpenTofu, Tetragon, Snyk) and first-contact primers across the per-tool folders.
 
 ---
-_Last updated: 2026-12-16_
+_Last updated: 2026-12-17_
