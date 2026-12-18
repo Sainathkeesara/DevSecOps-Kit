@@ -17,7 +17,7 @@ The kit holds per-tool folders for the security and delivery tools above, plus c
 
 - [IaC scanning with Terrascan](learn/08-optional/05-terrascan-optional.md) — Run Terrascan against a misconfigured Terraform file and compare its findings with Checkov.
 - [Template-based scanning with Nuclei](learn/08-optional/04-nuclei-optional.md) — Run Nuclei YAML templates against a running app and explain each match.
-- [Run the Terraform code with OpenTofu](learn/08-optional/06-opentofu-optional.md) — Apply the same config with OpenTofu and note where it diverges from Terraform.
+- [Run the Terraform code with OpenTofu](learn/08-optional/06-opentofu-optional.md) — Apply the same Terraform config with OpenTofu and note where it diverges.
 - [Runtime enforcement with Tetragon](learn/08-optional/07-tetragon-optional.md) — Block a matched exec before it runs — Tetragon enforcement vs Falco detection.
 - [Dependency and container scanning with Snyk](learn/08-optional/03-snyk-optional.md) — Gate dependencies and container images on severity with the Snyk CLI.
 
@@ -43,24 +43,24 @@ The kit holds per-tool folders for the security and delivery tools above, plus c
 | TruffleHog | 4 | 4 | 3 | 2 | 3 | 28 | 2 | 2 | 3 |  |  | 51 | 2026-10-13 |
 | Checkov | 4 | 6 | 4 | 4 | 4 | 16 | 3 |  | 4 | 2 |  | 47 | 2026-09-17 |
 | Syft | 5 | 8 | 5 | 1 | 3 | 13 | 4 | 1 | 4 |  |  | 44 | 2026-10-10 |
-| Trivy | 8 | 6 | 6 | 4 | 1 | 10 | 2 | 1 | 2 |  |  | 40 | 2026-10-11 |
-| OPA | 5 | 4 | 2 | 2 | 8 | 8 | 5 |  | 1 |  |  | 35 | 2026-10-06 |
+| Trivy | 8 | 6 | 6 | 4 | 1 | 10 | 2 | 1 | 2 |  |  | 40 | 2026-10-19 |
+| OPA | 5 | 4 | 2 | 2 | 8 | 8 | 5 |  | 1 |  |  | 35 | 2026-10-27 |
 | Terraform | 3 | 2 | 4 | 12 | 1 | 5 | 1 |  |  |  |  | 35 | 2026-10-30 |
-| Ansible | 3 | 1 | 5 | 3 | 1 | 21 |  |  |  |  |  | 34 | 2026-09-22 |
-| CodeQL | 5 | 4 | 2 | 2 | 6 | 7 | 3 | 1 | 2 |  |  | 32 | 2026-10-08 |
+| Ansible | 3 | 1 | 5 | 3 | 1 | 21 |  |  |  |  |  | 34 | 2026-10-27 |
+| CodeQL | 5 | 4 | 2 | 2 | 6 | 7 | 3 | 1 | 2 |  |  | 32 | 2026-10-27 |
 | ZAP | 6 | 5 | 3 | 3 | 4 | 7 | 1 | 1 | 1 |  |  | 31 | 2026-10-14 |
-| Snyk | 6 | 4 | 2 | 3 | 1 | 10 | 1 | 1 | 1 |  |  | 29 | 2026-10-08 |
+| Snyk | 6 | 4 | 2 | 3 | 1 | 10 | 1 | 1 | 1 |  |  | 29 | 2026-10-27 |
 | Argo CD | 6 | 3 | 1 | 2 |  | 11 | 5 |  |  |  |  | 28 | 2026-10-27 |
-| GitGuardian | 6 | 4 | 4 | 3 | 2 | 8 |  |  | 1 |  |  | 28 | 2026-10-03 |
-| Grype | 5 | 3 | 9 | 2 | 3 |  | 2 | 1 | 2 |  |  | 27 | 2026-10-05 |
-| Falco | 6 | 4 | 3 | 4 | 1 | 4 | 1 |  | 2 |  |  | 25 | 2026-09-30 |
+| GitGuardian | 6 | 4 | 4 | 3 | 2 | 8 |  |  | 1 |  |  | 28 | 2026-10-27 |
+| Grype | 5 | 3 | 9 | 2 | 3 |  | 2 | 1 | 2 |  |  | 27 | 2026-10-14 |
+| Falco | 6 | 4 | 3 | 4 | 1 | 4 | 1 |  | 2 |  |  | 25 | 2026-10-27 |
 | Semgrep | 3 | 8 | 3 | 1 | 2 |  | 3 | 2 | 3 |  |  | 25 | 2026-10-18 |
 | GitHub Actions | 7 | 1 | 1 | 8 | 3 |  | 2 |  |  |  |  | 22 | 2026-10-20 |
 | Terrascan | 5 | 3 | 2 | 2 | 2 | 6 | 1 |  | 1 |  |  | 22 | 2026-10-10 |
 | Vault | 4 | 3 | 4 | 3 | 2 |  | 2 | 1 | 2 |  |  | 21 | 2026-08-30 |
 | Cosign | 5 | 4 | 3 | 2 | 1 |  | 2 | 2 | 1 |  |  | 20 | 2026-10-30 |
 | Kubernetes | 4 | 2 | 2 | 3 |  | 5 | 4 |  |  |  |  | 20 | 2026-10-29 |
-| DefectDojo | 4 | 2 | 3 | 2 | 2 | 6 |  |  |  |  |  | 19 | 2026-10-22 |
+| DefectDojo | 4 | 2 | 3 | 2 | 2 | 6 |  |  |  |  |  | 19 | 2026-10-23 |
 | Dependabot | 7 | 4 | 2 | 5 |  |  |  |  | 1 |  |  | 19 | 2026-10-14 |
 | Docker | 2 | 2 | 3 | 1 |  | 7 | 1 | 3 |  |  |  | 19 | 2026-09-23 |
 | Kustomize | 3 | 1 | 2 | 10 |  |  | 1 |  |  |  |  | 17 | 2026-10-24 |
@@ -72,13 +72,13 @@ The kit holds per-tool folders for the security and delivery tools above, plus c
 | Gitleaks | 3 | 1 | 3 | 2 |  |  |  |  |  |  |  | 9 | 2026-10-25 |
 | Linux | 3 | 1 | 2 | 1 |  |  |  |  |  |  |  | 7 | 2026-10-02 |
 | Prometheus | 5 |  | 1 |  | 1 |  |  |  |  |  |  | 7 | - |
-| SonarQube | 3 |  | 1 | 2 | 1 |  |  |  |  |  |  | 7 | - |
-| tfsec | 3 |  | 1 | 1 | 1 |  |  |  |  |  |  | 6 | - |
-| Nuclei | 3 |  | 1 | 1 |  |  |  |  |  |  |  | 5 | - |
+| SonarQube | 3 |  | 1 | 2 | 1 |  |  |  |  |  |  | 7 | 2026-09-21 |
+| tfsec | 3 |  | 1 | 1 | 1 |  |  |  |  |  |  | 6 | 2026-10-19 |
+| Nuclei | 3 |  | 1 | 1 |  |  |  |  |  |  |  | 5 | 2026-10-15 |
 
 </details>
 
-Counts reflect files inside each category subfolder. `Last verified` is the most recent `last_verified` marker found in that tool's docs; `-` means none found yet.
+Counts reflect files inside each category subfolder. `Total` counts every file in the tool's folder, including subfolders outside the table columns (e.g. `terraform/eventbridge-lambda`). `Last verified` is the most recent `last_verified` marker found in that tool's docs; `-` means none found yet.
 
 ## Status
 
