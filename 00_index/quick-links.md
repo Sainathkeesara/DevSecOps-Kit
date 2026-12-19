@@ -92,7 +92,7 @@
 
 ### Manage environments and assets
 
-- [Managing dev/staging/prod with the environments tool](../environments/docs/managing-environments.md) — Managing environments guide — dev/staging/prod promotion.
+- [Managing environments](../environments/docs/managing-environments.md) — Managing environments guide — dev/staging/prod promotion.
 - [Promote Environment](../environments/scripts/promote-environment.sh) — Environment promotion script — move changes between tiers.
 - [Asset Tracking Config](../assets/configs/asset-tracking-config.yaml) — Asset tracking config — canonical index of infrastructure assets.
 - [Asset Inventory Collector](../assets/scripts/asset-inventory-collector.py) — Asset inventory collector — audit asset references.
