@@ -7,7 +7,7 @@
 - [Checkov — quick primer](../checkov/notes/0000-primer-checkov.md) — Checkov IaC scanner primer — first scan and custom policies.
 - [Deep Checkov Terraform plan analysis with CI/CD gating](../checkov/scripts/deep-terraform-plan-scan.sh) — Deep Terraform plan scan with CI/CD gating.
 - [Terrascan — quick primer](../terrascan/notes/0000-primer-terrascan.md) — Terrascan IaC scanner primer — Rego-based static analysis.
-- [IaC scanning with Terrascan](../learn/08-optional/05-terrascan-optional.md) — Scan IaC with Terrascan and compare findings with Checkov.
+- [IaC scanning with Terrascan](../learn/08-optional/05-terrascan-optional.md) — IaC scanning with Terrascan — compare Terrascan findings with Checkov.
 - [OPA/Gatekeeper — quick primer](../opa/notes/0000-primer-opa.md) — OPA policy engine primer — Rego policies and Gatekeeper admission control.
 - [tfsec — quick primer](../tfsec/notes/0000-primer-tfsec.md) — tfsec Terraform security scanner primer — HCL misconfiguration checks.
 
@@ -28,14 +28,14 @@
 - [Grype — quick primer](../grype/notes/0000-primer-grype.md) — Grype vulnerability scanner primer — CVE matching for images and filesystems.
 - [Grype + Syft integration guide](../grype/docs/grype-syft-integration-guide.md) — Grype + Syft integration guide for container SBOM workflows.
 - [Trivy — quick primer](../trivy/notes/0000-primer-trivy.md) — Trivy scanner primer — containers, configs, and filesystems.
-- [Dependency and container scanning with Snyk](../learn/08-optional/03-snyk-optional.md) — Gate dependencies and container images on severity with the Snyk CLI.
+- [Dependency and container scanning with Snyk](../learn/08-optional/03-snyk-optional.md) — Dependency and container scanning with Snyk — CLI gating and fix PRs.
 
 ### Scan applications (SAST/DAST)
 
 - [Semgrep — quick primer](../semgrep/notes/0000-primer-semgrep.md) — Semgrep SAST primer — pattern-based code scanning.
 - [CodeQL — quick primer](../codeql/notes/0000-primer-codeql.md) — CodeQL semantic analysis primer — treat code as data with QL queries.
 - [OWASP ZAP — quick primer](../zap/notes/0000-primer-zap.md) — OWASP ZAP DAST primer — baseline and active scanning.
-- [Template-based scanning with Nuclei](../learn/08-optional/04-nuclei-optional.md) — Run Nuclei YAML templates against a running app and explain each match.
+- [Template-based scanning with Nuclei](../learn/08-optional/04-nuclei-optional.md) — Template-based scanning with Nuclei — YAML templates against a running app.
 - [SonarQube — quick primer](../sonarqube/notes/0000-primer-sonarqube.md) — SonarQube quality and security primer — Quality Gates and issues.
 
 ### Build and sign container images
@@ -50,7 +50,7 @@
 - [GitHub Actions — quick primer](../github-actions/notes/0000-primer-github-actions.md) — GitHub Actions quick primer — workflows, runners, events.
 - [GitHub Actions — run my first workflow](../github-actions/notes/2026-10-14-run-first-workflow.md) — Run your first GitHub Actions workflow.
 - [Trigger First Workflow Gh](../github-actions/snippets/2026-10-14-trigger-first-workflow-gh.sh) — Trigger a workflow with the gh CLI.
-- [ArgoCD — quick primer](../argocd/notes/0000-primer-argocd.md) — Argo CD GitOps primer — install and deploy your first app.
+- [Argo CD — quick primer](../argocd/notes/0000-primer-argocd.md) — Argo CD GitOps primer — install and deploy your first app.
 - [ArgoCD App of Apps — Multi-Environment GitOps Scaffold](../argocd/templates/app-of-apps-multienv/README.md) — Argo CD app-of-apps multi-env scaffold.
 - [Dependabot — quick primer](../dependabot/notes/0000-primer-dependabot.md) — Dependabot automated updates primer — version bumps and security alerts.
 
@@ -61,7 +61,7 @@
 - [Helm — quick primer](../helm/notes/0000-primer-helm.md) — Helm package manager primer — charts, releases, values.
 - [Kustomize — quick primer](../kustomize/notes/0000-primer-kustomize.md) — Kustomize YAML customization primer — bases and overlays.
 - [Falco — quick primer](../falco/notes/0000-primer-falco.md) — Falco runtime security primer — anomaly detection in containers.
-- [Runtime enforcement with Tetragon](../learn/08-optional/07-tetragon-optional.md) — Block a matched exec before it runs — Tetragon enforcement vs Falco detection.
+- [Runtime enforcement with Tetragon](../learn/08-optional/07-tetragon-optional.md) — Runtime enforcement with Tetragon — block exec before it runs.
 
 ### Write and test infrastructure code
 
@@ -74,7 +74,7 @@
 ### Manage secrets and access
 
 - [Minimal Vault KV CRUD — write, read, list, delete secrets](../vault/scripts/vault-kv-crud.sh) — Vault KV CRUD operations — read, write, delete secrets.
-- [Vault PKI Workflow](../vault/scripts/vault-pki-workflow.sh) — Vault PKI workflow — issue and revoke TLS certificates.
+- [Vault Pki Workflow](../vault/scripts/vault-pki-workflow.sh) — Vault PKI workflow — issue and revoke TLS certificates.
 - [Vault Secrets Engine Selection Guide](../vault/docs/vault-secrets-engine-selection-guide.md) — Vault secrets engine selection guide — KV, database, cloud, PKI.
 
 ### Monitor and observe systems
@@ -92,7 +92,7 @@
 
 ### Manage environments and assets
 
-- [Managing dev/staging/prod with the environments tool](../environments/docs/managing-environments.md) — Managing environments guide — dev/staging/prod promotion.
+- [Managing environments](../environments/docs/managing-environments.md) — Managing environments guide — dev/staging/prod promotion.
 - [Promote Environment](../environments/scripts/promote-environment.sh) — Environment promotion script — move changes between tiers.
 - [Asset Tracking Config](../assets/configs/asset-tracking-config.yaml) — Asset tracking config — canonical index of infrastructure assets.
 - [Asset Inventory Collector](../assets/scripts/asset-inventory-collector.py) — Asset inventory collector — audit asset references.

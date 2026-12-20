@@ -890,3 +890,53 @@
 ## Cosign admission
 
 - **Signed image admission** — A Gatekeeper policy that rejects Kubernetes pods whose images are not signed (Cosign) or not pinned by digest, so only verified images can run.
+
+## Argo CD
+
+- **App of Apps** — An Argo CD pattern where a root Application points at a set of child Applications, one per environment or team, so a single sync operation cascades deployments across many clusters and namespaces.
+- **ApplicationSet** — An Argo CD controller that generates Applications from generators (Git, list, matrix, pull request) instead of declaring each Application by hand.
+- **Application** — Argo CD’s declarative resource that tracks a Git source, a destination cluster and namespace, and a sync policy, then continuously reconciles the cluster to match.
+
+## CodeQL
+
+- **QL** — CodeQL’s declarative query language for expressing code patterns and security vulnerabilities across multiple programming languages.
+- **CodeQL database** — A compiled representation of a codebase that CodeQL queries run against, produced by extracting the source tree once and querying many times.
+- **Query suite (.qls)** — A file that groups multiple CodeQL queries together so a scan can run a named set of checks as one unit.
+- **Taint tracking** — A CodeQL analysis that follows data from sources (untrusted input) to sinks (dangerous operations) to flag injection and data-exposure paths.
+
+## DefectDojo
+
+- **Product** — A DefectDojo object that represents an application or service and owns its engagements, findings, and scan imports.
+- **Engagement** — A time-boxed testing effort inside a product, used to group scans and findings by release, sprint, or assessment window.
+- **Finding** — A single defect or vulnerability recorded in DefectDojo, linked to a product, engagement, and tool scan, with severity, status, and remediation fields.
+- **Scan import** — The act of uploading scanner output (SARIF, Trivy, ZAP, Gitleaks, etc.) into DefectDojo so findings are deduplicated and triaged in one place.
+
+## GitGuardian
+
+- **ggshield** — GitGuardian’s CLI tool for scanning git repositories, files, and CI/CD pipelines for exposed secrets and sensitive data.
+- **Secret scan** — A ggshield run over a repository or diff that matches high-entropy strings and regex patterns against known secret formats.
+- **Policy** — A GitGuardian rule set that defines what counts as a secret, which paths to exclude, and what action to take when a match is found.
+
+## Prometheus
+
+- **PromQL** — Prometheus’s query language for selecting and aggregating time-series metrics, used for alerts, recording rules, and Grafana panels.
+- **Scrape** — Prometheus’s pull-based collection of metrics from instrumented endpoints at a configured interval.
+- **Recording rule** — A precomputed PromQL query whose result is saved as a new time series, used to make expensive queries cheap for dashboards and alerts.
+- **Exporter** — A sidecar or standalone process that exposes third-party metrics (node, database, cloud) in Prometheus format for scraping.
+
+## Scripts
+
+- **Toolkit** — A curated collection of scripts, documentation, and templates focused on a specific domain, versioned together so a team can adopt a consistent way of working.
+- **Guardrail** — A safety check built into a script to prevent unintended modifications or destructive operations, often a dry-run flag or confirmation prompt.
+- **Dry-run** — A mode where operations are simulated without making actual changes, used for validation and safety before executing potentially destructive actions.
+
+## Snippets
+
+- **Cheatsheet** — A short, copy-pasteable snippet that demonstrates one common task with a tool, meant to be adapted rather than read end to end.
+- **One-liner** — A single command that performs a focused operation, often combining flags and pipes to avoid writing a full script.
+
+## SonarQube
+
+- **Quality Gate** — A set of conditions (coverage, duplication, bugs, vulnerabilities, security hotspots) that a project must pass before it can be merged or released.
+- **Security Hotspot** — A SonarQube finding that requires a developer review to determine whether the code is actually vulnerable, as opposed to a confirmed vulnerability.
+- **Quality Profile** — A set of activated coding rules for a language, used by SonarQube to measure issues and compute quality gate status.
